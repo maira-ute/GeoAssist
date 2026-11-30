@@ -13,28 +13,26 @@ The project was developed as part of the AI for Software Development course.
 
 GIS professionals frequently need to consult textbooks, technical documentation, and educational resources to find information about spatial analysis, geographic data models, coordinate systems, cartography, and geoprocessing.
 
-GeoAssist aims to simplify this process by providing a single conversational interface for accessing GIS knowledge.
+GeoAssist simplifies this process by providing a conversational interface for accessing GIS knowledge.
 
-### Project objectives
+### Project Objectives
 
 - Develop a domain-specific AI knowledge assistant.
 - Implement an end-to-end RAG pipeline.
-- Retrieve relevant information from multiple GIS textbooks.
+- Retrieve relevant information from GIS textbooks.
 - Generate context-based answers with source references.
 - Reduce unsupported AI-generated information.
-- Demonstrate the practical application of AI in GIS.
+- Demonstrate practical applications of AI in GIS.
 - Run the application locally without paid API services.
 
 ## 3. Key Concepts
-
-The project implements the following AI and software development concepts:
 
 - Retrieval-Augmented Generation (RAG)
 - Large Language Models (LLMs)
 - Text embeddings
 - Vector databases
 - Semantic similarity search
-- Document extraction and preprocessing
+- Document preprocessing
 - Text chunking
 - Metadata annotation
 - Prompt engineering
@@ -42,84 +40,55 @@ The project implements the following AI and software development concepts:
 - Source attribution
 - Local AI deployment
 
-## 4. Dataset
+## 4. Knowledge Base
 
 The knowledge base consists of seven GIS textbooks covering theoretical concepts and practical applications.
 
-| Source | Author / Editor | Year | PDF Pages | Chunks |
-|---|---|---:|---:|---:|
-| Introduction to GIS | Víctor Olaya | 2018 | 138 | 284 |
-| Principles of Geographic Information Systems | Otto Huisman and Rolf A. de By | 2009 | 540 | 1033 |
-| Fundamentals of GIS: Applications with ArcGIS | Franz Pucha-Cofrep et al. | 2018 | 80 | 174 |
-| GIS for Dummies | Michael N. DeMers | 2009 | 388 | 1059 |
-| Fundamentals of GIS | Ranju Joshi Pandey | 2021 | 153 | 448 |
-| Handbook on Geographic Information Systems and Digital Mapping | United Nations Statistics Division | 2000 | 205 | 1010 |
-| GIS Fundamentals: A First Text on Geographic Information Systems | Paul Bolstad | 2016 | 784 | 2091 |
-| **Total** | | | **2288** | **6099** |
+| Metric | Value |
+|---|---:|
+| GIS textbooks | 7 |
+| Total PDF pages | 2288 |
+| Annotated text chunks | 6099 |
+| Indexed documents | 6099 |
+| Embedding dimensions | 384 |
+| Primary language | English |
 
-### Dataset topics
+### Source Documents
+
+| Title | Author / Editor | Year |
+|---|---|---:|
+| Introduction to GIS | Víctor Olaya | 2018 |
+| Principles of Geographic Information Systems | Otto Huisman and Rolf A. de By | 2009 |
+| Fundamentals of GIS: Applications with ArcGIS | Franz Pucha-Cofrep et al. | 2018 |
+| GIS for Dummies | Michael N. DeMers | 2009 |
+| Fundamentals of GIS | Ranju Joshi Pandey | 2021 |
+| Handbook on Geographic Information Systems and Digital Mapping | United Nations Statistics Division | 2000 |
+| GIS Fundamentals: A First Text on Geographic Information Systems | Paul Bolstad | 2016 |
+
+### Knowledge Coverage
 
 - GIS fundamentals
 - Raster and vector data models
-- Geographic and projected coordinate systems
-- Map projections
+- Coordinate systems and map projections
 - Spatial analysis
 - Geoprocessing
 - Cartography
 - Geographic databases
 - Remote sensing
 - Digital mapping
-- GIS applications
+- Applied GIS
 
-### Dataset preparation
+Detailed source information, preprocessing methodology, metadata schema, and dataset statistics are available in [Dataset Documentation](data/dataset_sources.md).
 
-The PDF documents are processed using PyMuPDF.
-
-The preprocessing pipeline includes:
-
-1. PDF text extraction.
-2. Unicode normalization.
-3. Repair of words split across lines.
-4. Whitespace normalization.
-5. Removal of empty passages.
-6. Text chunking.
-7. Metadata annotation.
-8. JSON dataset generation.
-
-### Chunking configuration
-
-- Chunk size: 150 words
-- Chunk overlap: 30 words
-- Minimum chunk length: 20 words
-- Total generated chunks: 6099
-
-### Metadata
-
-Each text chunk contains:
-
-- Unique chunk ID
-- Document ID
-- Source filename
-- Book title
-- Author or editor
-- Publication year
-- PDF page number
-- Language
-- License information
-
-Detailed dataset documentation is available in `data/dataset_sources.md`.
-
-The textbooks are used with permission for this educational project. Redistribution and repository access must comply with the applicable permissions and license conditions.
+The textbooks are used with permission for this educational project. Repository access and redistribution must comply with the applicable permissions and license conditions.
 
 ## 5. System Architecture
 
-GeoAssist consists of two main pipelines.
-
-### Dataset ingestion pipeline
+### Dataset Ingestion Pipeline
 
 ```mermaid
 flowchart TD
-    A[Seven GIS Textbooks] --> B[PDF Text Extraction]
+    A[GIS Textbooks] --> B[PDF Text Extraction]
     B --> C[Text Cleaning]
     C --> D[Chunking and Metadata Annotation]
     D --> E[JSON Dataset]
@@ -127,14 +96,14 @@ flowchart TD
     F --> G[ChromaDB Vector Database]
 ```
 
-### RAG question-answering pipeline
+### RAG Question-Answering Pipeline
 
 ```mermaid
 flowchart TD
     A[User Question] --> B[Streamlit Interface]
     B --> C[Question Embedding]
     C --> D[ChromaDB Semantic Search]
-    D --> E[Top 3 Relevant Passages]
+    D --> E[Top 3 Retrieved Passages]
     E --> F[Augmented Prompt]
     F --> G[Ollama - Llama 3.2 3B]
     G --> H[Generated Answer]
@@ -160,23 +129,50 @@ flowchart TD
 
 ## 7. Technical Implementation
 
-### Embedding client
+### Document Processing
 
-The application uses the all-MiniLM-L6-v2 model to convert text passages and user questions into normalized 384-dimensional vectors.
+PDF documents are processed using PyMuPDF.
 
-### Vector database
+The preprocessing pipeline performs:
 
-ChromaDB is used as a local persistent vector database.
+- Text extraction.
+- Unicode normalization.
+- Repair of words split across lines.
+- Whitespace normalization.
+- Text chunking.
+- Metadata annotation.
+- JSON dataset generation.
 
-The expanded database contains 6099 documents, their embeddings, and associated metadata.
+### Chunking Configuration
 
-- Database path: `data/chroma_db_expanded`
-- Collection name: `gis_knowledge`
-- Ingestion batch size: 100
+| Parameter | Value |
+|---|---:|
+| Chunk size | 150 words |
+| Chunk overlap | 30 words |
+| Minimum chunk length | 20 words |
+
+Each chunk contains source metadata, including the textbook title, author, publication year, PDF page number, language, and license information.
+
+### Embedding Client
+
+The all-MiniLM-L6-v2 model converts text passages and user questions into normalized 384-dimensional vectors.
+
+The same embedding model is used during document ingestion and question retrieval.
+
+### Vector Database
+
+ChromaDB operates as a local persistent vector database.
+
+| Parameter | Value |
+|---|---|
+| Database directory | data/chroma_db_expanded |
+| Collection name | gis_knowledge |
+| Indexed documents | 6099 |
+| Ingestion batch size | 100 |
 
 ### Retrieval
 
-For each user question, the application:
+For each user question, GeoAssist:
 
 1. Generates a question embedding.
 2. Searches the vector database.
@@ -184,19 +180,23 @@ For each user question, the application:
 4. Extracts their source metadata.
 5. Builds an augmented prompt.
 
-### Language model
+### Language Model
 
 Llama 3.2 3B runs locally through Ollama.
 
-The model receives the user question, retrieved context, and instructions to generate concise GIS-specific answers with source citations.
+The model receives the retrieved context and user question, together with instructions to:
 
-The prompt instructs the model to acknowledge insufficient context rather than invent information.
+- Generate concise GIS-specific answers.
+- Use the provided context.
+- Include source references.
+- Avoid inventing facts.
+- Acknowledge insufficient information.
 
-### User interface
+### User Interface
 
 The Streamlit interface provides:
 
-- Conversational question-and-answer interface.
+- Conversational question answering.
 - Expandable source references.
 - Conversation display history.
 - Dynamic knowledge base statistics.
@@ -209,62 +209,78 @@ The Streamlit interface provides:
 GeoAssist/
 ├── app.py
 ├── embeddings_client.py
-├── extract_text.py
 ├── ingest_all_books.py
-├── ingest_dataset.py
 ├── llm_client.py
 ├── prepare_all_books.py
-├── prepare_dataset.py
 ├── rag_pipeline.py
 ├── search_knowledge.py
-├── setup_database.py
 ├── requirements.txt
 ├── evaluation_report.md
-├── README.md
+├── Readme.md
 ├── .gitignore
 └── data/
     ├── source_books/
+    │   ├── gisbook.pdf
+    │   ├── gisbook1.pdf
+    │   ├── gisbook2.pdf
+    │   ├── gisbook3.pdf
+    │   ├── gisbook5.pdf
+    │   ├── gisbook6.pdf
+    │   └── gisbook7.pdf
     ├── dataset_sources.md
     ├── processed/
-    ├── chroma_db/
+    │   └── gis_all_chunks.json
     └── chroma_db_expanded/
 ```
 
-The original single-document scripts are retained to demonstrate the development process.
+### Main Application Components
 
-Generated datasets and vector databases are excluded from version control and can be recreated using the provided scripts.
+| File | Purpose |
+|---|---|
+| app.py | Streamlit user interface |
+| embeddings_client.py | Text embedding generation |
+| prepare_all_books.py | PDF extraction, cleaning, chunking, and metadata annotation |
+| ingest_all_books.py | Embedding generation and vector database ingestion |
+| search_knowledge.py | Semantic similarity search |
+| llm_client.py | Communication with the local language model |
+| rag_pipeline.py | Integration of retrieval and answer generation |
+| requirements.txt | Python dependencies |
+| evaluation_report.md | Functional evaluation results |
+| dataset_sources.md | Dataset documentation |
+
+Generated datasets, vector databases, Python cache files, and virtual environments are excluded from version control.
 
 ## 9. System Requirements
 
-### Software requirements
+### Software Requirements
 
 - Python 3.12
 - Git
 - Ollama
-- Internet connection for initial dependency and model downloads
 - Web browser
+- Internet connection for initial dependency and model downloads
 
-### Tested hardware
+### Tested Hardware
 
 - Intel Core i5-1245U processor
 - 16 GB RAM
 - Windows operating system
 
-A dedicated GPU is not required for the tested configuration.
+The application runs locally without requiring a paid API subscription or API key.
 
 ## 10. Installation and Setup
 
-### Step 1: Clone the repository
+### Step 1: Clone the Repository
 
 Clone the GeoAssist GitHub repository and open its root directory in Visual Studio Code.
 
-### Step 2: Create a virtual environment
+### Step 2: Create a Virtual Environment
 
 ```powershell
 py -3.12 -m venv .venv
 ```
 
-### Step 3: Install Python dependencies
+### Step 3: Install Python Dependencies
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -276,57 +292,59 @@ Download and install Ollama from:
 
 https://ollama.com/download
 
-### Step 5: Download the language model
+### Step 5: Download the Language Model
 
 ```powershell
 ollama pull llama3.2:3b
 ```
 
-### Step 6: Prepare the source documents
+### Step 6: Verify Source Documents
 
-Ensure that the seven authorized PDF textbooks are available in `data/source_books/` using the following filenames:
+Ensure that all seven authorized PDF textbooks are available in:
 
-- gisbook.pdf
-- gisbook1.pdf
-- gisbook2.pdf
-- gisbook3.pdf
-- gisbook5.pdf
-- gisbook6.pdf
-- gisbook7.pdf
+`data/source_books/`
 
-Only enable documents for which appropriate processing permissions are available.
+The filenames must match those specified in the project structure.
 
-### Step 7: Prepare the dataset
+### Step 7: Prepare the Dataset
 
 ```powershell
 .\.venv\Scripts\python.exe prepare_all_books.py
 ```
 
-This generates the annotated JSON dataset.
+Expected output:
 
-### Step 8: Populate the vector database
+- Processed textbooks: 7
+- Generated text chunks: 6099
+
+### Step 8: Populate the Vector Database
 
 ```powershell
 .\.venv\Scripts\python.exe ingest_all_books.py
 ```
 
-This generates embeddings and creates the expanded ChromaDB database.
+Expected output:
 
-### Step 9: Test semantic search
+- Collection: gis_knowledge
+- Stored documents: 6099
+
+The initial embedding model download and database ingestion may take several minutes or longer, depending on hardware and internet connection.
+
+### Step 9: Test Semantic Search
 
 ```powershell
 .\.venv\Scripts\python.exe search_knowledge.py
 ```
 
-### Step 10: Test the RAG pipeline
+### Step 10: Test the RAG Pipeline
+
+Ensure Ollama is running.
 
 ```powershell
 .\.venv\Scripts\python.exe rag_pipeline.py
 ```
 
-### Step 11: Launch the application
-
-Ensure that Ollama is running.
+### Step 11: Launch GeoAssist
 
 ```powershell
 .\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1
@@ -334,55 +352,70 @@ Ensure that Ollama is running.
 
 Open the local application URL displayed in the terminal.
 
+The application sidebar should display:
+
+- Indexed textbooks: 7
+- Indexed text chunks: 6099
+- RAG mode enabled
+
 ## 11. Example Questions
 
+### GIS Fundamentals
+
 - What is the difference between raster and vector data?
-- What is buffer analysis in GIS?
 - What is the difference between geographic and projected coordinate systems?
+
+### Spatial Analysis
+
+- What is buffer analysis in GIS?
 - How can GIS be used to identify suitable locations for a new hospital?
-- What are the main applications of spatial analysis?
 
-## 12. Project Evaluation
+### Knowledge Boundaries
 
-The application was developed and evaluated in two stages.
+- What are the latest AI tools in ArcGIS Pro?
+- How do I bake a chocolate cake?
 
-| Metric | Initial Prototype | Expanded Version |
-|---|---:|---:|
-| Textbooks | 1 | 7 |
-| Source PDF pages | 138 | 2288 |
-| Indexed chunks | 288 | 6099 |
-| Embedding dimensions | 384 | 384 |
-| Retrieved passages | 3 | 3 |
-| Average retrieval distance for raster/vector test | 0.8365 | 0.5899 |
-| Unique sources retrieved for raster/vector test | 1 | 2 |
+The last two questions help demonstrate how the application handles information outside its knowledge base.
 
-The expanded dataset demonstrated improved semantic similarity for the selected raster and vector test question.
+## 12. Evaluation
 
-Six functional test questions were used to evaluate the expanded application.
+GeoAssist was evaluated using six functional test questions covering GIS fundamentals, spatial analysis, practical GIS applications, recent software developments, and unrelated topics.
 
-Results:
+| Evaluation Result | Count |
+|---|---:|
+| Test questions | 6 |
+| Passed | 4 |
+| Partially passed | 2 |
+| Failed | 0 |
 
-- Passed: 4
-- Partially passed: 2
-- Completely failed: 0
+The application successfully demonstrated:
 
-These results represent a qualitative prototype evaluation rather than a formal accuracy benchmark.
+- Semantic retrieval from multiple GIS textbooks.
+- Context-based GIS question answering.
+- Generation of source references.
+- Handling of unrelated questions.
+- Recognition of insufficient knowledge.
+- Practical GIS workflow explanations.
 
-Detailed results are available in `evaluation_report.md`.
+Some answers contained minor inaccuracies or unsupported generalizations.
+
+The evaluation represents qualitative functional testing rather than a formal accuracy benchmark.
+
+Detailed results are available in [Evaluation Report](evaluation_report.md).
 
 ## 13. Limitations
 
 - The local 3B language model has limited reasoning capabilities.
 - Generated answers may contain factual inaccuracies.
 - Source citations are not independently validated.
-- The knowledge base contains textbooks published between 2000 and 2021.
+- The textbooks were published between 2000 and 2021.
 - Recent GIS software features may not be covered.
-- Fixed-size chunking can split sentences or concepts.
+- Fixed-size chunking may split sentences or concepts.
 - PDF extraction does not include OCR or image interpretation.
-- The retrieval system does not apply a relevance threshold.
+- Retrieval does not apply a relevance threshold.
 - Irrelevant passages may be retrieved for unrelated questions.
 - Response generation speed depends on local hardware.
-- Conversation history is displayed but is not passed to the model.
+- Conversation history is displayed but is not passed to the language model.
 - The application does not directly execute GIS tools or geoprocessing operations.
 
 GeoAssist is an educational prototype and should not replace professional verification of GIS information.
@@ -404,16 +437,8 @@ GeoAssist is an educational prototype and should not replace professional verifi
 
 ## 15. Demonstration Video
 
-A short demonstration video will show:
+Video link: https://drive.google.com/drive/folders/15FKr47wh0wqi6rm5gKwbuJWy4s6qVIQe?usp=sharing
 
-- The application interface.
-- The seven-textbook knowledge base.
-- GIS question answering.
-- Source retrieval and references.
-- Practical spatial analysis questions.
-- Handling of unrelated questions.
-
-Video link: To be added.
 
 ## 16. Conclusion
 
