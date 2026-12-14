@@ -1,0 +1,255 @@
+
+{
+  "subset": "development",
+  "retrieval_method": "semantic",
+  "top_k": 3,
+  "annotation_method": "AI-assisted evidence assessment",
+  "researcher_verified": false,
+  "classification_definitions": {
+    "supported": "Sufficient direct or reasonably inferable evidence",
+    "partial": "Relevant but incomplete supporting evidence",
+    "not_supported": "Insufficient evidence for the expected element"
+  },
+  "results": [
+    {
+      "id": "AQ001",
+      "elements": [
+        {
+          "element": 1,
+          "status": "partial",
+          "sources": [1, 2],
+          "reason": "Coordinate systems are described, but assigning coordinate reference information is not explicitly explained."
+        },
+        {
+          "element": 2,
+          "status": "not_supported",
+          "sources": [],
+          "reason": "No explanation that defining a coordinate system leaves coordinate values unchanged."
+        },
+        {
+          "element": 3,
+          "status": "supported",
+          "sources": [3],
+          "reason": "Projection and datum transformations support coordinate transformation through reasonable inference."
+        },
+        {
+          "element": 4,
+          "status": "partial",
+          "sources": [3],
+          "reason": "Input and output datums are discussed, but correct identification of the original CRS is not explicitly stated."
+        }
+      ]
+    },
+    {
+      "id": "AQ002",
+      "elements": [
+        {
+          "element": 1,
+          "status": "supported",
+          "sources": [1, 2],
+          "reason": "Cell-to-cell correspondence and single-cell calculations are explicitly described."
+        },
+        {
+          "element": 2,
+          "status": "supported",
+          "sources": [1, 2],
+          "reason": "Neighborhood operations correspond to focal operations."
+        },
+        {
+          "element": 3,
+          "status": "not_supported",
+          "sources": [],
+          "reason": "Zonal operations are not described."
+        },
+        {
+          "element": 4,
+          "status": "partial",
+          "sources": [1, 2, 3],
+          "reason": "Differences in operation scope are explained, but zonal operations are missing."
+        }
+      ]
+    },
+    {
+      "id": "AQ003",
+      "elements": [
+        {
+          "element": 1,
+          "status": "supported",
+          "sources": [1, 2, 3],
+          "reason": "Positional accuracy is explicitly defined."
+        },
+        {
+          "element": 2,
+          "status": "supported",
+          "sources": [3],
+          "reason": "Attribute accuracy is explicitly defined."
+        },
+        {
+          "element": 3,
+          "status": "supported",
+          "sources": [3],
+          "reason": "Potential independence of positional and attribute accuracy is reasonably inferred."
+        },
+        {
+          "element": 4,
+          "status": "partial",
+          "sources": [3],
+          "reason": "Both are identified as data quality components, but effects on spatial analysis are not explicitly discussed."
+        }
+      ]
+    },
+    {
+      "id": "AQ004",
+      "elements": [
+        {
+          "element": 1,
+          "status": "supported",
+          "sources": [1],
+          "reason": "Spatial joins are explicitly described as joins based on spatial criteria."
+        },
+        {
+          "element": 2,
+          "status": "partial",
+          "sources": [1],
+          "reason": "Spatial relationship examples are provided, but proximity is not explained."
+        },
+        {
+          "element": 3,
+          "status": "supported",
+          "sources": [1],
+          "reason": "Transfer of country attributes to cities is described."
+        },
+        {
+          "element": 4,
+          "status": "not_supported",
+          "sources": [],
+          "reason": "Handling multiple matches in spatial joins is not explained."
+        }
+      ]
+    },
+    {
+      "id": "AQ005",
+      "elements": [
+        {
+          "element": 1,
+          "status": "supported",
+          "sources": [3],
+          "reason": "Polygon overlay is described in the context of regional land-use summaries."
+        },
+        {
+          "element": 2,
+          "status": "supported",
+          "sources": [2],
+          "reason": "An equal-area projection is explicitly recommended."
+        },
+        {
+          "element": 3,
+          "status": "supported",
+          "sources": [2, 3],
+          "reason": "Polygon area calculation following overlay is supported by combined evidence."
+        },
+        {
+          "element": 4,
+          "status": "supported",
+          "sources": [3],
+          "reason": "Cross-tabulation of land-use areas by geographic region is explicitly described."
+        }
+      ]
+    },
+    {
+      "id": "AQ006",
+      "elements": [
+        {
+          "element": 1,
+          "status": "supported",
+          "sources": [1],
+          "reason": "Flow direction from raster cells is explicitly described."
+        },
+        {
+          "element": 2,
+          "status": "supported",
+          "sources": [1, 3],
+          "reason": "Neighboring elevations determine downslope drainage directions."
+        },
+        {
+          "element": 3,
+          "status": "not_supported",
+          "sources": [],
+          "reason": "Upstream cell contributions and flow accumulation are not explained."
+        },
+        {
+          "element": 4,
+          "status": "not_supported",
+          "sources": [],
+          "reason": "No relationship between flow accumulation values and drainage channels is established."
+        }
+      ]
+    },
+    {
+      "id": "AQ007",
+      "elements": [
+        {
+          "element": 1,
+          "status": "partial",
+          "sources": [1],
+          "reason": "Clip is described as intersection and elimination, but boundary-based extraction is not explicitly explained."
+        },
+        {
+          "element": 2,
+          "status": "supported",
+          "sources": [1],
+          "reason": "The spatial AND description supports shared geographic coverage."
+        },
+        {
+          "element": 3,
+          "status": "supported",
+          "sources": [1],
+          "reason": "The spatial OR description supports combined geographic coverage."
+        },
+        {
+          "element": 4,
+          "status": "partial",
+          "sources": [1],
+          "reason": "Differences in attribute handling are mentioned without specific rules."
+        }
+      ]
+    },
+    {
+      "id": "AQ008",
+      "elements": [
+        {
+          "element": 1,
+          "status": "partial",
+          "sources": [3],
+          "reason": "Numerical classification is explained, but alternative classification rules are not described."
+        },
+        {
+          "element": 2,
+          "status": "partial",
+          "sources": [3],
+          "reason": "Value ranges are discussed, but reassignment under different class boundaries is not explicitly explained."
+        },
+        {
+          "element": 3,
+          "status": "supported",
+          "sources": [1, 3],
+          "reason": "Combined evidence supports the influence of classification on spatial representation and interpretation."
+        },
+        {
+          "element": 4,
+          "status": "partial",
+          "sources": [2, 3],
+          "reason": "Appropriateness for the mapped variable is discussed, but data distribution and mapping objectives are not explicitly addressed together."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "question_count": 8,
+    "expected_element_count": 32,
+    "supported": 17,
+    "partial": 10,
+    "not_supported": 5,
+    "fully_supported_fraction": 0.53125
+  }
+}

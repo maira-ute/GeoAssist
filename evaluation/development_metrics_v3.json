@@ -1,0 +1,501 @@
+{
+  "subset": "development",
+  "question_count": 18,
+  "top_k": 3,
+  "summary": {
+    "semantic": {
+      "precision_at_3": 0.7407407407407408,
+      "mrr_at_3": 0.8055555555555556,
+      "relevant_count": 40
+    },
+    "hybrid_v1": {
+      "precision_at_3": 0.7777777777777778,
+      "mrr_at_3": 0.9166666666666666,
+      "relevant_count": 42
+    },
+    "hybrid_v2": {
+      "precision_at_3": 0.8148148148148148,
+      "mrr_at_3": 0.8888888888888888,
+      "relevant_count": 44
+    },
+    "hybrid_v3": {
+      "precision_at_3": 0.8148148148148148,
+      "mrr_at_3": 0.9166666666666666,
+      "relevant_count": 44
+    }
+  },
+  "relative_improvements_percent": {
+    "v1_vs_baseline": {
+      "precision_at_3": 4.999999999999992,
+      "mrr_at_3": 13.793103448275854
+    },
+    "v2_vs_baseline": {
+      "precision_at_3": 9.999999999999984,
+      "mrr_at_3": 10.344827586206886
+    },
+    "v3_vs_baseline": {
+      "precision_at_3": 9.999999999999984,
+      "mrr_at_3": 13.793103448275854
+    },
+    "v3_vs_v1": {
+      "precision_at_3": 4.761904761904755,
+      "mrr_at_3": 0.0
+    },
+    "v3_vs_v2": {
+      "precision_at_3": 0.0,
+      "mrr_at_3": 3.1250000000000013
+    }
+  },
+  "per_question_results": [
+    {
+      "id": "Q001",
+      "category": "fundamentals",
+      "question": "What is a Geographic Information System?",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v1": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v2": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v3": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      }
+    },
+    {
+      "id": "Q002",
+      "category": "fundamentals",
+      "question": "What is the difference between raster and vector data?",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v1": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v2": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v3": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      }
+    },
+    {
+      "id": "Q003",
+      "category": "fundamentals",
+      "question": "What is spatial data?",
+      "semantic": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v1": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v2": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v3": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      }
+    },
+    {
+      "id": "Q004",
+      "category": "fundamentals",
+      "question": "What is attribute data in GIS?",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v1": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v2": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v3": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      }
+    },
+    {
+      "id": "Q007",
+      "category": "fundamentals",
+      "question": "How are geographic features represented using points, lines, and polygons?",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v1": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v2": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v3": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      }
+    },
+    {
+      "id": "Q011",
+      "category": "coordinate_systems",
+      "question": "What is the difference between geographic and projected coordinate systems?",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v1": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v2": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v3": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      }
+    },
+    {
+      "id": "Q012",
+      "category": "coordinate_systems",
+      "question": "What is a geodetic datum?",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v1": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v2": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v3": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      }
+    },
+    {
+      "id": "Q013",
+      "category": "coordinate_systems",
+      "question": "How does the Universal Transverse Mercator coordinate system work?",
+      "semantic": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 0.5,
+        "relevant_count": 2
+      },
+      "hybrid_v1": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v2": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v3": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      }
+    },
+    {
+      "id": "Q018",
+      "category": "coordinate_systems",
+      "question": "What is WGS 84?",
+      "semantic": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v1": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v2": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v3": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      }
+    },
+    {
+      "id": "Q021",
+      "category": "spatial_analysis",
+      "question": "What is buffer analysis in GIS?",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v1": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v2": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v3": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      }
+    },
+    {
+      "id": "Q023",
+      "category": "spatial_analysis",
+      "question": "What is spatial interpolation?",
+      "semantic": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v1": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v2": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v3": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 0.5,
+        "relevant_count": 2
+      }
+    },
+    {
+      "id": "Q024",
+      "category": "spatial_analysis",
+      "question": "How does inverse distance weighting estimate unknown values?",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v1": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v2": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v3": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      }
+    },
+    {
+      "id": "Q025",
+      "category": "spatial_analysis",
+      "question": "What is kriging in geostatistical analysis?",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v1": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v2": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v3": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      }
+    },
+    {
+      "id": "Q033",
+      "category": "terminology",
+      "question": "What is the Modifiable Areal Unit Problem or MAUP?",
+      "semantic": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v1": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v2": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      },
+      "hybrid_v3": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      }
+    },
+    {
+      "id": "Q035",
+      "category": "terminology",
+      "question": "What is a semivariogram?",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v1": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v2": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      },
+      "hybrid_v3": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "relevant_count": 3
+      }
+    },
+    {
+      "id": "Q039",
+      "category": "terminology",
+      "question": "What is the ecological fallacy in spatial analysis?",
+      "semantic": {
+        "precision_at_3": 0.0,
+        "mrr_at_3": 0.0,
+        "relevant_count": 0
+      },
+      "hybrid_v1": {
+        "precision_at_3": 0.3333333333333333,
+        "mrr_at_3": 0.5,
+        "relevant_count": 1
+      },
+      "hybrid_v2": {
+        "precision_at_3": 0.3333333333333333,
+        "mrr_at_3": 0.5,
+        "relevant_count": 1
+      },
+      "hybrid_v3": {
+        "precision_at_3": 0.3333333333333333,
+        "mrr_at_3": 1.0,
+        "relevant_count": 1
+      }
+    },
+    {
+      "id": "Q042",
+      "category": "practical_applications",
+      "question": "How can I identify buildings located within 500 meters of a river?",
+      "semantic": {
+        "precision_at_3": 0.0,
+        "mrr_at_3": 0.0,
+        "relevant_count": 0
+      },
+      "hybrid_v1": {
+        "precision_at_3": 0.0,
+        "mrr_at_3": 0.0,
+        "relevant_count": 0
+      },
+      "hybrid_v2": {
+        "precision_at_3": 0.0,
+        "mrr_at_3": 0.0,
+        "relevant_count": 0
+      },
+      "hybrid_v3": {
+        "precision_at_3": 0.0,
+        "mrr_at_3": 0.0,
+        "relevant_count": 0
+      }
+    },
+    {
+      "id": "Q044",
+      "category": "practical_applications",
+      "question": "How can I estimate rainfall in locations without weather stations?",
+      "semantic": {
+        "precision_at_3": 0.0,
+        "mrr_at_3": 0.0,
+        "relevant_count": 0
+      },
+      "hybrid_v1": {
+        "precision_at_3": 0.3333333333333333,
+        "mrr_at_3": 1.0,
+        "relevant_count": 1
+      },
+      "hybrid_v2": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 0.5,
+        "relevant_count": 2
+      },
+      "hybrid_v3": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0,
+        "relevant_count": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "experiment": "retrieval_depth_optimization",
+  "subset": "development",
+  "annotation_method": "AI-assisted evidence assessment",
+  "researcher_verified": false,
+  "metric_type": "diagnostic",
+  "metrics": {
+    "top_3": {
+      "top_k": 3,
+      "question_count": 8,
+      "chunk_occurrences": 24,
+      "expected_elements": 32,
+      "fully_supported": 17,
+      "partially_supported": 10,
+      "not_supported": 5,
+      "evidence_coverage": 0.53125,
+      "fully_supported_questions": 1,
+      "relative_improvement_percent": 0.0,
+      "absolute_improvement_pp": 0.0
+    },
+    "top_5": {
+      "top_k": 5,
+      "question_count": 8,
+      "chunk_occurrences": 40,
+      "expected_elements": 32,
+      "fully_supported": 21,
+      "partially_supported": 9,
+      "not_supported": 2,
+      "evidence_coverage": 0.65625,
+      "fully_supported_questions": 2,
+      "relative_improvement_percent": 23.52941176470588,
+      "absolute_improvement_pp": 12.5
+    },
+    "top_8": {
+      "top_k": 8,
+      "question_count": 8,
+      "chunk_occurrences": 64,
+      "expected_elements": 32,
+      "fully_supported": 23,
+      "partially_supported": 8,
+      "not_supported": 1,
+      "evidence_coverage": 0.71875,
+      "fully_supported_questions": 3,
+      "relative_improvement_percent": 35.294117647058826,
+      "absolute_improvement_pp": 18.75
+    }
+  },
+  "per_question_results": [
+    {
+      "id": "AQ001",
+      "top_3": 0.25,
+      "top_5": 0.5,
+      "top_8": 0.5
+    },
+    {
+      "id": "AQ002",
+      "top_3": 0.5,
+      "top_5": 0.5,
+      "top_8": 1.0
+    },
+    {
+      "id": "AQ003",
+      "top_3": 0.75,
+      "top_5": 0.75,
+      "top_8": 0.75
+    },
+    {
+      "id": "AQ004",
+      "top_3": 0.5,
+      "top_5": 0.5,
+      "top_8": 0.5
+    },
+    {
+      "id": "AQ005",
+      "top_3": 1.0,
+      "top_5": 1.0,
+      "top_8": 1.0
+    },
+    {
+      "id": "AQ006",
+      "top_3": 0.5,
+      "top_5": 0.75,
+      "top_8": 0.75
+    },
+    {
+      "id": "AQ007",
+      "top_3": 0.5,
+      "top_5": 1.0,
+      "top_8": 1.0
+    },
+    {
+      "id": "AQ008",
+      "top_3": 0.25,
+      "top_5": 0.25,
+      "top_8": 0.25
+    }
+  ],
+  "heldout_questions_processed": 0
+}

@@ -1,0 +1,255 @@
+{
+  "subset": "development",
+  "questions_evaluated": 18,
+  "top_k": 3,
+  "summary": {
+    "semantic": {
+      "precision_at_3": 0.7407407407407407,
+      "mrr_at_3": 0.8055555555555556
+    },
+    "hybrid": {
+      "precision_at_3": 0.7777777777777778,
+      "mrr_at_3": 0.9166666666666666
+    }
+  },
+  "relative_change_percent": {
+    "precision_at_3": 5.000000000000007,
+    "mrr_at_3": 13.793103448275854
+  },
+  "per_question_results": [
+    {
+      "id": "Q001",
+      "question": "What is a Geographic Information System?",
+      "category": "fundamentals",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q002",
+      "question": "What is the difference between raster and vector data?",
+      "category": "fundamentals",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q003",
+      "question": "What is spatial data?",
+      "category": "fundamentals",
+      "semantic": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q004",
+      "question": "What is attribute data in GIS?",
+      "category": "fundamentals",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q007",
+      "question": "How are geographic features represented using points, lines, and polygons?",
+      "category": "fundamentals",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q011",
+      "question": "What is the difference between geographic and projected coordinate systems?",
+      "category": "coordinate_systems",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q012",
+      "question": "What is a geodetic datum?",
+      "category": "coordinate_systems",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q013",
+      "question": "How does the Universal Transverse Mercator coordinate system work?",
+      "category": "coordinate_systems",
+      "semantic": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 0.5
+      },
+      "hybrid": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q018",
+      "question": "What is WGS 84?",
+      "category": "coordinate_systems",
+      "semantic": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q021",
+      "question": "What is buffer analysis in GIS?",
+      "category": "spatial_analysis",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q023",
+      "question": "What is spatial interpolation?",
+      "category": "spatial_analysis",
+      "semantic": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q024",
+      "question": "How does inverse distance weighting estimate unknown values?",
+      "category": "spatial_analysis",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q025",
+      "question": "What is kriging in geostatistical analysis?",
+      "category": "spatial_analysis",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q033",
+      "question": "What is the Modifiable Areal Unit Problem or MAUP?",
+      "category": "terminology",
+      "semantic": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 0.6666666666666666,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q035",
+      "question": "What is a semivariogram?",
+      "category": "terminology",
+      "semantic": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "hybrid": {
+        "precision_at_3": 1.0,
+        "mrr_at_3": 1.0
+      }
+    },
+    {
+      "id": "Q039",
+      "question": "What is the ecological fallacy in spatial analysis?",
+      "category": "terminology",
+      "semantic": {
+        "precision_at_3": 0.0,
+        "mrr_at_3": 0.0
+      },
+      "hybrid": {
+        "precision_at_3": 0.3333333333333333,
+        "mrr_at_3": 0.5
+      }
+    },
+    {
+      "id": "Q042",
+      "question": "How can I identify buildings located within 500 meters of a river?",
+      "category": "practical_applications",
+      "semantic": {
+        "precision_at_3": 0.0,
+        "mrr_at_3": 0.0
+      },
+      "hybrid": {
+        "precision_at_3": 0.0,
+        "mrr_at_3": 0.0
+      }
+    },
+    {
+      "id": "Q044",
+      "question": "How can I estimate rainfall in locations without weather stations?",
+      "category": "practical_applications",
+      "semantic": {
+        "precision_at_3": 0.0,
+        "mrr_at_3": 0.0
+      },
+      "hybrid": {
+        "precision_at_3": 0.3333333333333333,
+        "mrr_at_3": 1.0
+      }
+    }
+  ]
+}

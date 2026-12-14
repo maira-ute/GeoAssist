@@ -1,0 +1,578 @@
+[
+  {
+    "id": "Q001",
+    "category": "fundamentals",
+    "question": "What is a Geographic Information System?",
+    "rewritten_query": "Geographic Information System (GIS) definition, GIS concepts, GIS methods, spatial analysis, mapping, geospatial data, geographic data analysis",
+    "semantic_ids": [
+      "gisbook6_p129_c1",
+      "gisbook6_p195_c3",
+      "gisbook2_p6_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook6_p129_c1",
+      "gisbook5_p9_c2",
+      "gisbook6_p195_c3"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook6_p129_c1",
+      "gisbook5_p9_c2",
+      "gisbook6_p195_c3"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook6_p129_c1",
+      "gisbook1_p516_c2",
+      "gisbook5_p9_c2"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook6_p129_c1",
+      "gisbook_p13_c1",
+      "gisbook1_p516_c2"
+    ],
+    "hybrid_v4_latency_seconds": 4.539426700037438
+  },
+  {
+    "id": "Q002",
+    "category": "fundamentals",
+    "question": "What is the difference between raster and vector data?",
+    "rewritten_query": "(raster vs vector) GIS data types",
+    "semantic_ids": [
+      "gisbook7_p74_c2",
+      "gisbook5_p29_c3",
+      "gisbook7_p75_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook5_p29_c3",
+      "gisbook3_p91_c2",
+      "gisbook7_p583_c1"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook7_p74_c2",
+      "gisbook7_p75_c3",
+      "gisbook3_p91_c1"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook7_p75_c3",
+      "gisbook3_p91_c2",
+      "gisbook5_p41_c2"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook7_p75_c3",
+      "gisbook3_p91_c2",
+      "gisbook5_p41_c2"
+    ],
+    "hybrid_v4_latency_seconds": 2.417151900008321
+  },
+  {
+    "id": "Q003",
+    "category": "fundamentals",
+    "question": "What is spatial data?",
+    "rewritten_query": "spatial data definition",
+    "semantic_ids": [
+      "gisbook5_p23_c4",
+      "gisbook1_p502_c2",
+      "gisbook7_p45_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook5_p23_c4",
+      "gisbook7_p345_c1",
+      "gisbook1_p46_c2"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook6_p200_c1",
+      "gisbook5_p23_c4",
+      "gisbook7_p443_c1"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook6_p200_c1",
+      "gisbook1_p523_c2",
+      "gisbook5_p23_c4"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook6_p200_c1",
+      "gisbook1_p523_c2",
+      "gisbook5_p23_c4"
+    ],
+    "hybrid_v4_latency_seconds": 1.9081803999724798
+  },
+  {
+    "id": "Q004",
+    "category": "fundamentals",
+    "question": "What is attribute data in GIS?",
+    "rewritten_query": "attribute data GIS spatial analysis",
+    "semantic_ids": [
+      "gisbook5_p24_c4",
+      "gisbook5_p59_c3",
+      "gisbook7_p346_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p124_c2",
+      "gisbook1_p371_c2",
+      "gisbook5_p24_c4"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook1_p124_c2",
+      "gisbook1_p179_c1",
+      "gisbook5_p24_c4"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook7_p379_c2",
+      "gisbook7_p346_c1",
+      "gisbook5_p59_c3"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook7_p379_c2",
+      "gisbook7_p346_c1",
+      "gisbook5_p59_c3"
+    ],
+    "hybrid_v4_latency_seconds": 1.799697600014042
+  },
+  {
+    "id": "Q007",
+    "category": "fundamentals",
+    "question": "How are geographic features represented using points, lines, and polygons?",
+    "rewritten_query": "Representation of geographic features using point, line, and polygon data structures in GIS, including spatial reference systems and data formats (e.g. shapefiles, GeoJSON).",
+    "semantic_ids": [
+      "gisbook6_p132_c1",
+      "gisbook3_p100_c1",
+      "gisbook6_p164_c4"
+    ],
+    "hybrid_ids": [
+      "gisbook6_p132_c1",
+      "gisbook3_p100_c1",
+      "gisbook7_p339_c2"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook6_p132_c1",
+      "gisbook6_p198_c2",
+      "gisbook7_p58_c2"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook6_p132_c1",
+      "gisbook3_p38_c1",
+      "gisbook7_p58_c2"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook6_p132_c1",
+      "gisbook3_p38_c1",
+      "gisbook7_p58_c2"
+    ],
+    "hybrid_v4_latency_seconds": 5.886734100000467
+  },
+  {
+    "id": "Q011",
+    "category": "coordinate_systems",
+    "question": "What is the difference between geographic and projected coordinate systems?",
+    "rewritten_query": "(geographic vs projected coordinate systems) spatial reference systems",
+    "semantic_ids": [
+      "gisbook2_p12_c3",
+      "gisbook7_p152_c3",
+      "gisbook6_p146_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p148_c2",
+      "gisbook2_p12_c3",
+      "gisbook7_p135_c1"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook7_p148_c2",
+      "gisbook2_p12_c3",
+      "gisbook7_p148_c1"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook2_p14_c1",
+      "gisbook7_p135_c1",
+      "gisbook7_p148_c1"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook2_p14_c1",
+      "gisbook7_p135_c1",
+      "gisbook1_p206_c1"
+    ],
+    "hybrid_v4_latency_seconds": 3.1227228999487124
+  },
+  {
+    "id": "Q012",
+    "category": "coordinate_systems",
+    "question": "What is a geodetic datum?",
+    "rewritten_query": "geodetic datum\" OR \"spatial reference system\" OR \"coordinate system",
+    "semantic_ids": [
+      "gisbook7_p111_c1",
+      "gisbook_p27_c2",
+      "gisbook2_p7_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p111_c1",
+      "gisbook2_p8_c1",
+      "gisbook6_p146_c4"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook7_p111_c1",
+      "gisbook2_p8_c1",
+      "gisbook5_p131_c2"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook7_p111_c1",
+      "gisbook5_p131_c2",
+      "gisbook6_p146_c4"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook7_p111_c1",
+      "gisbook5_p131_c2",
+      "gisbook6_p146_c4"
+    ],
+    "hybrid_v4_latency_seconds": 3.477264199987985
+  },
+  {
+    "id": "Q013",
+    "category": "coordinate_systems",
+    "question": "How does the Universal Transverse Mercator coordinate system work?",
+    "rewritten_query": "UTM coordinate system, projection, grid system, latitude/longitude conversion, spatial reference, geodetic coordinate system, map projection, grid spacing, UTM zones",
+    "semantic_ids": [
+      "gisbook3_p55_c1",
+      "gisbook7_p142_c1",
+      "gisbook7_p143_c4"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p143_c4",
+      "gisbook3_p55_c1",
+      "gisbook7_p142_c1"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook7_p143_c4",
+      "gisbook3_p55_c1",
+      "gisbook7_p142_c1"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook7_p143_c4",
+      "gisbook3_p55_c2",
+      "gisbook3_p55_c1"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook7_p143_c4",
+      "gisbook3_p55_c2",
+      "gisbook3_p55_c1"
+    ],
+    "hybrid_v4_latency_seconds": 5.839909999980591
+  },
+  {
+    "id": "Q018",
+    "category": "coordinate_systems",
+    "question": "What is WGS 84?",
+    "rewritten_query": "WGS 84",
+    "semantic_ids": [
+      "gisbook7_p117_c1",
+      "gisbook7_p117_c2",
+      "gisbook7_p784_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook2_p70_c2",
+      "gisbook7_p117_c1",
+      "gisbook7_p117_c2"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook2_p70_c2",
+      "gisbook7_p117_c1",
+      "gisbook7_p117_c2"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook5_p131_c2",
+      "gisbook_p27_c1",
+      "gisbook_p30_c1"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook5_p131_c2",
+      "gisbook_p27_c1",
+      "gisbook_p30_c1"
+    ],
+    "hybrid_v4_latency_seconds": 3.409859300008975
+  },
+  {
+    "id": "Q021",
+    "category": "spatial_analysis",
+    "question": "What is buffer analysis in GIS?",
+    "rewritten_query": "Buffer analysis in GIS: spatial buffers, distance calculations, spatial joins, proximity analysis, and related techniques",
+    "semantic_ids": [
+      "gisbook5_p73_c1",
+      "gisbook7_p412_c1",
+      "gisbook3_p209_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook5_p73_c1",
+      "gisbook7_p417_c3",
+      "gisbook7_p412_c1"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook3_p210_c1",
+      "gisbook5_p73_c1",
+      "gisbook1_p396_c2"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook5_p73_c1",
+      "gisbook3_p208_c4",
+      "gisbook7_p412_c1"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook5_p73_c1",
+      "gisbook3_p208_c4",
+      "gisbook7_p412_c1"
+    ],
+    "hybrid_v4_latency_seconds": 3.9548271999810822
+  },
+  {
+    "id": "Q023",
+    "category": "spatial_analysis",
+    "question": "What is spatial interpolation?",
+    "rewritten_query": "spatial interpolation techniques",
+    "semantic_ids": [
+      "gisbook2_p38_c1",
+      "gisbook2_p38_c2",
+      "gisbook1_p524_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p338_c2",
+      "gisbook7_p549_c3",
+      "gisbook2_p38_c1"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook7_p549_c3",
+      "gisbook1_p83_c1",
+      "gisbook1_p338_c2"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook1_p524_c2",
+      "gisbook2_p38_c2",
+      "gisbook7_p535_c1"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook1_p524_c2",
+      "gisbook2_p38_c2",
+      "gisbook7_p535_c1"
+    ],
+    "hybrid_v4_latency_seconds": 2.2432563999900594
+  },
+  {
+    "id": "Q024",
+    "category": "spatial_analysis",
+    "question": "How does inverse distance weighting estimate unknown values?",
+    "rewritten_query": "Inverse distance weighting estimation of unknown values in GIS, including methodological approaches and applications.",
+    "semantic_ids": [
+      "gisbook7_p544_c1",
+      "gisbook1_p334_c1",
+      "gisbook7_p545_c4"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p544_c1",
+      "gisbook1_p334_c1",
+      "gisbook7_p582_c1"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook7_p544_c1",
+      "gisbook7_p582_c1",
+      "gisbook1_p333_c1"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook7_p544_c1",
+      "gisbook7_p582_c1",
+      "gisbook7_p544_c2"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook7_p544_c1",
+      "gisbook7_p582_c1",
+      "gisbook7_p544_c2"
+    ],
+    "hybrid_v4_latency_seconds": 3.3919110999559052
+  },
+  {
+    "id": "Q025",
+    "category": "spatial_analysis",
+    "question": "What is kriging in geostatistical analysis?",
+    "rewritten_query": "Kriging in geostatistics",
+    "semantic_ids": [
+      "gisbook7_p554_c3",
+      "gisbook1_p337_c2",
+      "gisbook1_p337_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p557_c3",
+      "gisbook1_p337_c2",
+      "gisbook7_p554_c3"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook7_p557_c3",
+      "gisbook1_p337_c1",
+      "gisbook7_p554_c3"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook1_p337_c1",
+      "gisbook1_p337_c2",
+      "gisbook7_p554_c3"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook1_p337_c1",
+      "gisbook1_p337_c2",
+      "gisbook7_p554_c3"
+    ],
+    "hybrid_v4_latency_seconds": 2.257646699959878
+  },
+  {
+    "id": "Q033",
+    "category": "terminology",
+    "question": "What is the Modifiable Areal Unit Problem or MAUP?",
+    "rewritten_query": "MAUP definition and discussion in GIS, spatial autocorrelation, and areal unit problems",
+    "semantic_ids": [
+      "gisbook_p106_c2",
+      "gisbook7_p449_c1",
+      "gisbook7_p407_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook_p106_c2",
+      "gisbook7_p449_c1",
+      "gisbook7_p407_c1"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook_p106_c2",
+      "gisbook7_p449_c1",
+      "gisbook7_p407_c1"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook7_p407_c1",
+      "gisbook7_p535_c5",
+      "gisbook_p106_c2"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook7_p407_c1",
+      "gisbook7_p535_c5",
+      "gisbook_p106_c2"
+    ],
+    "hybrid_v4_latency_seconds": 3.6444114000187255
+  },
+  {
+    "id": "Q035",
+    "category": "terminology",
+    "question": "What is a semivariogram?",
+    "rewritten_query": "semivariogram definition",
+    "semantic_ids": [
+      "gisbook7_p556_c1",
+      "gisbook7_p688_c2",
+      "gisbook7_p556_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p556_c1",
+      "gisbook7_p557_c1",
+      "gisbook2_p41_c1"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook7_p556_c1",
+      "gisbook7_p557_c1",
+      "gisbook2_p41_c1"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook7_p556_c2",
+      "gisbook7_p556_c1",
+      "gisbook7_p556_c3"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook7_p556_c2",
+      "gisbook7_p556_c1",
+      "gisbook7_p556_c3"
+    ],
+    "hybrid_v4_latency_seconds": 1.7906882000388578
+  },
+  {
+    "id": "Q039",
+    "category": "terminology",
+    "question": "What is the ecological fallacy in spatial analysis?",
+    "rewritten_query": "Ecological fallacy in spatial analysis",
+    "semantic_ids": [
+      "gisbook1_p4_c3",
+      "gisbook1_p342_c1",
+      "gisbook1_p70_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p4_c3",
+      "gisbook_p107_c1",
+      "gisbook1_p342_c1"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook1_p4_c3",
+      "gisbook_p107_c1",
+      "gisbook1_p342_c1"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook_p107_c1",
+      "gisbook1_p56_c1",
+      "gisbook2_p38_c1"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook_p107_c1",
+      "gisbook1_p56_c1",
+      "gisbook7_p576_c1"
+    ],
+    "hybrid_v4_latency_seconds": 2.2971744999522343
+  },
+  {
+    "id": "Q042",
+    "category": "practical_applications",
+    "question": "How can I identify buildings located within 500 meters of a river?",
+    "rewritten_query": "Building proximity to waterbody within 500m radius",
+    "semantic_ids": [
+      "gisbook3_p179_c3",
+      "gisbook7_p281_c1",
+      "gisbook7_p325_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook3_p179_c3",
+      "gisbook7_p698_c2",
+      "gisbook7_p145_c3"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook3_p179_c3",
+      "gisbook7_p698_c2",
+      "gisbook7_p145_c3"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook3_p96_c3",
+      "gisbook7_p145_c3",
+      "gisbook7_p399_c3"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook3_p96_c3",
+      "gisbook7_p145_c3",
+      "gisbook7_p399_c3"
+    ],
+    "hybrid_v4_latency_seconds": 2.969366999983322
+  },
+  {
+    "id": "Q044",
+    "category": "practical_applications",
+    "question": "How can I estimate rainfall in locations without weather stations?",
+    "rewritten_query": "Rainfall estimation without weather stations: GIS methods (e.g. interpolation, regression, remote sensing) and techniques (e.g. Thiessen polygons, inverse distance weighting)",
+    "semantic_ids": [
+      "gisbook7_p611_c3",
+      "gisbook7_p576_c1",
+      "gisbook7_p652_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p432_c2",
+      "gisbook7_p611_c3",
+      "gisbook3_p247_c3"
+    ],
+    "hybrid_v2_ids": [
+      "gisbook7_p611_c3",
+      "gisbook2_p39_c2",
+      "gisbook7_p535_c2"
+    ],
+    "hybrid_v3_ids": [
+      "gisbook2_p39_c2",
+      "gisbook7_p611_c3",
+      "gisbook6_p196_c4"
+    ],
+    "hybrid_v4_ids": [
+      "gisbook2_p39_c2",
+      "gisbook7_p611_c3",
+      "gisbook6_p196_c4"
+    ],
+    "hybrid_v4_latency_seconds": 5.676067700027488
+  }
+]

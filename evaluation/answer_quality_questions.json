@@ -1,0 +1,243 @@
+
+[
+  {
+    "id": "AQ001",
+    "subset": "development",
+    "category": "coordinate_systems",
+    "question": "What is the difference between defining a coordinate system and reprojecting a spatial dataset?",
+    "expected_elements": [
+      "Defining a coordinate system assigns coordinate reference information.",
+      "Defining a coordinate system does not change existing coordinate values.",
+      "Reprojection transforms coordinates into a different coordinate reference system.",
+      "The original coordinate reference system must be correctly identified before reprojection."
+    ]
+  },
+  {
+    "id": "AQ002",
+    "subset": "development",
+    "category": "raster_analysis",
+    "question": "What is the difference between local, focal and zonal raster operations?",
+    "expected_elements": [
+      "Local operations calculate output values using corresponding input cells.",
+      "Focal operations use values from a neighborhood of cells.",
+      "Zonal operations calculate values using cells belonging to a defined zone.",
+      "The operations differ in the spatial extent of input cells used for calculation."
+    ]
+  },
+  {
+    "id": "AQ003",
+    "subset": "development",
+    "category": "data_quality",
+    "question": "What is the difference between positional accuracy and attribute accuracy in GIS?",
+    "expected_elements": [
+      "Positional accuracy describes how closely mapped locations correspond to actual locations.",
+      "Attribute accuracy describes the correctness of descriptive information.",
+      "A feature may have accurate coordinates but incorrect attributes.",
+      "Both types of accuracy affect the reliability of spatial analysis."
+    ]
+  },
+  {
+    "id": "AQ004",
+    "subset": "development",
+    "category": "spatial_analysis",
+    "question": "How does a spatial join transfer information between two feature datasets?",
+    "expected_elements": [
+      "A spatial join matches features based on spatial relationships.",
+      "Spatial relationships may include intersection, containment or proximity.",
+      "Attributes from matching features are transferred or summarized.",
+      "The treatment of multiple matches depends on the join configuration."
+    ]
+  },
+  {
+    "id": "AQ005",
+    "subset": "development",
+    "category": "practical_applications",
+    "question": "How can I calculate the total area of each land-use category within administrative districts?",
+    "expected_elements": [
+      "Overlay land-use polygons with administrative district boundaries.",
+      "Use an appropriate coordinate system or area calculation method.",
+      "Calculate the area of the resulting polygon portions.",
+      "Summarize areas by district and land-use category."
+    ]
+  },
+  {
+    "id": "AQ006",
+    "subset": "development",
+    "category": "raster_analysis",
+    "question": "How are flow direction and flow accumulation derived from a digital elevation model?",
+    "expected_elements": [
+      "Flow direction identifies the direction in which water drains from a cell.",
+      "Elevation differences determine downslope drainage directions.",
+      "Flow accumulation measures contributing upstream cells or their weighted contributions.",
+      "High flow accumulation values can help identify drainage channels."
+    ]
+  },
+  {
+    "id": "AQ007",
+    "subset": "development",
+    "category": "vector_analysis",
+    "question": "What is the difference between clip, intersect and union operations in vector GIS?",
+    "expected_elements": [
+      "Clip extracts input features within a specified boundary.",
+      "Intersect retains areas or features shared by the inputs.",
+      "Union preserves the combined polygon coverage of the inputs.",
+      "Intersect and union combine relevant attributes from participating input layers."
+    ]
+  },
+  {
+    "id": "AQ008",
+    "subset": "development",
+    "category": "cartography",
+    "question": "Why can different data classification methods produce different interpretations of the same thematic map?",
+    "expected_elements": [
+      "Classification methods divide numerical values into classes using different rules.",
+      "Different class boundaries can assign the same value to different classes.",
+      "The selected classification affects the visual representation of spatial patterns.",
+      "Classification should be selected according to data distribution and mapping objectives."
+    ]
+  },
+  {
+    "id": "AQ009",
+    "subset": "held_out",
+    "category": "coordinate_systems",
+    "question": "Why might two datasets representing the same geographic features appear shifted relative to each other?",
+    "expected_elements": [
+      "The datasets may use different coordinate reference systems.",
+      "Different geodetic datums or incorrect datum transformations may cause displacement.",
+      "Georeferencing or positional accuracy errors may contribute to misalignment.",
+      "Coordinate reference information and data accuracy should be checked before correcting the displacement."
+    ]
+  },
+  {
+    "id": "AQ010",
+    "subset": "held_out",
+    "category": "raster_analysis",
+    "question": "What is the difference between slope and aspect in terrain analysis?",
+    "expected_elements": [
+      "Slope measures the steepness of the terrain.",
+      "Aspect describes the direction a terrain surface faces.",
+      "Both can be derived from elevation data.",
+      "Slope and aspect represent different characteristics of the same terrain surface."
+    ]
+  },
+  {
+    "id": "AQ011",
+    "subset": "held_out",
+    "category": "data_quality",
+    "question": "Why is combining spatial datasets collected at different map scales potentially problematic?",
+    "expected_elements": [
+      "Different map scales represent different levels of geographic detail.",
+      "Features may have different positional accuracy or generalization.",
+      "Combining datasets can introduce boundary mismatches or misleading precision.",
+      "The analysis should account for source scale and data limitations."
+    ]
+  },
+  {
+    "id": "AQ012",
+    "subset": "held_out",
+    "category": "spatial_analysis",
+    "question": "How does a point-in-polygon operation assign geographic areas to point features?",
+    "expected_elements": [
+      "The operation evaluates the spatial relationship between points and polygons.",
+      "It identifies the polygon containing each point.",
+      "Polygon identifiers or attributes can be assigned to matching points.",
+      "Points outside polygons or on boundaries require appropriate handling."
+    ]
+  },
+  {
+    "id": "AQ013",
+    "subset": "held_out",
+    "category": "practical_applications",
+    "question": "How can GIS calculate population density for administrative areas?",
+    "expected_elements": [
+      "Obtain population counts associated with administrative areas.",
+      "Calculate or obtain the area of each administrative unit.",
+      "Divide population by area using consistent units.",
+      "Represent or compare the resulting population density values."
+    ]
+  },
+  {
+    "id": "AQ014",
+    "subset": "held_out",
+    "category": "vector_analysis",
+    "question": "What is the purpose of dissolving polygon features based on a shared attribute?",
+    "expected_elements": [
+      "Dissolve groups polygon features according to a shared attribute.",
+      "Internal boundaries between adjacent polygons in the same group are removed.",
+      "The operation creates aggregated geographic features.",
+      "Attributes may be summarized during aggregation."
+    ]
+  },
+  {
+    "id": "AQ015",
+    "subset": "held_out",
+    "category": "cartography",
+    "question": "What is the difference between equal interval and quantile classification in thematic mapping?",
+    "expected_elements": [
+      "Equal interval classification divides the numerical range into equal-width classes.",
+      "Quantile classification aims to place approximately equal numbers of observations in each class.",
+      "Equal interval classes may contain different numbers of observations.",
+      "Quantile classes may have different numerical widths."
+    ]
+  },
+  {
+    "id": "AQ016",
+    "subset": "held_out",
+    "category": "practical_applications",
+    "question": "How can GIS identify road segments that intersect a flood hazard zone?",
+    "expected_elements": [
+      "Obtain a road network layer and flood hazard polygons.",
+      "Ensure spatial compatibility between the datasets.",
+      "Apply a spatial intersection or overlay operation.",
+      "Identify or extract the road segments located within the flood hazard zone."
+    ]
+  },
+  {
+    "id": "AQ017",
+    "subset": "held_out",
+    "category": "raster_analysis",
+    "question": "What factors should be considered before combining two raster datasets in a cell-by-cell calculation?",
+    "expected_elements": [
+      "The raster coordinate reference systems must be compatible.",
+      "Cell sizes or spatial resolutions must be compatible.",
+      "Raster grids must be spatially aligned.",
+      "Spatial extent and NoData handling must be considered."
+    ]
+  },
+  {
+    "id": "AQ018",
+    "subset": "held_out",
+    "category": "data_quality",
+    "question": "How does error propagation affect the reliability of GIS analysis results?",
+    "expected_elements": [
+      "Input spatial datasets contain uncertainty or measurement errors.",
+      "Processing operations can transfer input errors into output datasets.",
+      "Combining multiple datasets can accumulate or amplify uncertainty.",
+      "Output reliability depends on input quality and the analysis methods used."
+    ]
+  },
+  {
+    "id": "AQ019",
+    "subset": "held_out",
+    "category": "spatial_analysis",
+    "question": "What is the difference between Euclidean distance and cost distance in GIS?",
+    "expected_elements": [
+      "Euclidean distance measures straight-line distance.",
+      "Cost distance measures accumulated travel cost or resistance.",
+      "Cost distance incorporates spatial variation in movement difficulty.",
+      "The least-cost route may differ from the geometrically shortest route."
+    ]
+  },
+  {
+    "id": "AQ020",
+    "subset": "held_out",
+    "category": "practical_applications",
+    "question": "How can GIS calculate the percentage of protected land within each administrative region?",
+    "expected_elements": [
+      "Obtain protected-area polygons and administrative region boundaries.",
+      "Overlay protected areas with administrative regions.",
+      "Calculate protected area within each region and the total region area without double-counting overlapping protected areas.",
+      "Divide protected area by total region area and multiply by 100."
+    ]
+  }
+]

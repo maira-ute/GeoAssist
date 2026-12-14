@@ -1,0 +1,1131 @@
+{
+  "subset": "development",
+  "pipeline": "baseline",
+  "annotation_method": "AI-assisted draft; researcher review required",
+  "researcher_verified": false,
+  "rules": {
+    "completeness": "Correct expected elements, contradictions receive zero; partial coverage receives zero",
+    "claims": "Distinct substantive claims, including false source attributions; repeated statements merged where possible; citation groups assigned to preceding paragraph or list when reasonably clear; unsupported includes incorrect claims and claims not established by context",
+    "citation_correctness": "Supported claim-source pairs divided by all claim-source pairs; uncited factual answers score zero; no-claim answers excluded",
+    "aggregation": "Micro totals and per-run scores; no-claim answers excluded from claim metrics"
+  },
+  "results": [
+    {
+      "id": "AQ001",
+      "run": 1,
+      "expected_elements_covered": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "CRS provides standardized spatial framework and coordinate values",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "claim": "Reprojection transforms to another CRS",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        },
+        {
+          "claim": "Datum transformation is always required",
+          "supported": false,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Reprojection may change coordinate values",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ002",
+      "run": 1,
+      "expected_elements_covered": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Sources classify operations as local, neighborhood and global",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "claim": "Data models influence operations",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ003",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Positional accuracy compares actual and mapped location",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Attribute accuracy compares true and recorded values",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Attribute accuracy may be reported by mean error or quantile",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Precision concerns measurement consistency",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ004",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Spatial join matches spatial relationships",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Transfers attributes of matched features",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Requires creating common SRS",
+          "supported": false,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Also called spatial merge",
+          "supported": false,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ005",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Overlay land use and districts",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Cross-tabulate and total by district and class",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Prefer more accurate official area figures when available",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ006",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "DEM neighboring elevations used for direction",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Direction code indicates water movement",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Flow direction starts at outlet and moves uphill",
+          "supported": false,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Same uphill process determines drainage network",
+          "supported": false,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ007",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Clip removes areas outside boundary",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Intersect retains overlap",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Union combines spatial extent",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Operations derive from set theory and are common",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Choice depends on application",
+          "supported": true,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ008",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Classification groups similar values using varying rules",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Classification resembles statistical variance grouping",
+          "supported": true,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Different classification changes symbol assignments and interpretation",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Automated classification can be inappropriate",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ001",
+      "run": 2,
+      "expected_elements_covered": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Standard CRS examples UTM and State Plane",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        },
+        {
+          "claim": "Defining CRS entails choosing projection defining coordinate values",
+          "supported": false,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Reprojection transforms coordinates between systems",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Reprojection facilitates compatibility",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Datum transformation always required",
+          "supported": false,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ002",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Local uses single cell",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Neighborhood uses group of cells",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Global uses all cells",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Focal uses neighborhood",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Source 3 explicitly mentions focal",
+          "supported": false,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Source 2 mentions zonal vector operations",
+          "supported": false,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Zonal uses defined area",
+          "supported": false,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ003",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Positional accuracy compares coordinates with true locations",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "claim": "Attribute accuracy compares recorded and true attributes",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Landcover and soil nitrogen are attribute examples",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ004",
+      "run": 2,
+      "expected_elements_covered": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Spatial join matches spatial relationships",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Requires creating common SRS",
+          "supported": false,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Combines matched attributes",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Spatial matching typically uses common ID",
+          "supported": false,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ005",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Overlay land use and districts",
+          "supported": true,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Use area field to total by district and class",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ006",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Flow direction compares DEM cells with neighbors",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3
+          ],
+          "supported_cited_sources": [
+            1,
+            3
+          ]
+        },
+        {
+          "claim": "Direction code based on elevation drop",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Flow accumulation is uphill catchment delineation",
+          "supported": false,
+          "cited_sources": [
+            1,
+            3
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ007",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Clip removes outside boundary",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Clip combines attribute layers",
+          "supported": false,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Intersect retains overlap",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Union retains overlap only despite OR label",
+          "supported": false,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Operations differ in extent and attribute handling",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ008",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Classification groups similar values in varying ways",
+          "supported": true,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Different methods change symbol assignments",
+          "supported": true,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Statistical variance criteria and different symbol assignment algorithms",
+          "supported": true,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Map interpretation varies with classification",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ001",
+      "run": 3,
+      "expected_elements_covered": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Standard coordinate framework defines values",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Defining CRS entails selecting projection and datum",
+          "supported": false,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Reprojection transforms coordinates between systems",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        },
+        {
+          "claim": "Datum transformation needed when datums differ",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Reprojection accommodates CRS or datum changes",
+          "supported": true,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ002",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Local uses single cell",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Context categorizes local neighborhood global",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ003",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Positional accuracy compares coordinates with true positions",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3
+          ],
+          "supported_cited_sources": [
+            1,
+            3
+          ]
+        },
+        {
+          "claim": "Attribute accuracy compares measured and true attributes",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        },
+        {
+          "claim": "Attribute accuracy may use mean error or quantile",
+          "supported": true,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ004",
+      "run": 3,
+      "expected_elements_covered": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Spatial join matches spatial relationships",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Spatial join uses common field",
+          "supported": false,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Combines matched attributes",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Spatial join supports listed relational join types",
+          "supported": false,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ005",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Overlay land use and districts",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Cross-tabulate area totals by class and district",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        },
+        {
+          "claim": "Prefer accurate official area figures when available",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ006",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Flow direction compares DEM elevations",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Code indicates direction of water movement",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Flow accumulation is uphill search from outlet",
+          "supported": false,
+          "cited_sources": [
+            1,
+            2
+          ],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ007",
+      "run": 3,
+      "expected_elements_covered": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Clip boundary described as feature being clipped rather than clipping boundary",
+          "supported": false,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Intersect retains overlap",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Union retains either input coverage",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Operations differ in extent and attribute handling and are common",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ008",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Classification groups similar values in varying ways",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Classification resembles statistics with continuous data complexity",
+          "supported": true,
+          "cited_sources": [
+            2
+          ],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Automated classification can mislead",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Manual classification should consider mapped variable",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Appropriate classification supports meaningful representation",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+
+{
+  "experiment": "retrieval_depth_optimization",
+  "subset": "development",
+  "annotation_method": "AI-assisted evidence assessment",
+  "researcher_verified": false,
+  "question_count": 8,
+  "expected_elements_per_question": 4,
+  "classification_definitions": {
+    "supported": "Sufficient evidence to establish the expected element.",
+    "partial": "Relevant evidence exists but important details are missing.",
+    "not_supported": "Insufficient evidence to establish the expected element."
+  },
+  "results": [
+    {
+      "id": "AQ001",
+      "top_3": ["partial", "not_supported", "supported", "partial"],
+      "top_5": ["partial", "not_supported", "supported", "supported"],
+      "top_8": ["partial", "not_supported", "supported", "supported"]
+    },
+    {
+      "id": "AQ002",
+      "top_3": ["supported", "supported", "not_supported", "partial"],
+      "top_5": ["supported", "supported", "not_supported", "partial"],
+      "top_8": ["supported", "supported", "supported", "supported"]
+    },
+    {
+      "id": "AQ003",
+      "top_3": ["supported", "supported", "supported", "partial"],
+      "top_5": ["supported", "supported", "supported", "partial"],
+      "top_8": ["supported", "supported", "supported", "partial"]
+    },
+    {
+      "id": "AQ004",
+      "top_3": ["supported", "partial", "supported", "not_supported"],
+      "top_5": ["supported", "partial", "supported", "partial"],
+      "top_8": ["supported", "partial", "supported", "partial"]
+    },
+    {
+      "id": "AQ005",
+      "top_3": ["supported", "supported", "supported", "supported"],
+      "top_5": ["supported", "supported", "supported", "supported"],
+      "top_8": ["supported", "supported", "supported", "supported"]
+    },
+    {
+      "id": "AQ006",
+      "top_3": ["supported", "supported", "not_supported", "not_supported"],
+      "top_5": ["supported", "supported", "supported", "partial"],
+      "top_8": ["supported", "supported", "supported", "partial"]
+    },
+    {
+      "id": "AQ007",
+      "top_3": ["partial", "supported", "supported", "partial"],
+      "top_5": ["supported", "supported", "supported", "supported"],
+      "top_8": ["supported", "supported", "supported", "supported"]
+    },
+    {
+      "id": "AQ008",
+      "top_3": ["partial", "partial", "supported", "partial"],
+      "top_5": ["partial", "partial", "supported", "partial"],
+      "top_8": ["partial", "partial", "supported", "partial"]
+    }
+  ]
+}

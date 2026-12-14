@@ -1,0 +1,256 @@
+{
+  "development": [
+    {
+      "id": "Q001",
+      "category": "fundamentals",
+      "question": "What is a Geographic Information System?"
+    },
+    {
+      "id": "Q002",
+      "category": "fundamentals",
+      "question": "What is the difference between raster and vector data?"
+    },
+    {
+      "id": "Q003",
+      "category": "fundamentals",
+      "question": "What is spatial data?"
+    },
+    {
+      "id": "Q004",
+      "category": "fundamentals",
+      "question": "What is attribute data in GIS?"
+    },
+    {
+      "id": "Q007",
+      "category": "fundamentals",
+      "question": "How are geographic features represented using points, lines, and polygons?"
+    },
+    {
+      "id": "Q011",
+      "category": "coordinate_systems",
+      "question": "What is the difference between geographic and projected coordinate systems?"
+    },
+    {
+      "id": "Q012",
+      "category": "coordinate_systems",
+      "question": "What is a geodetic datum?"
+    },
+    {
+      "id": "Q013",
+      "category": "coordinate_systems",
+      "question": "How does the Universal Transverse Mercator coordinate system work?"
+    },
+    {
+      "id": "Q018",
+      "category": "coordinate_systems",
+      "question": "What is WGS 84?"
+    },
+    {
+      "id": "Q021",
+      "category": "spatial_analysis",
+      "question": "What is buffer analysis in GIS?"
+    },
+    {
+      "id": "Q023",
+      "category": "spatial_analysis",
+      "question": "What is spatial interpolation?"
+    },
+    {
+      "id": "Q024",
+      "category": "spatial_analysis",
+      "question": "How does inverse distance weighting estimate unknown values?"
+    },
+    {
+      "id": "Q025",
+      "category": "spatial_analysis",
+      "question": "What is kriging in geostatistical analysis?"
+    },
+    {
+      "id": "Q033",
+      "category": "terminology",
+      "question": "What is the Modifiable Areal Unit Problem or MAUP?"
+    },
+    {
+      "id": "Q035",
+      "category": "terminology",
+      "question": "What is a semivariogram?"
+    },
+    {
+      "id": "Q039",
+      "category": "terminology",
+      "question": "What is the ecological fallacy in spatial analysis?"
+    },
+    {
+      "id": "Q042",
+      "category": "practical_applications",
+      "question": "How can I identify buildings located within 500 meters of a river?"
+    },
+    {
+      "id": "Q044",
+      "category": "practical_applications",
+      "question": "How can I estimate rainfall in locations without weather stations?"
+    }
+  ],
+  "held_out": [
+    {
+      "id": "Q005",
+      "category": "fundamentals",
+      "question": "What is topology in GIS?"
+    },
+    {
+      "id": "Q006",
+      "category": "fundamentals",
+      "question": "What determines the spatial resolution of a raster?"
+    },
+    {
+      "id": "Q008",
+      "category": "fundamentals",
+      "question": "What is metadata and why is it important in GIS?"
+    },
+    {
+      "id": "Q009",
+      "category": "fundamentals",
+      "question": "What is the relationship between map scale and geographic detail?"
+    },
+    {
+      "id": "Q010",
+      "category": "fundamentals",
+      "question": "What is the difference between spatial and attribute queries?"
+    },
+    {
+      "id": "Q014",
+      "category": "coordinate_systems",
+      "question": "What is an equal-area map projection?"
+    },
+    {
+      "id": "Q015",
+      "category": "coordinate_systems",
+      "question": "What properties are preserved by conformal map projections?"
+    },
+    {
+      "id": "Q016",
+      "category": "coordinate_systems",
+      "question": "Why do map projections introduce distortion?"
+    },
+    {
+      "id": "Q017",
+      "category": "coordinate_systems",
+      "question": "What is the difference between a geoid and an ellipsoid?"
+    },
+    {
+      "id": "Q019",
+      "category": "coordinate_systems",
+      "question": "What is georeferencing in GIS?"
+    },
+    {
+      "id": "Q020",
+      "category": "coordinate_systems",
+      "question": "Why should spatial datasets use compatible coordinate reference systems before overlay analysis?"
+    },
+    {
+      "id": "Q022",
+      "category": "spatial_analysis",
+      "question": "How does spatial overlay analysis work?"
+    },
+    {
+      "id": "Q026",
+      "category": "spatial_analysis",
+      "question": "What is spatial autocorrelation?"
+    },
+    {
+      "id": "Q027",
+      "category": "spatial_analysis",
+      "question": "How is slope calculated from elevation data?"
+    },
+    {
+      "id": "Q028",
+      "category": "spatial_analysis",
+      "question": "What is viewshed analysis?"
+    },
+    {
+      "id": "Q029",
+      "category": "spatial_analysis",
+      "question": "How does network analysis determine the shortest path?"
+    },
+    {
+      "id": "Q030",
+      "category": "spatial_analysis",
+      "question": "What is map algebra in raster analysis?"
+    },
+    {
+      "id": "Q031",
+      "category": "terminology",
+      "question": "What is a Triangulated Irregular Network or TIN?"
+    },
+    {
+      "id": "Q032",
+      "category": "terminology",
+      "question": "What is a Digital Elevation Model or DEM?"
+    },
+    {
+      "id": "Q034",
+      "category": "terminology",
+      "question": "What does Moran's I measure?"
+    },
+    {
+      "id": "Q036",
+      "category": "terminology",
+      "question": "How does nearest-neighbor raster resampling work?"
+    },
+    {
+      "id": "Q037",
+      "category": "terminology",
+      "question": "What is bilinear interpolation in raster resampling?"
+    },
+    {
+      "id": "Q038",
+      "category": "terminology",
+      "question": "What are sliver polygons in GIS overlay operations?"
+    },
+    {
+      "id": "Q040",
+      "category": "terminology",
+      "question": "What is a choropleth map?"
+    },
+    {
+      "id": "Q041",
+      "category": "practical_applications",
+      "question": "How can GIS help identify suitable locations for a new hospital?"
+    },
+    {
+      "id": "Q043",
+      "category": "practical_applications",
+      "question": "How can GIS be used to delineate a watershed from elevation data?"
+    },
+    {
+      "id": "Q045",
+      "category": "practical_applications",
+      "question": "How can GIS identify areas that are visible from an observation tower?"
+    },
+    {
+      "id": "Q046",
+      "category": "practical_applications",
+      "question": "How can I combine several environmental criteria to identify suitable land for development?"
+    },
+    {
+      "id": "Q047",
+      "category": "practical_applications",
+      "question": "How can GIS help analyze accessibility to public services?"
+    },
+    {
+      "id": "Q048",
+      "category": "practical_applications",
+      "question": "How can I convert a scanned paper map into geographically referenced digital data?"
+    },
+    {
+      "id": "Q049",
+      "category": "practical_applications",
+      "question": "How can GIS help identify changes in land use over time?"
+    },
+    {
+      "id": "Q050",
+      "category": "practical_applications",
+      "question": "How can I detect gaps and overlaps between adjacent land parcel polygons?"
+    }
+  ]
+}

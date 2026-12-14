@@ -1,0 +1,752 @@
+[
+  {
+    "id": "Q001",
+    "category": "fundamentals",
+    "question": "What is a Geographic Information System?",
+    "semantic_ids": [
+      "gisbook6_p129_c1",
+      "gisbook6_p195_c3",
+      "gisbook2_p6_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook6_p129_c1",
+      "gisbook5_p9_c2",
+      "gisbook6_p195_c3"
+    ]
+  },
+  {
+    "id": "Q002",
+    "category": "fundamentals",
+    "question": "What is the difference between raster and vector data?",
+    "semantic_ids": [
+      "gisbook7_p74_c2",
+      "gisbook5_p29_c3",
+      "gisbook7_p75_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook5_p29_c3",
+      "gisbook3_p91_c2",
+      "gisbook7_p583_c1"
+    ]
+  },
+  {
+    "id": "Q003",
+    "category": "fundamentals",
+    "question": "What is spatial data?",
+    "semantic_ids": [
+      "gisbook5_p23_c4",
+      "gisbook1_p502_c2",
+      "gisbook7_p45_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook5_p23_c4",
+      "gisbook7_p345_c1",
+      "gisbook1_p46_c2"
+    ]
+  },
+  {
+    "id": "Q004",
+    "category": "fundamentals",
+    "question": "What is attribute data in GIS?",
+    "semantic_ids": [
+      "gisbook5_p24_c4",
+      "gisbook5_p59_c3",
+      "gisbook7_p346_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p124_c2",
+      "gisbook1_p371_c2",
+      "gisbook5_p24_c4"
+    ]
+  },
+  {
+    "id": "Q005",
+    "category": "fundamentals",
+    "question": "What is topology in GIS?",
+    "semantic_ids": [
+      "gisbook6_p200_c7",
+      "gisbook5_p38_c1",
+      "gisbook6_p76_c5"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p65_c2",
+      "gisbook5_p43_c1",
+      "gisbook6_p200_c7"
+    ]
+  },
+  {
+    "id": "Q006",
+    "category": "fundamentals",
+    "question": "What determines the spatial resolution of a raster?",
+    "semantic_ids": [
+      "gisbook5_p33_c3",
+      "gisbook2_p76_c2",
+      "gisbook5_p33_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook5_p33_c2",
+      "gisbook5_p33_c3",
+      "gisbook3_p96_c1"
+    ]
+  },
+  {
+    "id": "Q007",
+    "category": "fundamentals",
+    "question": "How are geographic features represented using points, lines, and polygons?",
+    "semantic_ids": [
+      "gisbook6_p132_c1",
+      "gisbook3_p100_c1",
+      "gisbook6_p164_c4"
+    ],
+    "hybrid_ids": [
+      "gisbook6_p132_c1",
+      "gisbook3_p100_c1",
+      "gisbook7_p339_c2"
+    ]
+  },
+  {
+    "id": "Q008",
+    "category": "fundamentals",
+    "question": "What is metadata and why is it important in GIS?",
+    "semantic_ids": [
+      "gisbook7_p723_c1",
+      "gisbook_p64_c1",
+      "gisbook1_p282_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p282_c1",
+      "gisbook7_p723_c1",
+      "gisbook7_p654_c2"
+    ]
+  },
+  {
+    "id": "Q009",
+    "category": "fundamentals",
+    "question": "What is the relationship between map scale and geographic detail?",
+    "semantic_ids": [
+      "gisbook1_p113_c1",
+      "gisbook1_p445_c2",
+      "gisbook_p32_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p113_c1",
+      "gisbook1_p445_c2",
+      "gisbook_p32_c1"
+    ]
+  },
+  {
+    "id": "Q010",
+    "category": "fundamentals",
+    "question": "What is the difference between spatial and attribute queries?",
+    "semantic_ids": [
+      "gisbook5_p48_c2",
+      "gisbook5_p50_c2",
+      "gisbook5_p58_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook5_p48_c1",
+      "gisbook5_p48_c2",
+      "gisbook5_p61_c3"
+    ]
+  },
+  {
+    "id": "Q011",
+    "category": "coordinate_systems",
+    "question": "What is the difference between geographic and projected coordinate systems?",
+    "semantic_ids": [
+      "gisbook2_p12_c3",
+      "gisbook7_p152_c3",
+      "gisbook6_p146_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p148_c2",
+      "gisbook2_p12_c3",
+      "gisbook7_p135_c1"
+    ]
+  },
+  {
+    "id": "Q012",
+    "category": "coordinate_systems",
+    "question": "What is a geodetic datum?",
+    "semantic_ids": [
+      "gisbook7_p111_c1",
+      "gisbook_p27_c2",
+      "gisbook2_p7_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p111_c1",
+      "gisbook2_p8_c1",
+      "gisbook6_p146_c4"
+    ]
+  },
+  {
+    "id": "Q013",
+    "category": "coordinate_systems",
+    "question": "How does the Universal Transverse Mercator coordinate system work?",
+    "semantic_ids": [
+      "gisbook3_p55_c1",
+      "gisbook7_p142_c1",
+      "gisbook7_p143_c4"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p143_c4",
+      "gisbook3_p55_c1",
+      "gisbook7_p142_c1"
+    ]
+  },
+  {
+    "id": "Q014",
+    "category": "coordinate_systems",
+    "question": "What is an equal-area map projection?",
+    "semantic_ids": [
+      "gisbook1_p224_c1",
+      "gisbook1_p223_c3",
+      "gisbook1_p225_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p225_c1",
+      "gisbook1_p223_c2",
+      "gisbook1_p223_c1"
+    ]
+  },
+  {
+    "id": "Q015",
+    "category": "coordinate_systems",
+    "question": "What properties are preserved by conformal map projections?",
+    "semantic_ids": [
+      "gisbook1_p223_c3",
+      "gisbook1_p223_c2",
+      "gisbook1_p224_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook_p29_c2",
+      "gisbook1_p223_c2",
+      "gisbook1_p224_c1"
+    ]
+  },
+  {
+    "id": "Q016",
+    "category": "coordinate_systems",
+    "question": "Why do map projections introduce distortion?",
+    "semantic_ids": [
+      "gisbook1_p220_c1",
+      "gisbook7_p133_c1",
+      "gisbook7_p133_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p220_c1",
+      "gisbook7_p147_c1",
+      "gisbook7_p133_c1"
+    ]
+  },
+  {
+    "id": "Q017",
+    "category": "coordinate_systems",
+    "question": "What is the difference between a geoid and an ellipsoid?",
+    "semantic_ids": [
+      "gisbook7_p716_c1",
+      "gisbook2_p13_c2",
+      "gisbook_p27_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p192_c1",
+      "gisbook_p27_c1",
+      "gisbook7_p716_c1"
+    ]
+  },
+  {
+    "id": "Q018",
+    "category": "coordinate_systems",
+    "question": "What is WGS 84?",
+    "semantic_ids": [
+      "gisbook7_p117_c1",
+      "gisbook7_p117_c2",
+      "gisbook7_p784_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook2_p70_c2",
+      "gisbook7_p117_c1",
+      "gisbook7_p117_c2"
+    ]
+  },
+  {
+    "id": "Q019",
+    "category": "coordinate_systems",
+    "question": "What is georeferencing in GIS?",
+    "semantic_ids": [
+      "gisbook1_p32_c1",
+      "gisbook1_p517_c1",
+      "gisbook_p13_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook2_p14_c1",
+      "gisbook1_p32_c1",
+      "gisbook2_p14_c2"
+    ]
+  },
+  {
+    "id": "Q020",
+    "category": "coordinate_systems",
+    "question": "Why should spatial datasets use compatible coordinate reference systems before overlay analysis?",
+    "semantic_ids": [
+      "gisbook1_p376_c2",
+      "gisbook7_p418_c2",
+      "gisbook1_p376_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p420_c1",
+      "gisbook1_p206_c1",
+      "gisbook1_p376_c2"
+    ]
+  },
+  {
+    "id": "Q021",
+    "category": "spatial_analysis",
+    "question": "What is buffer analysis in GIS?",
+    "semantic_ids": [
+      "gisbook5_p73_c1",
+      "gisbook7_p412_c1",
+      "gisbook3_p209_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook5_p73_c1",
+      "gisbook7_p417_c3",
+      "gisbook7_p412_c1"
+    ]
+  },
+  {
+    "id": "Q022",
+    "category": "spatial_analysis",
+    "question": "How does spatial overlay analysis work?",
+    "semantic_ids": [
+      "gisbook1_p376_c2",
+      "gisbook7_p434_c1",
+      "gisbook1_p376_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p376_c2",
+      "gisbook3_p24_c1",
+      "gisbook7_p388_c1"
+    ]
+  },
+  {
+    "id": "Q023",
+    "category": "spatial_analysis",
+    "question": "What is spatial interpolation?",
+    "semantic_ids": [
+      "gisbook2_p38_c1",
+      "gisbook2_p38_c2",
+      "gisbook1_p524_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p338_c2",
+      "gisbook7_p549_c3",
+      "gisbook2_p38_c1"
+    ]
+  },
+  {
+    "id": "Q024",
+    "category": "spatial_analysis",
+    "question": "How does inverse distance weighting estimate unknown values?",
+    "semantic_ids": [
+      "gisbook7_p544_c1",
+      "gisbook1_p334_c1",
+      "gisbook7_p545_c4"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p544_c1",
+      "gisbook1_p334_c1",
+      "gisbook7_p582_c1"
+    ]
+  },
+  {
+    "id": "Q025",
+    "category": "spatial_analysis",
+    "question": "What is kriging in geostatistical analysis?",
+    "semantic_ids": [
+      "gisbook7_p554_c3",
+      "gisbook1_p337_c2",
+      "gisbook1_p337_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p557_c3",
+      "gisbook1_p337_c2",
+      "gisbook7_p554_c3"
+    ]
+  },
+  {
+    "id": "Q026",
+    "category": "spatial_analysis",
+    "question": "What is spatial autocorrelation?",
+    "semantic_ids": [
+      "gisbook_p108_c1",
+      "gisbook7_p550_c1",
+      "gisbook7_p549_c4"
+    ],
+    "hybrid_ids": [
+      "gisbook_p108_c1",
+      "gisbook7_p549_c4",
+      "gisbook7_p555_c5"
+    ]
+  },
+  {
+    "id": "Q027",
+    "category": "spatial_analysis",
+    "question": "How is slope calculated from elevation data?",
+    "semantic_ids": [
+      "gisbook7_p501_c2",
+      "gisbook7_p501_c1",
+      "gisbook7_p504_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p501_c1",
+      "gisbook7_p501_c2",
+      "gisbook7_p502_c1"
+    ]
+  },
+  {
+    "id": "Q028",
+    "category": "spatial_analysis",
+    "question": "What is viewshed analysis?",
+    "semantic_ids": [
+      "gisbook3_p235_c2",
+      "gisbook3_p234_c2",
+      "gisbook3_p234_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook3_p234_c2",
+      "gisbook3_p235_c2",
+      "gisbook3_p234_c3"
+    ]
+  },
+  {
+    "id": "Q029",
+    "category": "spatial_analysis",
+    "question": "How does network analysis determine the shortest path?",
+    "semantic_ids": [
+      "gisbook5_p76_c4",
+      "gisbook1_p417_c1",
+      "gisbook5_p76_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook5_p76_c3",
+      "gisbook5_p76_c4",
+      "gisbook7_p436_c3"
+    ]
+  },
+  {
+    "id": "Q030",
+    "category": "spatial_analysis",
+    "question": "What is map algebra in raster analysis?",
+    "semantic_ids": [
+      "gisbook7_p459_c1",
+      "gisbook3_p270_c1",
+      "gisbook1_p381_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p459_c1",
+      "gisbook7_p490_c1",
+      "gisbook2_p47_c2"
+    ]
+  },
+  {
+    "id": "Q031",
+    "category": "terminology",
+    "question": "What is a Triangulated Irregular Network or TIN?",
+    "semantic_ids": [
+      "gisbook3_p110_c3",
+      "gisbook7_p78_c1",
+      "gisbook1_p92_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook3_p110_c3",
+      "gisbook7_p78_c1",
+      "gisbook1_p92_c1"
+    ]
+  },
+  {
+    "id": "Q032",
+    "category": "terminology",
+    "question": "What is a Digital Elevation Model or DEM?",
+    "semantic_ids": [
+      "gisbook6_p194_c1",
+      "gisbook7_p679_c4",
+      "gisbook3_p110_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook6_p194_c1",
+      "gisbook7_p679_c4",
+      "gisbook6_p194_c2"
+    ]
+  },
+  {
+    "id": "Q033",
+    "category": "terminology",
+    "question": "What is the Modifiable Areal Unit Problem or MAUP?",
+    "semantic_ids": [
+      "gisbook_p106_c2",
+      "gisbook7_p449_c1",
+      "gisbook7_p407_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook_p106_c2",
+      "gisbook7_p449_c1",
+      "gisbook7_p407_c1"
+    ]
+  },
+  {
+    "id": "Q034",
+    "category": "terminology",
+    "question": "What does Moran's I measure?",
+    "semantic_ids": [
+      "gisbook7_p551_c3",
+      "gisbook7_p552_c1",
+      "gisbook7_p551_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p551_c3",
+      "gisbook7_p552_c1",
+      "gisbook7_p551_c2"
+    ]
+  },
+  {
+    "id": "Q035",
+    "category": "terminology",
+    "question": "What is a semivariogram?",
+    "semantic_ids": [
+      "gisbook7_p556_c1",
+      "gisbook7_p688_c2",
+      "gisbook7_p556_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p556_c1",
+      "gisbook7_p557_c1",
+      "gisbook2_p41_c1"
+    ]
+  },
+  {
+    "id": "Q036",
+    "category": "terminology",
+    "question": "How does nearest-neighbor raster resampling work?",
+    "semantic_ids": [
+      "gisbook7_p196_c1",
+      "gisbook7_p195_c2",
+      "gisbook7_p461_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p196_c1",
+      "gisbook7_p541_c1",
+      "gisbook7_p195_c3"
+    ]
+  },
+  {
+    "id": "Q037",
+    "category": "terminology",
+    "question": "What is bilinear interpolation in raster resampling?",
+    "semantic_ids": [
+      "gisbook7_p196_c1",
+      "gisbook7_p196_c3",
+      "gisbook7_p539_c4"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p196_c1",
+      "gisbook7_p196_c3",
+      "gisbook7_p195_c3"
+    ]
+  },
+  {
+    "id": "Q038",
+    "category": "terminology",
+    "question": "What are sliver polygons in GIS overlay operations?",
+    "semantic_ids": [
+      "gisbook5_p71_c1",
+      "gisbook7_p431_c1",
+      "gisbook7_p430_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p431_c1",
+      "gisbook5_p71_c1",
+      "gisbook7_p455_c1"
+    ]
+  },
+  {
+    "id": "Q039",
+    "category": "terminology",
+    "question": "What is the ecological fallacy in spatial analysis?",
+    "semantic_ids": [
+      "gisbook1_p4_c3",
+      "gisbook1_p342_c1",
+      "gisbook1_p70_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p4_c3",
+      "gisbook_p107_c1",
+      "gisbook1_p342_c1"
+    ]
+  },
+  {
+    "id": "Q040",
+    "category": "terminology",
+    "question": "What is a choropleth map?",
+    "semantic_ids": [
+      "gisbook6_p166_c4",
+      "gisbook7_p678_c1",
+      "gisbook_p130_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook_p130_c1",
+      "gisbook6_p167_c2",
+      "gisbook6_p166_c3"
+    ]
+  },
+  {
+    "id": "Q041",
+    "category": "practical_applications",
+    "question": "How can GIS help identify suitable locations for a new hospital?",
+    "semantic_ids": [
+      "gisbook3_p256_c2",
+      "gisbook3_p29_c3",
+      "gisbook_p104_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook3_p29_c3",
+      "gisbook_p104_c1",
+      "gisbook3_p256_c2"
+    ]
+  },
+  {
+    "id": "Q042",
+    "category": "practical_applications",
+    "question": "How can I identify buildings located within 500 meters of a river?",
+    "semantic_ids": [
+      "gisbook3_p179_c3",
+      "gisbook7_p281_c1",
+      "gisbook7_p325_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook3_p179_c3",
+      "gisbook7_p698_c2",
+      "gisbook7_p145_c3"
+    ]
+  },
+  {
+    "id": "Q043",
+    "category": "practical_applications",
+    "question": "How can GIS be used to delineate a watershed from elevation data?",
+    "semantic_ids": [
+      "gisbook7_p507_c1",
+      "gisbook7_p532_c1",
+      "gisbook3_p242_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p507_c1",
+      "gisbook6_p65_c4",
+      "gisbook7_p532_c1"
+    ]
+  },
+  {
+    "id": "Q044",
+    "category": "practical_applications",
+    "question": "How can I estimate rainfall in locations without weather stations?",
+    "semantic_ids": [
+      "gisbook7_p611_c3",
+      "gisbook7_p576_c1",
+      "gisbook7_p652_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p432_c2",
+      "gisbook7_p611_c3",
+      "gisbook3_p247_c3"
+    ]
+  },
+  {
+    "id": "Q045",
+    "category": "practical_applications",
+    "question": "How can GIS identify areas that are visible from an observation tower?",
+    "semantic_ids": [
+      "gisbook7_p519_c1",
+      "gisbook3_p235_c3",
+      "gisbook3_p234_c4"
+    ],
+    "hybrid_ids": [
+      "gisbook3_p235_c2",
+      "gisbook7_p519_c1",
+      "gisbook7_p747_c1"
+    ]
+  },
+  {
+    "id": "Q046",
+    "category": "practical_applications",
+    "question": "How can I combine several environmental criteria to identify suitable land for development?",
+    "semantic_ids": [
+      "gisbook3_p81_c3",
+      "gisbook3_p81_c4",
+      "gisbook3_p82_c2"
+    ],
+    "hybrid_ids": [
+      "gisbook3_p81_c3",
+      "gisbook7_p598_c3",
+      "gisbook3_p81_c4"
+    ]
+  },
+  {
+    "id": "Q047",
+    "category": "practical_applications",
+    "question": "How can GIS help analyze accessibility to public services?",
+    "semantic_ids": [
+      "gisbook7_p19_c3",
+      "gisbook7_p313_c1",
+      "gisbook7_p37_c3"
+    ],
+    "hybrid_ids": [
+      "gisbook7_p313_c1",
+      "gisbook3_p83_c4",
+      "gisbook7_p19_c3"
+    ]
+  },
+  {
+    "id": "Q048",
+    "category": "practical_applications",
+    "question": "How can I convert a scanned paper map into geographically referenced digital data?",
+    "semantic_ids": [
+      "gisbook6_p71_c5",
+      "gisbook6_p17_c1",
+      "gisbook6_p76_c1"
+    ],
+    "hybrid_ids": [
+      "gisbook6_p195_c3",
+      "gisbook6_p71_c5",
+      "gisbook6_p141_c1"
+    ]
+  },
+  {
+    "id": "Q049",
+    "category": "practical_applications",
+    "question": "How can GIS help identify changes in land use over time?",
+    "semantic_ids": [
+      "gisbook7_p656_c3",
+      "gisbook5_p8_c2",
+      "gisbook7_p298_c4"
+    ],
+    "hybrid_ids": [
+      "gisbook1_p129_c1",
+      "gisbook7_p656_c3",
+      "gisbook3_p318_c2"
+    ]
+  },
+  {
+    "id": "Q050",
+    "category": "practical_applications",
+    "question": "How can I detect gaps and overlaps between adjacent land parcel polygons?",
+    "semantic_ids": [
+      "gisbook7_p430_c3",
+      "gisbook3_p195_c2",
+      "gisbook1_p363_c4"
+    ],
+    "hybrid_ids": [
+      "gisbook3_p196_c1",
+      "gisbook7_p183_c3",
+      "gisbook7_p430_c3"
+    ]
+  }
+]

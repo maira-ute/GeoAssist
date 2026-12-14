@@ -1,0 +1,2166 @@
+{
+  "subset": "held_out",
+  "question_count": 32,
+  "runs": 3,
+  "top_k": 3,
+  "summary": {
+    "semantic": {
+      "exact_ranking_matches": 32,
+      "exact_ranking_stability_percent": 100.0,
+      "passage_selection_matches": 32,
+      "passage_selection_stability_percent": 100.0,
+      "mean_latency_seconds": 0.014774867703939284,
+      "median_latency_seconds": 0.013232750003226101,
+      "minimum_latency_seconds": 0.009736599982716143,
+      "maximum_latency_seconds": 0.08651290001580492
+    },
+    "hybrid_v5": {
+      "exact_ranking_matches": 32,
+      "exact_ranking_stability_percent": 100.0,
+      "passage_selection_matches": 32,
+      "passage_selection_stability_percent": 100.0,
+      "mean_latency_seconds": 3.1553499645815464,
+      "median_latency_seconds": 3.0165530500235036,
+      "minimum_latency_seconds": 2.1594968999852426,
+      "maximum_latency_seconds": 5.879806399985682
+    }
+  },
+  "step_back_query_stability": {
+    "stable_queries": 31,
+    "total_questions": 32,
+    "stability_percent": 96.875,
+    "changed_question_ids": [
+      "Q005"
+    ]
+  },
+  "unique_question_passage_pairs": 146,
+  "run_results": [
+    {
+      "run": 1,
+      "results": [
+        {
+          "id": "Q005",
+          "category": "fundamentals",
+          "question": "What is topology in GIS?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p200_c7",
+              "gisbook5_p38_c1",
+              "gisbook6_p76_c5"
+            ],
+            "latency_seconds": 0.08651290001580492
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook6_p200_c7",
+              "gisbook7_p713_c2",
+              "gisbook7_p64_c2"
+            ],
+            "latency_seconds": 3.6633984999498352
+          },
+          "step_back_query": "Topology in GIS, spatial relationships, network analysis."
+        },
+        {
+          "id": "Q006",
+          "category": "fundamentals",
+          "question": "What determines the spatial resolution of a raster?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p33_c2",
+              "gisbook5_p33_c3",
+              "gisbook5_p41_c4"
+            ],
+            "latency_seconds": 4.104442699986976
+          },
+          "step_back_query": "Spatial resolution of raster data, pixel size, and sampling interval.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p33_c3",
+              "gisbook2_p76_c2",
+              "gisbook5_p33_c2"
+            ],
+            "latency_seconds": 0.01760289998492226
+          }
+        },
+        {
+          "id": "Q008",
+          "category": "fundamentals",
+          "question": "What is metadata and why is it important in GIS?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p723_c1",
+              "gisbook_p64_c1",
+              "gisbook1_p282_c1"
+            ],
+            "latency_seconds": 0.02130849997047335
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p208_c2",
+              "gisbook7_p723_c1",
+              "gisbook_p64_c1"
+            ],
+            "latency_seconds": 4.706608700042125
+          },
+          "step_back_query": "Metadata and data management, data standards and schema, data quality and validation, data sharing and interoperability."
+        },
+        {
+          "id": "Q009",
+          "category": "fundamentals",
+          "question": "What is the relationship between map scale and geographic detail?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p44_c1",
+              "gisbook_p32_c2",
+              "gisbook_p32_c1"
+            ],
+            "latency_seconds": 3.3600329000037163
+          },
+          "step_back_query": "Map scale and geographic detail relationship, map scale units, and spatial resolution.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p113_c1",
+              "gisbook1_p445_c2",
+              "gisbook_p32_c2"
+            ],
+            "latency_seconds": 0.013355400005821139
+          }
+        },
+        {
+          "id": "Q010",
+          "category": "fundamentals",
+          "question": "What is the difference between spatial and attribute queries?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p48_c2",
+              "gisbook5_p50_c2",
+              "gisbook5_p58_c2"
+            ],
+            "latency_seconds": 0.016868799983058125
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p48_c3",
+              "gisbook5_p48_c2",
+              "gisbook5_p58_c2"
+            ],
+            "latency_seconds": 2.5684121000231244
+          },
+          "step_back_query": "Spatial and attribute queries, query types, spatial joins."
+        },
+        {
+          "id": "Q014",
+          "category": "coordinate_systems",
+          "question": "What is an equal-area map projection?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p225_c1",
+              "gisbook6_p144_c3",
+              "gisbook1_p223_c3"
+            ],
+            "latency_seconds": 2.8901676000095904
+          },
+          "step_back_query": "Map projection properties, equal-area preservation, and distortion types.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p224_c1",
+              "gisbook1_p223_c3",
+              "gisbook1_p225_c1"
+            ],
+            "latency_seconds": 0.011391700012609363
+          }
+        },
+        {
+          "id": "Q015",
+          "category": "coordinate_systems",
+          "question": "What properties are preserved by conformal map projections?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p223_c3",
+              "gisbook1_p223_c2",
+              "gisbook1_p224_c1"
+            ],
+            "latency_seconds": 0.013072400004602969
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook_p29_c2",
+              "gisbook1_p226_c1",
+              "gisbook6_p144_c5"
+            ],
+            "latency_seconds": 2.650106200017035
+          },
+          "step_back_query": "Map projection properties, preservation of angles and shapes."
+        },
+        {
+          "id": "Q016",
+          "category": "coordinate_systems",
+          "question": "Why do map projections introduce distortion?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p133_c2",
+              "gisbook7_p132_c1",
+              "gisbook1_p220_c1"
+            ],
+            "latency_seconds": 3.320356600044761
+          },
+          "step_back_query": "Map projection properties, distortion, and representation of Earth's surface.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p220_c1",
+              "gisbook7_p133_c1",
+              "gisbook7_p133_c2"
+            ],
+            "latency_seconds": 0.014705799985677004
+          }
+        },
+        {
+          "id": "Q017",
+          "category": "coordinate_systems",
+          "question": "What is the difference between a geoid and an ellipsoid?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p716_c1",
+              "gisbook2_p13_c2",
+              "gisbook_p27_c1"
+            ],
+            "latency_seconds": 0.015429699968080968
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p716_c1",
+              "gisbook2_p13_c2",
+              "gisbook7_p106_c2"
+            ],
+            "latency_seconds": 5.879806399985682
+          },
+          "step_back_query": "Geoid vs. ellipsoid, geodetic reference systems, ellipsoidal models, and gravity anomalies."
+        },
+        {
+          "id": "Q019",
+          "category": "coordinate_systems",
+          "question": "What is georeferencing in GIS?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p119_c3",
+              "gisbook6_p141_c2",
+              "gisbook2_p14_c2"
+            ],
+            "latency_seconds": 3.4426560000283644
+          },
+          "step_back_query": "Georeferencing in GIS, spatial referencing, and coordinate systems.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p32_c1",
+              "gisbook1_p517_c1",
+              "gisbook_p13_c1"
+            ],
+            "latency_seconds": 0.012692400021478534
+          }
+        },
+        {
+          "id": "Q020",
+          "category": "coordinate_systems",
+          "question": "Why should spatial datasets use compatible coordinate reference systems before overlay analysis?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p376_c2",
+              "gisbook7_p418_c2",
+              "gisbook1_p376_c1"
+            ],
+            "latency_seconds": 0.01152110000839457
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p420_c1",
+              "gisbook7_p418_c2",
+              "gisbook7_p420_c2"
+            ],
+            "latency_seconds": 3.023590700002387
+          },
+          "step_back_query": "Spatial data integration and overlay analysis, coordinate reference systems, CRS compatibility."
+        },
+        {
+          "id": "Q022",
+          "category": "spatial_analysis",
+          "question": "How does spatial overlay analysis work?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p376_c2",
+              "gisbook7_p418_c1",
+              "gisbook7_p418_c3"
+            ],
+            "latency_seconds": 2.699759300041478
+          },
+          "step_back_query": "Spatial analysis, overlay operations, and spatial join techniques.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p376_c2",
+              "gisbook7_p434_c1",
+              "gisbook1_p376_c1"
+            ],
+            "latency_seconds": 0.01304859999800101
+          }
+        },
+        {
+          "id": "Q026",
+          "category": "spatial_analysis",
+          "question": "What is spatial autocorrelation?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook_p108_c1",
+              "gisbook7_p550_c1",
+              "gisbook7_p549_c4"
+            ],
+            "latency_seconds": 0.013144599972292781
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook_p107_c1",
+              "gisbook7_p549_c4",
+              "gisbook7_p555_c5"
+            ],
+            "latency_seconds": 2.676590999995824
+          },
+          "step_back_query": "Spatial analysis, spatial autocorrelation, and spatial autocorrelation measures."
+        },
+        {
+          "id": "Q027",
+          "category": "spatial_analysis",
+          "question": "How is slope calculated from elevation data?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p501_c1",
+              "gisbook7_p501_c2",
+              "gisbook7_p502_c1"
+            ],
+            "latency_seconds": 3.572528599994257
+          },
+          "step_back_query": "Slope calculation from elevation data, using digital elevation models (DEM) and spatial autocorrelation analysis.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p501_c2",
+              "gisbook7_p501_c1",
+              "gisbook7_p504_c1"
+            ],
+            "latency_seconds": 0.010542300005909055
+          }
+        },
+        {
+          "id": "Q028",
+          "category": "spatial_analysis",
+          "question": "What is viewshed analysis?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p235_c2",
+              "gisbook3_p234_c2",
+              "gisbook3_p234_c3"
+            ],
+            "latency_seconds": 0.01234479999402538
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p234_c2",
+              "gisbook3_p234_c3",
+              "gisbook3_p233_c2"
+            ],
+            "latency_seconds": 2.1766446999972686
+          },
+          "step_back_query": "Viewshed analysis, spatial visibility, and visibility analysis."
+        },
+        {
+          "id": "Q029",
+          "category": "spatial_analysis",
+          "question": "How does network analysis determine the shortest path?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p254_c2",
+              "gisbook5_p76_c3",
+              "gisbook1_p347_c2"
+            ],
+            "latency_seconds": 2.580836199980695
+          },
+          "step_back_query": "Network analysis, shortest path algorithms, routing, and network impedance.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p76_c4",
+              "gisbook1_p417_c1",
+              "gisbook5_p76_c3"
+            ],
+            "latency_seconds": 0.013594100018963218
+          }
+        },
+        {
+          "id": "Q030",
+          "category": "spatial_analysis",
+          "question": "What is map algebra in raster analysis?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p459_c1",
+              "gisbook3_p270_c1",
+              "gisbook1_p381_c1"
+            ],
+            "latency_seconds": 0.013051699963398278
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p459_c1",
+              "gisbook3_p270_c1",
+              "gisbook7_p488_c3"
+            ],
+            "latency_seconds": 3.0985110999899916
+          },
+          "step_back_query": "Map algebra in raster analysis, raster operations, and spatial autocorrelation."
+        },
+        {
+          "id": "Q031",
+          "category": "terminology",
+          "question": "What is a Triangulated Irregular Network or TIN?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p78_c1",
+              "gisbook1_p92_c1",
+              "gisbook3_p110_c3"
+            ],
+            "latency_seconds": 2.965119300002698
+          },
+          "step_back_query": "Terrain analysis using digital elevation models, slope calculation and elevation gradients.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p110_c3",
+              "gisbook7_p78_c1",
+              "gisbook1_p92_c1"
+            ],
+            "latency_seconds": 0.012859100010246038
+          }
+        },
+        {
+          "id": "Q032",
+          "category": "terminology",
+          "question": "What is a Digital Elevation Model or DEM?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p194_c1",
+              "gisbook7_p679_c4",
+              "gisbook3_p110_c1"
+            ],
+            "latency_seconds": 0.013160099973902106
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook2_p42_c1",
+              "gisbook7_p679_c4",
+              "gisbook2_p9_c1"
+            ],
+            "latency_seconds": 2.2794735000352375
+          },
+          "step_back_query": "Terrain analysis, digital elevation models, and elevation data."
+        },
+        {
+          "id": "Q034",
+          "category": "terminology",
+          "question": "What does Moran's I measure?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p551_c3",
+              "gisbook7_p552_c1",
+              "gisbook7_p551_c2"
+            ],
+            "latency_seconds": 2.6339154999586754
+          },
+          "step_back_query": "Moran's I, spatial autocorrelation, and spatial variability.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p551_c3",
+              "gisbook7_p552_c1",
+              "gisbook7_p551_c2"
+            ],
+            "latency_seconds": 0.013339800003450364
+          }
+        },
+        {
+          "id": "Q036",
+          "category": "terminology",
+          "question": "How does nearest-neighbor raster resampling work?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p196_c1",
+              "gisbook7_p195_c2",
+              "gisbook7_p461_c2"
+            ],
+            "latency_seconds": 0.011524400033522397
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p195_c3",
+              "gisbook7_p420_c2",
+              "gisbook7_p196_c1"
+            ],
+            "latency_seconds": 3.1931372999679297
+          },
+          "step_back_query": "Nearest-neighbor raster resampling, interpolation methods, and spatial autocorrelation."
+        },
+        {
+          "id": "Q037",
+          "category": "terminology",
+          "question": "What is bilinear interpolation in raster resampling?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p195_c3",
+              "gisbook7_p196_c3",
+              "gisbook7_p196_c1"
+            ],
+            "latency_seconds": 2.660891800012905
+          },
+          "step_back_query": "Raster resampling, interpolation methods, and spatial interpolation techniques.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p196_c1",
+              "gisbook7_p196_c3",
+              "gisbook7_p539_c4"
+            ],
+            "latency_seconds": 0.013230899989139289
+          }
+        },
+        {
+          "id": "Q038",
+          "category": "terminology",
+          "question": "What are sliver polygons in GIS overlay operations?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p71_c1",
+              "gisbook7_p431_c1",
+              "gisbook7_p430_c3"
+            ],
+            "latency_seconds": 0.011979900009464473
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p71_c1",
+              "gisbook3_p270_c2",
+              "gisbook7_p431_c1"
+            ],
+            "latency_seconds": 2.5840081999776885
+          },
+          "step_back_query": "Overlay operations, polygon merging, and spatial join concepts."
+        },
+        {
+          "id": "Q040",
+          "category": "terminology",
+          "question": "What is a choropleth map?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook6_p166_c4",
+              "gisbook_p130_c1",
+              "gisbook6_p167_c1"
+            ],
+            "latency_seconds": 2.5760043999762274
+          },
+          "step_back_query": "Choropleth mapping, thematic mapping, and area-based visualization.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p166_c4",
+              "gisbook7_p678_c1",
+              "gisbook_p130_c1"
+            ],
+            "latency_seconds": 0.01291199994739145
+          }
+        },
+        {
+          "id": "Q041",
+          "category": "practical_applications",
+          "question": "How can GIS help identify suitable locations for a new hospital?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p256_c2",
+              "gisbook3_p29_c3",
+              "gisbook_p104_c1"
+            ],
+            "latency_seconds": 0.013652800000272691
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p48_c1",
+              "gisbook_p104_c1",
+              "gisbook3_p256_c2"
+            ],
+            "latency_seconds": 3.492103099997621
+          },
+          "step_back_query": "GIS location selection, site suitability analysis, spatial autocorrelation, and zoning regulations."
+        },
+        {
+          "id": "Q043",
+          "category": "practical_applications",
+          "question": "How can GIS be used to delineate a watershed from elevation data?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p522_c2",
+              "gisbook7_p522_c1",
+              "gisbook7_p507_c1"
+            ],
+            "latency_seconds": 3.3225103999720886
+          },
+          "step_back_query": "Watershed delineation from elevation data, hydrologic analysis, and digital elevation models.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p507_c1",
+              "gisbook7_p532_c1",
+              "gisbook3_p242_c3"
+            ],
+            "latency_seconds": 0.01285729999653995
+          }
+        },
+        {
+          "id": "Q045",
+          "category": "practical_applications",
+          "question": "How can GIS identify areas that are visible from an observation tower?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p519_c1",
+              "gisbook3_p235_c3",
+              "gisbook3_p234_c4"
+            ],
+            "latency_seconds": 0.01168689999030903
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p235_c2",
+              "gisbook7_p519_c1",
+              "gisbook1_p408_c1"
+            ],
+            "latency_seconds": 3.661118299991358
+          },
+          "step_back_query": "Obstacle detection and viewshed analysis, visibility analysis, and spatial autocorrelation."
+        },
+        {
+          "id": "Q046",
+          "category": "practical_applications",
+          "question": "How can I combine several environmental criteria to identify suitable land for development?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p390_c1",
+              "gisbook7_p598_c3",
+              "gisbook7_p590_c2"
+            ],
+            "latency_seconds": 3.3885051000397652
+          },
+          "step_back_query": "Land suitability analysis, multi-criteria evaluation, and GIS decision support systems.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p81_c3",
+              "gisbook3_p81_c4",
+              "gisbook3_p82_c2"
+            ],
+            "latency_seconds": 0.013382899982389063
+          }
+        },
+        {
+          "id": "Q047",
+          "category": "practical_applications",
+          "question": "How can GIS help analyze accessibility to public services?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p19_c3",
+              "gisbook7_p313_c1",
+              "gisbook7_p37_c3"
+            ],
+            "latency_seconds": 0.012517099967226386
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p18_c1",
+              "gisbook7_p19_c3",
+              "gisbook6_p10_c7"
+            ],
+            "latency_seconds": 4.014417999947909
+          },
+          "step_back_query": "GIS accessibility analysis, spatial analysis, service location analysis, network analysis, spatial autocorrelation, and social vulnerability assessment."
+        },
+        {
+          "id": "Q048",
+          "category": "practical_applications",
+          "question": "How can I convert a scanned paper map into geographically referenced digital data?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook6_p71_c5",
+              "gisbook6_p193_c4",
+              "gisbook6_p76_c1"
+            ],
+            "latency_seconds": 3.949495400011074
+          },
+          "step_back_query": "Conversion of paper maps to digital data, georeferencing, photogrammetry, and image processing.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p71_c5",
+              "gisbook6_p17_c1",
+              "gisbook6_p76_c1"
+            ],
+            "latency_seconds": 0.015313999960198998
+          }
+        },
+        {
+          "id": "Q049",
+          "category": "practical_applications",
+          "question": "How can GIS help identify changes in land use over time?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p656_c3",
+              "gisbook5_p8_c2",
+              "gisbook7_p298_c4"
+            ],
+            "latency_seconds": 0.014773699978832155
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p318_c2",
+              "gisbook1_p129_c1",
+              "gisbook7_p298_c4"
+            ],
+            "latency_seconds": 4.328247099998407
+          },
+          "step_back_query": "Land use change analysis, GIS temporal analysis, remote sensing integration, spatial autocorrelation, and change detection techniques."
+        },
+        {
+          "id": "Q050",
+          "category": "practical_applications",
+          "question": "How can I detect gaps and overlaps between adjacent land parcel polygons?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook2_p23_c2",
+              "gisbook3_p196_c1",
+              "gisbook3_p195_c3"
+            ],
+            "latency_seconds": 3.1238140999921598
+          },
+          "step_back_query": "GIS spatial analysis, polygon intersection detection, and spatial overlap analysis.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p430_c3",
+              "gisbook3_p195_c2",
+              "gisbook1_p363_c4"
+            ],
+            "latency_seconds": 0.012950000003911555
+          }
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "results": [
+        {
+          "id": "Q005",
+          "category": "fundamentals",
+          "question": "What is topology in GIS?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook6_p200_c7",
+              "gisbook7_p713_c2",
+              "gisbook7_p64_c2"
+            ],
+            "latency_seconds": 2.362845799943898
+          },
+          "step_back_query": "Topological relationships and spatial data structures.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p200_c7",
+              "gisbook5_p38_c1",
+              "gisbook6_p76_c5"
+            ],
+            "latency_seconds": 0.014063999988138676
+          }
+        },
+        {
+          "id": "Q006",
+          "category": "fundamentals",
+          "question": "What determines the spatial resolution of a raster?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p33_c3",
+              "gisbook2_p76_c2",
+              "gisbook5_p33_c2"
+            ],
+            "latency_seconds": 0.014238599978853017
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p33_c2",
+              "gisbook5_p33_c3",
+              "gisbook5_p41_c4"
+            ],
+            "latency_seconds": 2.7347697999794036
+          },
+          "step_back_query": "Spatial resolution of raster data, pixel size, and sampling interval."
+        },
+        {
+          "id": "Q008",
+          "category": "fundamentals",
+          "question": "What is metadata and why is it important in GIS?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p208_c2",
+              "gisbook7_p723_c1",
+              "gisbook_p64_c1"
+            ],
+            "latency_seconds": 3.6804559999727644
+          },
+          "step_back_query": "Metadata and data management, data standards and schema, data quality and validation, data sharing and interoperability.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p723_c1",
+              "gisbook_p64_c1",
+              "gisbook1_p282_c1"
+            ],
+            "latency_seconds": 0.01253730000462383
+          }
+        },
+        {
+          "id": "Q009",
+          "category": "fundamentals",
+          "question": "What is the relationship between map scale and geographic detail?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p113_c1",
+              "gisbook1_p445_c2",
+              "gisbook_p32_c2"
+            ],
+            "latency_seconds": 0.013211099954787642
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p44_c1",
+              "gisbook_p32_c2",
+              "gisbook_p32_c1"
+            ],
+            "latency_seconds": 2.96318090002751
+          },
+          "step_back_query": "Map scale and geographic detail relationship, map scale units, and spatial resolution."
+        },
+        {
+          "id": "Q010",
+          "category": "fundamentals",
+          "question": "What is the difference between spatial and attribute queries?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p48_c3",
+              "gisbook5_p48_c2",
+              "gisbook5_p58_c2"
+            ],
+            "latency_seconds": 2.28589490003651
+          },
+          "step_back_query": "Spatial and attribute queries, query types, spatial joins.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p48_c2",
+              "gisbook5_p50_c2",
+              "gisbook5_p58_c2"
+            ],
+            "latency_seconds": 0.012879099987912923
+          }
+        },
+        {
+          "id": "Q014",
+          "category": "coordinate_systems",
+          "question": "What is an equal-area map projection?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p224_c1",
+              "gisbook1_p223_c3",
+              "gisbook1_p225_c1"
+            ],
+            "latency_seconds": 0.012724899977911264
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p225_c1",
+              "gisbook6_p144_c3",
+              "gisbook1_p223_c3"
+            ],
+            "latency_seconds": 2.4543574000126682
+          },
+          "step_back_query": "Map projection properties, equal-area preservation, and distortion types."
+        },
+        {
+          "id": "Q015",
+          "category": "coordinate_systems",
+          "question": "What properties are preserved by conformal map projections?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook_p29_c2",
+              "gisbook1_p226_c1",
+              "gisbook6_p144_c5"
+            ],
+            "latency_seconds": 2.276008799963165
+          },
+          "step_back_query": "Map projection properties, preservation of angles and shapes.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p223_c3",
+              "gisbook1_p223_c2",
+              "gisbook1_p224_c1"
+            ],
+            "latency_seconds": 0.012885799980722368
+          }
+        },
+        {
+          "id": "Q016",
+          "category": "coordinate_systems",
+          "question": "Why do map projections introduce distortion?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p220_c1",
+              "gisbook7_p133_c1",
+              "gisbook7_p133_c2"
+            ],
+            "latency_seconds": 0.012258100032340735
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p133_c2",
+              "gisbook7_p132_c1",
+              "gisbook1_p220_c1"
+            ],
+            "latency_seconds": 2.630883099976927
+          },
+          "step_back_query": "Map projection properties, distortion, and representation of Earth's surface."
+        },
+        {
+          "id": "Q017",
+          "category": "coordinate_systems",
+          "question": "What is the difference between a geoid and an ellipsoid?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p716_c1",
+              "gisbook2_p13_c2",
+              "gisbook7_p106_c2"
+            ],
+            "latency_seconds": 4.032124500023201
+          },
+          "step_back_query": "Geoid vs. ellipsoid, geodetic reference systems, ellipsoidal models, and gravity anomalies.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p716_c1",
+              "gisbook2_p13_c2",
+              "gisbook_p27_c1"
+            ],
+            "latency_seconds": 0.013954699970781803
+          }
+        },
+        {
+          "id": "Q019",
+          "category": "coordinate_systems",
+          "question": "What is georeferencing in GIS?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p32_c1",
+              "gisbook1_p517_c1",
+              "gisbook_p13_c1"
+            ],
+            "latency_seconds": 0.018010999949183315
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p119_c3",
+              "gisbook6_p141_c2",
+              "gisbook2_p14_c2"
+            ],
+            "latency_seconds": 2.746474199986551
+          },
+          "step_back_query": "Georeferencing in GIS, spatial referencing, and coordinate systems."
+        },
+        {
+          "id": "Q020",
+          "category": "coordinate_systems",
+          "question": "Why should spatial datasets use compatible coordinate reference systems before overlay analysis?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p420_c1",
+              "gisbook7_p418_c2",
+              "gisbook7_p420_c2"
+            ],
+            "latency_seconds": 2.9412058999878354
+          },
+          "step_back_query": "Spatial data integration and overlay analysis, coordinate reference systems, CRS compatibility.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p376_c2",
+              "gisbook7_p418_c2",
+              "gisbook1_p376_c1"
+            ],
+            "latency_seconds": 0.015078100026585162
+          }
+        },
+        {
+          "id": "Q022",
+          "category": "spatial_analysis",
+          "question": "How does spatial overlay analysis work?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p376_c2",
+              "gisbook7_p434_c1",
+              "gisbook1_p376_c1"
+            ],
+            "latency_seconds": 0.009736599982716143
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p376_c2",
+              "gisbook7_p418_c1",
+              "gisbook7_p418_c3"
+            ],
+            "latency_seconds": 2.6625139000243507
+          },
+          "step_back_query": "Spatial analysis, overlay operations, and spatial join techniques."
+        },
+        {
+          "id": "Q026",
+          "category": "spatial_analysis",
+          "question": "What is spatial autocorrelation?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook_p107_c1",
+              "gisbook7_p549_c4",
+              "gisbook7_p555_c5"
+            ],
+            "latency_seconds": 2.624114499951247
+          },
+          "step_back_query": "Spatial analysis, spatial autocorrelation, and spatial autocorrelation measures.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook_p108_c1",
+              "gisbook7_p550_c1",
+              "gisbook7_p549_c4"
+            ],
+            "latency_seconds": 0.012782999954652041
+          }
+        },
+        {
+          "id": "Q027",
+          "category": "spatial_analysis",
+          "question": "How is slope calculated from elevation data?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p501_c2",
+              "gisbook7_p501_c1",
+              "gisbook7_p504_c1"
+            ],
+            "latency_seconds": 0.014042099996004254
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p501_c1",
+              "gisbook7_p501_c2",
+              "gisbook7_p502_c1"
+            ],
+            "latency_seconds": 3.6150313999969512
+          },
+          "step_back_query": "Slope calculation from elevation data, using digital elevation models (DEM) and spatial autocorrelation analysis."
+        },
+        {
+          "id": "Q028",
+          "category": "spatial_analysis",
+          "question": "What is viewshed analysis?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p234_c2",
+              "gisbook3_p234_c3",
+              "gisbook3_p233_c2"
+            ],
+            "latency_seconds": 2.1594968999852426
+          },
+          "step_back_query": "Viewshed analysis, spatial visibility, and visibility analysis.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p235_c2",
+              "gisbook3_p234_c2",
+              "gisbook3_p234_c3"
+            ],
+            "latency_seconds": 0.012629600008949637
+          }
+        },
+        {
+          "id": "Q029",
+          "category": "spatial_analysis",
+          "question": "How does network analysis determine the shortest path?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p76_c4",
+              "gisbook1_p417_c1",
+              "gisbook5_p76_c3"
+            ],
+            "latency_seconds": 0.0174875000375323
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p254_c2",
+              "gisbook5_p76_c3",
+              "gisbook1_p347_c2"
+            ],
+            "latency_seconds": 2.594897300004959
+          },
+          "step_back_query": "Network analysis, shortest path algorithms, routing, and network impedance."
+        },
+        {
+          "id": "Q030",
+          "category": "spatial_analysis",
+          "question": "What is map algebra in raster analysis?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p459_c1",
+              "gisbook3_p270_c1",
+              "gisbook7_p488_c3"
+            ],
+            "latency_seconds": 3.1385971000418067
+          },
+          "step_back_query": "Map algebra in raster analysis, raster operations, and spatial autocorrelation.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p459_c1",
+              "gisbook3_p270_c1",
+              "gisbook1_p381_c1"
+            ],
+            "latency_seconds": 0.012304299976676702
+          }
+        },
+        {
+          "id": "Q031",
+          "category": "terminology",
+          "question": "What is a Triangulated Irregular Network or TIN?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p110_c3",
+              "gisbook7_p78_c1",
+              "gisbook1_p92_c1"
+            ],
+            "latency_seconds": 0.01227820001076907
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p78_c1",
+              "gisbook1_p92_c1",
+              "gisbook3_p110_c3"
+            ],
+            "latency_seconds": 3.0949793999898247
+          },
+          "step_back_query": "Terrain analysis using digital elevation models, slope calculation and elevation gradients."
+        },
+        {
+          "id": "Q032",
+          "category": "terminology",
+          "question": "What is a Digital Elevation Model or DEM?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook2_p42_c1",
+              "gisbook7_p679_c4",
+              "gisbook2_p9_c1"
+            ],
+            "latency_seconds": 2.3318559999461286
+          },
+          "step_back_query": "Terrain analysis, digital elevation models, and elevation data.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p194_c1",
+              "gisbook7_p679_c4",
+              "gisbook3_p110_c1"
+            ],
+            "latency_seconds": 0.015213699953164905
+          }
+        },
+        {
+          "id": "Q034",
+          "category": "terminology",
+          "question": "What does Moran's I measure?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p551_c3",
+              "gisbook7_p552_c1",
+              "gisbook7_p551_c2"
+            ],
+            "latency_seconds": 0.014622699993196875
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p551_c3",
+              "gisbook7_p552_c1",
+              "gisbook7_p551_c2"
+            ],
+            "latency_seconds": 2.617021400015801
+          },
+          "step_back_query": "Moran's I, spatial autocorrelation, and spatial variability."
+        },
+        {
+          "id": "Q036",
+          "category": "terminology",
+          "question": "How does nearest-neighbor raster resampling work?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p195_c3",
+              "gisbook7_p420_c2",
+              "gisbook7_p196_c1"
+            ],
+            "latency_seconds": 3.2644857999985106
+          },
+          "step_back_query": "Nearest-neighbor raster resampling, interpolation methods, and spatial autocorrelation.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p196_c1",
+              "gisbook7_p195_c2",
+              "gisbook7_p461_c2"
+            ],
+            "latency_seconds": 0.017670499975793064
+          }
+        },
+        {
+          "id": "Q037",
+          "category": "terminology",
+          "question": "What is bilinear interpolation in raster resampling?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p196_c1",
+              "gisbook7_p196_c3",
+              "gisbook7_p539_c4"
+            ],
+            "latency_seconds": 0.020757599966600537
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p195_c3",
+              "gisbook7_p196_c3",
+              "gisbook7_p196_c1"
+            ],
+            "latency_seconds": 2.695216900028754
+          },
+          "step_back_query": "Raster resampling, interpolation methods, and spatial interpolation techniques."
+        },
+        {
+          "id": "Q038",
+          "category": "terminology",
+          "question": "What are sliver polygons in GIS overlay operations?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p71_c1",
+              "gisbook3_p270_c2",
+              "gisbook7_p431_c1"
+            ],
+            "latency_seconds": 2.841183899960015
+          },
+          "step_back_query": "Overlay operations, polygon merging, and spatial join concepts.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p71_c1",
+              "gisbook7_p431_c1",
+              "gisbook7_p430_c3"
+            ],
+            "latency_seconds": 0.016419499996118248
+          }
+        },
+        {
+          "id": "Q040",
+          "category": "terminology",
+          "question": "What is a choropleth map?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p166_c4",
+              "gisbook7_p678_c1",
+              "gisbook_p130_c1"
+            ],
+            "latency_seconds": 0.016149000031873584
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook6_p166_c4",
+              "gisbook_p130_c1",
+              "gisbook6_p167_c1"
+            ],
+            "latency_seconds": 2.6062458000378683
+          },
+          "step_back_query": "Choropleth mapping, thematic mapping, and area-based visualization."
+        },
+        {
+          "id": "Q041",
+          "category": "practical_applications",
+          "question": "How can GIS help identify suitable locations for a new hospital?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p48_c1",
+              "gisbook_p104_c1",
+              "gisbook3_p256_c2"
+            ],
+            "latency_seconds": 3.5120461999904364
+          },
+          "step_back_query": "GIS location selection, site suitability analysis, spatial autocorrelation, and zoning regulations.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p256_c2",
+              "gisbook3_p29_c3",
+              "gisbook_p104_c1"
+            ],
+            "latency_seconds": 0.01368560001719743
+          }
+        },
+        {
+          "id": "Q043",
+          "category": "practical_applications",
+          "question": "How can GIS be used to delineate a watershed from elevation data?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p507_c1",
+              "gisbook7_p532_c1",
+              "gisbook3_p242_c3"
+            ],
+            "latency_seconds": 0.013328100030776113
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p522_c2",
+              "gisbook7_p522_c1",
+              "gisbook7_p507_c1"
+            ],
+            "latency_seconds": 3.3949031999800354
+          },
+          "step_back_query": "Watershed delineation from elevation data, hydrologic analysis, and digital elevation models."
+        },
+        {
+          "id": "Q045",
+          "category": "practical_applications",
+          "question": "How can GIS identify areas that are visible from an observation tower?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p235_c2",
+              "gisbook7_p519_c1",
+              "gisbook1_p408_c1"
+            ],
+            "latency_seconds": 3.646969800000079
+          },
+          "step_back_query": "Obstacle detection and viewshed analysis, visibility analysis, and spatial autocorrelation.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p519_c1",
+              "gisbook3_p235_c3",
+              "gisbook3_p234_c4"
+            ],
+            "latency_seconds": 0.009807199996430427
+          }
+        },
+        {
+          "id": "Q046",
+          "category": "practical_applications",
+          "question": "How can I combine several environmental criteria to identify suitable land for development?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p81_c3",
+              "gisbook3_p81_c4",
+              "gisbook3_p82_c2"
+            ],
+            "latency_seconds": 0.01124530000379309
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p390_c1",
+              "gisbook7_p598_c3",
+              "gisbook7_p590_c2"
+            ],
+            "latency_seconds": 3.5278515000245534
+          },
+          "step_back_query": "Land suitability analysis, multi-criteria evaluation, and GIS decision support systems."
+        },
+        {
+          "id": "Q047",
+          "category": "practical_applications",
+          "question": "How can GIS help analyze accessibility to public services?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p18_c1",
+              "gisbook7_p19_c3",
+              "gisbook6_p10_c7"
+            ],
+            "latency_seconds": 4.539925899996888
+          },
+          "step_back_query": "GIS accessibility analysis, spatial analysis, service location analysis, network analysis, spatial autocorrelation, and social vulnerability assessment.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p19_c3",
+              "gisbook7_p313_c1",
+              "gisbook7_p37_c3"
+            ],
+            "latency_seconds": 0.012675799953285605
+          }
+        },
+        {
+          "id": "Q048",
+          "category": "practical_applications",
+          "question": "How can I convert a scanned paper map into geographically referenced digital data?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p71_c5",
+              "gisbook6_p17_c1",
+              "gisbook6_p76_c1"
+            ],
+            "latency_seconds": 0.012819300056435168
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook6_p71_c5",
+              "gisbook6_p193_c4",
+              "gisbook6_p76_c1"
+            ],
+            "latency_seconds": 3.84071610000683
+          },
+          "step_back_query": "Conversion of paper maps to digital data, georeferencing, photogrammetry, and image processing."
+        },
+        {
+          "id": "Q049",
+          "category": "practical_applications",
+          "question": "How can GIS help identify changes in land use over time?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p318_c2",
+              "gisbook1_p129_c1",
+              "gisbook7_p298_c4"
+            ],
+            "latency_seconds": 4.324070800037589
+          },
+          "step_back_query": "Land use change analysis, GIS temporal analysis, remote sensing integration, spatial autocorrelation, and change detection techniques.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p656_c3",
+              "gisbook5_p8_c2",
+              "gisbook7_p298_c4"
+            ],
+            "latency_seconds": 0.0132173000019975
+          }
+        },
+        {
+          "id": "Q050",
+          "category": "practical_applications",
+          "question": "How can I detect gaps and overlaps between adjacent land parcel polygons?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p430_c3",
+              "gisbook3_p195_c2",
+              "gisbook1_p363_c4"
+            ],
+            "latency_seconds": 0.013234600017312914
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook2_p23_c2",
+              "gisbook3_p196_c1",
+              "gisbook3_p195_c3"
+            ],
+            "latency_seconds": 3.080310399993323
+          },
+          "step_back_query": "GIS spatial analysis, polygon intersection detection, and spatial overlap analysis."
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "results": [
+        {
+          "id": "Q005",
+          "category": "fundamentals",
+          "question": "What is topology in GIS?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p200_c7",
+              "gisbook5_p38_c1",
+              "gisbook6_p76_c5"
+            ],
+            "latency_seconds": 0.017571300035342574
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook6_p200_c7",
+              "gisbook7_p713_c2",
+              "gisbook7_p64_c2"
+            ],
+            "latency_seconds": 2.1663281000219285
+          },
+          "step_back_query": "Topological relationships and spatial data structures."
+        },
+        {
+          "id": "Q006",
+          "category": "fundamentals",
+          "question": "What determines the spatial resolution of a raster?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p33_c2",
+              "gisbook5_p33_c3",
+              "gisbook5_p41_c4"
+            ],
+            "latency_seconds": 2.5860906000016257
+          },
+          "step_back_query": "Spatial resolution of raster data, pixel size, and sampling interval.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p33_c3",
+              "gisbook2_p76_c2",
+              "gisbook5_p33_c2"
+            ],
+            "latency_seconds": 0.012951400014571846
+          }
+        },
+        {
+          "id": "Q008",
+          "category": "fundamentals",
+          "question": "What is metadata and why is it important in GIS?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p723_c1",
+              "gisbook_p64_c1",
+              "gisbook1_p282_c1"
+            ],
+            "latency_seconds": 0.013280499959364533
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p208_c2",
+              "gisbook7_p723_c1",
+              "gisbook_p64_c1"
+            ],
+            "latency_seconds": 3.7214002999826334
+          },
+          "step_back_query": "Metadata and data management, data standards and schema, data quality and validation, data sharing and interoperability."
+        },
+        {
+          "id": "Q009",
+          "category": "fundamentals",
+          "question": "What is the relationship between map scale and geographic detail?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p44_c1",
+              "gisbook_p32_c2",
+              "gisbook_p32_c1"
+            ],
+            "latency_seconds": 2.832544400007464
+          },
+          "step_back_query": "Map scale and geographic detail relationship, map scale units, and spatial resolution.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p113_c1",
+              "gisbook1_p445_c2",
+              "gisbook_p32_c2"
+            ],
+            "latency_seconds": 0.01414199999999255
+          }
+        },
+        {
+          "id": "Q010",
+          "category": "fundamentals",
+          "question": "What is the difference between spatial and attribute queries?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p48_c2",
+              "gisbook5_p50_c2",
+              "gisbook5_p58_c2"
+            ],
+            "latency_seconds": 0.011437000008299947
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p48_c3",
+              "gisbook5_p48_c2",
+              "gisbook5_p58_c2"
+            ],
+            "latency_seconds": 2.2979911000002176
+          },
+          "step_back_query": "Spatial and attribute queries, query types, spatial joins."
+        },
+        {
+          "id": "Q014",
+          "category": "coordinate_systems",
+          "question": "What is an equal-area map projection?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p225_c1",
+              "gisbook6_p144_c3",
+              "gisbook1_p223_c3"
+            ],
+            "latency_seconds": 2.4682363999891095
+          },
+          "step_back_query": "Map projection properties, equal-area preservation, and distortion types.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p224_c1",
+              "gisbook1_p223_c3",
+              "gisbook1_p225_c1"
+            ],
+            "latency_seconds": 0.011973699962254614
+          }
+        },
+        {
+          "id": "Q015",
+          "category": "coordinate_systems",
+          "question": "What properties are preserved by conformal map projections?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p223_c3",
+              "gisbook1_p223_c2",
+              "gisbook1_p224_c1"
+            ],
+            "latency_seconds": 0.012843800010159612
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook_p29_c2",
+              "gisbook1_p226_c1",
+              "gisbook6_p144_c5"
+            ],
+            "latency_seconds": 2.277637099963613
+          },
+          "step_back_query": "Map projection properties, preservation of angles and shapes."
+        },
+        {
+          "id": "Q016",
+          "category": "coordinate_systems",
+          "question": "Why do map projections introduce distortion?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p133_c2",
+              "gisbook7_p132_c1",
+              "gisbook1_p220_c1"
+            ],
+            "latency_seconds": 2.62890900002094
+          },
+          "step_back_query": "Map projection properties, distortion, and representation of Earth's surface.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p220_c1",
+              "gisbook7_p133_c1",
+              "gisbook7_p133_c2"
+            ],
+            "latency_seconds": 0.012918399996124208
+          }
+        },
+        {
+          "id": "Q017",
+          "category": "coordinate_systems",
+          "question": "What is the difference between a geoid and an ellipsoid?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p716_c1",
+              "gisbook2_p13_c2",
+              "gisbook_p27_c1"
+            ],
+            "latency_seconds": 0.013523400004487485
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p716_c1",
+              "gisbook2_p13_c2",
+              "gisbook7_p106_c2"
+            ],
+            "latency_seconds": 3.8693550999742
+          },
+          "step_back_query": "Geoid vs. ellipsoid, geodetic reference systems, ellipsoidal models, and gravity anomalies."
+        },
+        {
+          "id": "Q019",
+          "category": "coordinate_systems",
+          "question": "What is georeferencing in GIS?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p119_c3",
+              "gisbook6_p141_c2",
+              "gisbook2_p14_c2"
+            ],
+            "latency_seconds": 2.801186600001529
+          },
+          "step_back_query": "Georeferencing in GIS, spatial referencing, and coordinate systems.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p32_c1",
+              "gisbook1_p517_c1",
+              "gisbook_p13_c1"
+            ],
+            "latency_seconds": 0.013532800017856061
+          }
+        },
+        {
+          "id": "Q020",
+          "category": "coordinate_systems",
+          "question": "Why should spatial datasets use compatible coordinate reference systems before overlay analysis?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p376_c2",
+              "gisbook7_p418_c2",
+              "gisbook1_p376_c1"
+            ],
+            "latency_seconds": 0.013235699967481196
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p420_c1",
+              "gisbook7_p418_c2",
+              "gisbook7_p420_c2"
+            ],
+            "latency_seconds": 2.9540382000268437
+          },
+          "step_back_query": "Spatial data integration and overlay analysis, coordinate reference systems, CRS compatibility."
+        },
+        {
+          "id": "Q022",
+          "category": "spatial_analysis",
+          "question": "How does spatial overlay analysis work?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p376_c2",
+              "gisbook7_p418_c1",
+              "gisbook7_p418_c3"
+            ],
+            "latency_seconds": 2.72787950001657
+          },
+          "step_back_query": "Spatial analysis, overlay operations, and spatial join techniques.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook1_p376_c2",
+              "gisbook7_p434_c1",
+              "gisbook1_p376_c1"
+            ],
+            "latency_seconds": 0.01159950002329424
+          }
+        },
+        {
+          "id": "Q026",
+          "category": "spatial_analysis",
+          "question": "What is spatial autocorrelation?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook_p108_c1",
+              "gisbook7_p550_c1",
+              "gisbook7_p549_c4"
+            ],
+            "latency_seconds": 0.010412200004793704
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook_p107_c1",
+              "gisbook7_p549_c4",
+              "gisbook7_p555_c5"
+            ],
+            "latency_seconds": 2.6479817999643274
+          },
+          "step_back_query": "Spatial analysis, spatial autocorrelation, and spatial autocorrelation measures."
+        },
+        {
+          "id": "Q027",
+          "category": "spatial_analysis",
+          "question": "How is slope calculated from elevation data?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p501_c1",
+              "gisbook7_p501_c2",
+              "gisbook7_p502_c1"
+            ],
+            "latency_seconds": 3.553650999965612
+          },
+          "step_back_query": "Slope calculation from elevation data, using digital elevation models (DEM) and spatial autocorrelation analysis.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p501_c2",
+              "gisbook7_p501_c1",
+              "gisbook7_p504_c1"
+            ],
+            "latency_seconds": 0.012507200008258224
+          }
+        },
+        {
+          "id": "Q028",
+          "category": "spatial_analysis",
+          "question": "What is viewshed analysis?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p235_c2",
+              "gisbook3_p234_c2",
+              "gisbook3_p234_c3"
+            ],
+            "latency_seconds": 0.015465500007849187
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p234_c2",
+              "gisbook3_p234_c3",
+              "gisbook3_p233_c2"
+            ],
+            "latency_seconds": 2.1672500999993645
+          },
+          "step_back_query": "Viewshed analysis, spatial visibility, and visibility analysis."
+        },
+        {
+          "id": "Q029",
+          "category": "spatial_analysis",
+          "question": "How does network analysis determine the shortest path?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p254_c2",
+              "gisbook5_p76_c3",
+              "gisbook1_p347_c2"
+            ],
+            "latency_seconds": 2.578060399973765
+          },
+          "step_back_query": "Network analysis, shortest path algorithms, routing, and network impedance.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p76_c4",
+              "gisbook1_p417_c1",
+              "gisbook5_p76_c3"
+            ],
+            "latency_seconds": 0.010243099997751415
+          }
+        },
+        {
+          "id": "Q030",
+          "category": "spatial_analysis",
+          "question": "What is map algebra in raster analysis?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p459_c1",
+              "gisbook3_p270_c1",
+              "gisbook1_p381_c1"
+            ],
+            "latency_seconds": 0.01195499999448657
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p459_c1",
+              "gisbook3_p270_c1",
+              "gisbook7_p488_c3"
+            ],
+            "latency_seconds": 3.1508068999974057
+          },
+          "step_back_query": "Map algebra in raster analysis, raster operations, and spatial autocorrelation."
+        },
+        {
+          "id": "Q031",
+          "category": "terminology",
+          "question": "What is a Triangulated Irregular Network or TIN?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p78_c1",
+              "gisbook1_p92_c1",
+              "gisbook3_p110_c3"
+            ],
+            "latency_seconds": 3.00951540004462
+          },
+          "step_back_query": "Terrain analysis using digital elevation models, slope calculation and elevation gradients.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p110_c3",
+              "gisbook7_p78_c1",
+              "gisbook1_p92_c1"
+            ],
+            "latency_seconds": 0.01092969998717308
+          }
+        },
+        {
+          "id": "Q032",
+          "category": "terminology",
+          "question": "What is a Digital Elevation Model or DEM?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p194_c1",
+              "gisbook7_p679_c4",
+              "gisbook3_p110_c1"
+            ],
+            "latency_seconds": 0.013211700017563999
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook2_p42_c1",
+              "gisbook7_p679_c4",
+              "gisbook2_p9_c1"
+            ],
+            "latency_seconds": 2.2935389999765903
+          },
+          "step_back_query": "Terrain analysis, digital elevation models, and elevation data."
+        },
+        {
+          "id": "Q034",
+          "category": "terminology",
+          "question": "What does Moran's I measure?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p551_c3",
+              "gisbook7_p552_c1",
+              "gisbook7_p551_c2"
+            ],
+            "latency_seconds": 2.6508662999840453
+          },
+          "step_back_query": "Moran's I, spatial autocorrelation, and spatial variability.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p551_c3",
+              "gisbook7_p552_c1",
+              "gisbook7_p551_c2"
+            ],
+            "latency_seconds": 0.016248000029008836
+          }
+        },
+        {
+          "id": "Q036",
+          "category": "terminology",
+          "question": "How does nearest-neighbor raster resampling work?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p196_c1",
+              "gisbook7_p195_c2",
+              "gisbook7_p461_c2"
+            ],
+            "latency_seconds": 0.01956599997356534
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p195_c3",
+              "gisbook7_p420_c2",
+              "gisbook7_p196_c1"
+            ],
+            "latency_seconds": 4.177330000034999
+          },
+          "step_back_query": "Nearest-neighbor raster resampling, interpolation methods, and spatial autocorrelation."
+        },
+        {
+          "id": "Q037",
+          "category": "terminology",
+          "question": "What is bilinear interpolation in raster resampling?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p195_c3",
+              "gisbook7_p196_c3",
+              "gisbook7_p196_c1"
+            ],
+            "latency_seconds": 3.3109776999917813
+          },
+          "step_back_query": "Raster resampling, interpolation methods, and spatial interpolation techniques.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p196_c1",
+              "gisbook7_p196_c3",
+              "gisbook7_p539_c4"
+            ],
+            "latency_seconds": 0.019018399994820356
+          }
+        },
+        {
+          "id": "Q038",
+          "category": "terminology",
+          "question": "What are sliver polygons in GIS overlay operations?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook5_p71_c1",
+              "gisbook7_p431_c1",
+              "gisbook7_p430_c3"
+            ],
+            "latency_seconds": 0.018955000035930425
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook5_p71_c1",
+              "gisbook3_p270_c2",
+              "gisbook7_p431_c1"
+            ],
+            "latency_seconds": 2.9985140999779105
+          },
+          "step_back_query": "Overlay operations, polygon merging, and spatial join concepts."
+        },
+        {
+          "id": "Q040",
+          "category": "terminology",
+          "question": "What is a choropleth map?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook6_p166_c4",
+              "gisbook_p130_c1",
+              "gisbook6_p167_c1"
+            ],
+            "latency_seconds": 3.026218399987556
+          },
+          "step_back_query": "Choropleth mapping, thematic mapping, and area-based visualization.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p166_c4",
+              "gisbook7_p678_c1",
+              "gisbook_p130_c1"
+            ],
+            "latency_seconds": 0.015169300022535026
+          }
+        },
+        {
+          "id": "Q041",
+          "category": "practical_applications",
+          "question": "How can GIS help identify suitable locations for a new hospital?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p256_c2",
+              "gisbook3_p29_c3",
+              "gisbook_p104_c1"
+            ],
+            "latency_seconds": 0.013074899965431541
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p48_c1",
+              "gisbook_p104_c1",
+              "gisbook3_p256_c2"
+            ],
+            "latency_seconds": 3.7232246000203304
+          },
+          "step_back_query": "GIS location selection, site suitability analysis, spatial autocorrelation, and zoning regulations."
+        },
+        {
+          "id": "Q043",
+          "category": "practical_applications",
+          "question": "How can GIS be used to delineate a watershed from elevation data?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p522_c2",
+              "gisbook7_p522_c1",
+              "gisbook7_p507_c1"
+            ],
+            "latency_seconds": 3.4191913999966346
+          },
+          "step_back_query": "Watershed delineation from elevation data, hydrologic analysis, and digital elevation models.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p507_c1",
+              "gisbook7_p532_c1",
+              "gisbook3_p242_c3"
+            ],
+            "latency_seconds": 0.013317400007508695
+          }
+        },
+        {
+          "id": "Q045",
+          "category": "practical_applications",
+          "question": "How can GIS identify areas that are visible from an observation tower?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p519_c1",
+              "gisbook3_p235_c3",
+              "gisbook3_p234_c4"
+            ],
+            "latency_seconds": 0.01380280003650114
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p235_c2",
+              "gisbook7_p519_c1",
+              "gisbook1_p408_c1"
+            ],
+            "latency_seconds": 3.911509100056719
+          },
+          "step_back_query": "Obstacle detection and viewshed analysis, visibility analysis, and spatial autocorrelation."
+        },
+        {
+          "id": "Q046",
+          "category": "practical_applications",
+          "question": "How can I combine several environmental criteria to identify suitable land for development?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook1_p390_c1",
+              "gisbook7_p598_c3",
+              "gisbook7_p590_c2"
+            ],
+            "latency_seconds": 3.4876012999447994
+          },
+          "step_back_query": "Land suitability analysis, multi-criteria evaluation, and GIS decision support systems.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook3_p81_c3",
+              "gisbook3_p81_c4",
+              "gisbook3_p82_c2"
+            ],
+            "latency_seconds": 0.01683269999921322
+          }
+        },
+        {
+          "id": "Q047",
+          "category": "practical_applications",
+          "question": "How can GIS help analyze accessibility to public services?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p19_c3",
+              "gisbook7_p313_c1",
+              "gisbook7_p37_c3"
+            ],
+            "latency_seconds": 0.02678289997857064
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook7_p18_c1",
+              "gisbook7_p19_c3",
+              "gisbook6_p10_c7"
+            ],
+            "latency_seconds": 4.542559300025459
+          },
+          "step_back_query": "GIS accessibility analysis, spatial analysis, service location analysis, network analysis, spatial autocorrelation, and social vulnerability assessment."
+        },
+        {
+          "id": "Q048",
+          "category": "practical_applications",
+          "question": "How can I convert a scanned paper map into geographically referenced digital data?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook6_p71_c5",
+              "gisbook6_p193_c4",
+              "gisbook6_p76_c1"
+            ],
+            "latency_seconds": 4.8361153999576345
+          },
+          "step_back_query": "Conversion of paper maps to digital data, georeferencing, photogrammetry, and image processing.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook6_p71_c5",
+              "gisbook6_p17_c1",
+              "gisbook6_p76_c1"
+            ],
+            "latency_seconds": 0.015323099971283227
+          }
+        },
+        {
+          "id": "Q049",
+          "category": "practical_applications",
+          "question": "How can GIS help identify changes in land use over time?",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p656_c3",
+              "gisbook5_p8_c2",
+              "gisbook7_p298_c4"
+            ],
+            "latency_seconds": 0.02049199998145923
+          },
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook3_p318_c2",
+              "gisbook1_p129_c1",
+              "gisbook7_p298_c4"
+            ],
+            "latency_seconds": 5.107044900010806
+          },
+          "step_back_query": "Land use change analysis, GIS temporal analysis, remote sensing integration, spatial autocorrelation, and change detection techniques."
+        },
+        {
+          "id": "Q050",
+          "category": "practical_applications",
+          "question": "How can I detect gaps and overlaps between adjacent land parcel polygons?",
+          "hybrid_v5": {
+            "chunk_ids": [
+              "gisbook2_p23_c2",
+              "gisbook3_p196_c1",
+              "gisbook3_p195_c3"
+            ],
+            "latency_seconds": 3.1821968000149354
+          },
+          "step_back_query": "GIS spatial analysis, polygon intersection detection, and spatial overlap analysis.",
+          "semantic": {
+            "chunk_ids": [
+              "gisbook7_p430_c3",
+              "gisbook3_p195_c2",
+              "gisbook1_p363_c4"
+            ],
+            "latency_seconds": 0.015792099991813302
+          }
+        }
+      ]
+    }
+  ]
+}

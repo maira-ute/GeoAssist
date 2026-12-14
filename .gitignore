@@ -30,3 +30,6 @@ Thumbs.db
 # Temporary files and logs
 *.log
 *.tmp
+
+# Local evaluation files containing textbook passages
+evaluation/*.local.json
