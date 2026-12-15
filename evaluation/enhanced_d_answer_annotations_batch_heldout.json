@@ -1,0 +1,2207 @@
+{
+  "subset": "heldout",
+  "pipeline": "enhanced_d",
+  "annotation_method": "Local LLM-assisted randomized annotation; researcher review required",
+  "researcher_verified": false,
+  "judge_model": "llama3.2:3b",
+  "rules": {
+    "completeness": "Correct and sufficiently covered expected elements",
+    "claim_support": "Support established by retrieved context",
+    "citations": "Explicit GeoAssist Source N references",
+    "bibliography_references": "Excluded from GeoAssist citations",
+    "manual_review_required": true
+  },
+  "results": [
+    {
+      "id": "AQ009",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Two datasets representing the same geographic features may appear shifted relative to each other due to differences in datum transformations, which are estimated relationships developed with a specific data set and for a specific area and time",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        },
+        {
+          "claim": "This can result in spatial errors specific to the input and datum version, and there is no generic transformation between datums, such as NAD83 and WGS84",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ009",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Two datasets representing the same geographic features may appear shifted relative to each other due to differences in datum transformations, which are estimated relationships developed with a specific data set and for a specific area and time.",
+          "supported": true,
+          "cited_sources": [
+            3,
+            4
+          ],
+          "supported_cited_sources": [
+            3,
+            4
+          ]
+        },
+        {
+          "claim": "These transformations can result in spatial errors that are specific to the input and datum version, and there is no generic transformation between datums, such as NAD83 and WGS84",
+          "supported": true,
+          "cited_sources": [
+            3,
+            4
+          ],
+          "supported_cited_sources": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ009",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Two datasets representing the same geographic features may appear shifted relative to each other due to differences in datum transformations, which are estimated relationships developed with a specific data set and for a specific area and time",
+          "supported": true,
+          "cited_sources": [
+            3
+          ],
+          "supported_cited_sources": [
+            3
+          ]
+        },
+        {
+          "claim": "This can result in spatial errors that are specific to the input and datum version, causing the coordinates to change even if the points themselves have not moved",
+          "supported": true,
+          "cited_sources": [
+            4
+          ],
+          "supported_cited_sources": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ010",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Slope measures the steepness of the terrain.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Aspect describes the direction a terrain surface faces.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Both can be derived from elevation data.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Slope and aspect represent different characteristics of the same terrain surface.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ010",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Slope measures the steepness of the terrain.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            4,
+            5,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "claim": "Aspect describes the direction a terrain surface faces.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            4,
+            5,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "claim": "Both can be derived from elevation data.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            4,
+            5,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "claim": "Slope and aspect represent different characteristics of the same terrain surface.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            4,
+            5,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            4,
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ010",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Slope measures the steepness of the terrain.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Aspect describes the direction a terrain surface faces.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Both can be derived from elevation data.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Slope and aspect represent different characteristics of the same terrain surface.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ011",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Combining spatial datasets collected at different map scales can be problematic due to differences in accuracy, positional accuracy, and information content.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            8
+          ],
+          "supported_cited_sources": [
+            5,
+            8
+          ]
+        },
+        {
+          "claim": "Features may not align or have mismatched attributes across map boundaries, and landscape change through time can lead to inconsistencies.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "Small-scale maps may have an accuracy error, and integrating datasets at different scales can result in sliver polygons.",
+          "supported": true,
+          "cited_sources": [
+            6
+          ],
+          "supported_cited_sources": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ011",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Combining spatial datasets collected at different map scales can be problematic due to scale differences, resulting in sliver polygons, where polygon boundaries cross each other, and features may not align or have mismatched attributes across map boundaries.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ011",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Combining spatial datasets collected at different map scales can be problematic due to differences in scale, accuracy, and attribute matching across map boundaries.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "Features may not align or have mismatched attributes, leading to inconsistencies and potential errors.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "This is particularly true when combining digitized versions of maps at different scales, as seen in sliver polygons, and can result in inaccurate or incomplete data.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ012",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "A point-in-polygon operation assigns geographic areas to point features by determining which polygon a point falls within.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "The output layer consists of the areas of intersection of both sets of input polygons.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "If a point does not fall within any polygon, the polygon attributes are not recorded, and the point location is not changed.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            7
+          ],
+          "supported_cited_sources": [
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ012",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "A point-in-polygon operation assigns geographic areas to point features by determining which polygon a point falls within.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "The output layer consists of the areas of intersection of both sets of input polygons.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "The attribute table of the new data layer contains the attributes from both input data sets.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "The point features take the attributes of the coincident polygon, and the point location is not changed.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            7
+          ],
+          "supported_cited_sources": [
+            5,
+            7
+          ]
+        },
+        {
+          "claim": "If a point does not fall within any polygon, the polygon attributes are assigned unknown or null values.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            7
+          ],
+          "supported_cited_sources": [
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ012",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "A point-in-polygon operation assigns geographic areas to point features by determining which polygon a point falls within.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "The output layer consists of the areas of intersection of both sets of input polygons.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "The attribute table of the new data layer contains the attributes from both input data sets.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "If a point falls within a polygon, it takes the attributes of the coincident polygon.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            7
+          ],
+          "supported_cited_sources": [
+            5,
+            7
+          ]
+        },
+        {
+          "claim": "If a point does not fall within any polygon, it results in unknown or null values assigned for the polygon attributes.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            7
+          ],
+          "supported_cited_sources": [
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ013",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Obtain population counts associated with administrative areas.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4
+          ],
+          "supported_cited_sources": [
+            1,
+            4
+          ]
+        },
+        {
+          "claim": "Calculate or obtain the area of each administrative unit.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            7
+          ]
+        },
+        {
+          "claim": "Divide population by area using consistent units.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            7
+          ]
+        },
+        {
+          "claim": "Represent or compare the resulting population density values.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ013",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "GIS can calculate population density for administrative areas by using the area figures provided by the national mapping agency, which usually refer to the total legal boundary of the administrative unit.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            4
+          ],
+          "supported_cited_sources": [
+            1,
+            4
+          ]
+        },
+        {
+          "claim": "However, this can lead to misleading density estimates if the boundaries include areas such as water bodies or uninhabited areas.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            4
+          ],
+          "supported_cited_sources": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "claim": "To avoid this, some countries report two area fields: one for the total area of the administrative unit and another for the area of agricultural land.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "claim": "Additionally, advanced GIS packages allow the definition of regions, which can help to compute population densities accurately.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            4,
+            5,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ013",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "GIS can calculate population density for administrative areas by using the total area of the administrative unit and the population count, taking into account the definition of population density and the potential issues of map generalization and double counting.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Advanced GIS packages allow the definition of regions, which can consist of one or more individual polygons, and can aid in the design of such areas.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "GIS functions can aid in the aggregation of census blocks to densely inhabited districts, and can produce summary census statistics for these areas.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ014",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "The purpose of dissolving polygon features based on a shared attribute is to remove redundant boundaries and simplify data, thereby reducing storage and processing requirements, and improving data volumes and complexity.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            4
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "claim": "Dissolve groups polygon features according to a shared attribute.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4
+          ],
+          "supported_cited_sources": [
+            1,
+            4
+          ]
+        },
+        {
+          "claim": "Internal boundaries between adjacent polygons in the same group are removed.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3
+          ],
+          "supported_cited_sources": [
+            1,
+            3
+          ]
+        },
+        {
+          "claim": "The operation creates aggregated geographic features.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4
+          ],
+          "supported_cited_sources": [
+            1,
+            4
+          ]
+        },
+        {
+          "claim": "Attributes may be summarized during aggregation.",
+          "supported": true,
+          "cited_sources": [
+            4
+          ],
+          "supported_cited_sources": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ014",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "The purpose of dissolving polygon features based on a shared attribute is to remove redundant boundaries between adjacent features with the same attribute value, thereby simplifying data, improving processing speed, and reducing data volumes.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ014",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "The purpose of dissolving polygon features based on a shared attribute is to remove redundant boundaries that separate features with the same attribute value, thereby simplifying data, improving processing speed, and reducing data volumes.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ015",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Equal interval classification divides the numerical range into equal-width classes.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "Quantile classification aims to place approximately equal numbers of observations in each class.",
+          "supported": true,
+          "cited_sources": [
+            3,
+            4
+          ],
+          "supported_cited_sources": [
+            3,
+            4
+          ]
+        },
+        {
+          "claim": "Equal interval classes may contain different numbers of observations.",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Quantile classes may have different numerical widths.",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ015",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Equal interval classification divides the numerical range into equal-width classes.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "Quantile classification aims to place approximately equal numbers of observations in each class.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            3,
+            8
+          ]
+        },
+        {
+          "claim": "Equal interval classes may contain different numbers of observations.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "Quantile classes may have different numerical widths.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            3,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ015",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Equal interval classification divides the numerical range into equal-width classes.",
+          "supported": true,
+          "cited_sources": [
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "Quantile classification aims to place approximately equal numbers of observations in each class.",
+          "supported": true,
+          "cited_sources": [
+            3,
+            4,
+            8
+          ],
+          "supported_cited_sources": [
+            3,
+            4,
+            8
+          ]
+        },
+        {
+          "claim": "Equal interval classes may contain different numbers of observations.",
+          "supported": true,
+          "cited_sources": [
+            1
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Quantile classes may have different numerical widths.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            4,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            3,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ016",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "GIS can identify road segments that intersect a flood hazard zone by analyzing the spatial relationship between road networks and flood hazard polygons.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            6
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            6
+          ]
+        },
+        {
+          "claim": "This can be done using spatial join operations, where the flood hazard polygons are joined to the road network data, allowing for the identification of road segments that overlap with the flood hazard zone.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            6
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            6
+          ]
+        },
+        {
+          "claim": "Additionally, using hydrologic functions such as flow direction and drainage networks can help to identify areas where water may flow into the flood hazard zone, thereby identifying road segments that intersect with it.",
+          "supported": true,
+          "cited_sources": [
+            4,
+            6
+          ],
+          "supported_cited_sources": [
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ016",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Obtain a road network layer and flood hazard polygons.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Ensure spatial compatibility between the datasets.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Apply a spatial intersection or overlay operation.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Identify or extract the road segments located within the flood hazard zone.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ016",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "GIS can identify road segments that intersect a flood hazard zone by analyzing digital elevation models (DEMs) and flood hazard maps.",
+          "supported": true,
+          "cited_sources": [
+            6,
+            5
+          ],
+          "supported_cited_sources": [
+            6,
+            5
+          ]
+        },
+        {
+          "claim": "The software can use algorithms to determine the flow direction and network topology of the flood hazard zone, and then intersect these with road networks to identify areas where roads cross into the flood zone.",
+          "supported": true,
+          "cited_sources": [
+            6,
+            5
+          ],
+          "supported_cited_sources": [
+            6,
+            5
+          ]
+        },
+        {
+          "claim": "This can be done using GIS software that supports hydrologic functions, such as the National Hydrography Dataset (NHD), and flood hazard mapping tools, such as those provided by the Federal Emergency Management Agency (FEMA).",
+          "supported": true,
+          "cited_sources": [
+            6,
+            5
+          ],
+          "supported_cited_sources": [
+            6,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ017",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "The raster coordinate reference systems must be compatible.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        },
+        {
+          "claim": "Cell sizes or spatial resolutions must be compatible.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            4
+          ]
+        },
+        {
+          "claim": "Raster grids must be spatially aligned.",
+          "supported": false,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "Spatial extent and NoData handling must be considered.",
+          "supported": true,
+          "cited_sources": [
+            4,
+            6,
+            8
+          ],
+          "supported_cited_sources": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ017",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "The raster coordinate reference systems must be compatible.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            7
+          ]
+        },
+        {
+          "claim": "Cell sizes or spatial resolutions must be compatible.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            7
+          ]
+        },
+        {
+          "claim": "Raster grids must be spatially aligned.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            7
+          ]
+        },
+        {
+          "claim": "Spatial extent and NoData handling must be considered.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ017",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "The raster coordinate reference systems must be compatible.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4
+          ],
+          "supported_cited_sources": [
+            1,
+            4
+          ]
+        },
+        {
+          "claim": "Cell sizes or spatial resolutions must be compatible.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            8
+          ]
+        },
+        {
+          "claim": "Raster grids must be spatially aligned.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            4,
+            7
+          ],
+          "supported_cited_sources": [
+            1,
+            4,
+            7
+          ]
+        },
+        {
+          "claim": "Spatial extent and NoData handling must be considered.",
+          "supported": true,
+          "cited_sources": [
+            4,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ018",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Input spatial datasets contain uncertainty or measurement errors.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Processing operations can transfer input errors into output datasets.",
+          "supported": true,
+          "cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Combining multiple datasets can accumulate or amplify uncertainty.",
+          "supported": true,
+          "cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Output reliability depends on input quality and the analysis methods used.",
+          "supported": true,
+          "cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ018",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Input spatial datasets contain uncertainty or measurement errors.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Processing operations can transfer input errors into output datasets.",
+          "supported": true,
+          "cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Combining multiple datasets can accumulate or amplify uncertainty.",
+          "supported": true,
+          "cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Output reliability depends on input quality and the analysis methods used.",
+          "supported": true,
+          "cited_sources": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ018",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Input spatial datasets contain uncertainty or measurement errors.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Processing operations can transfer input errors into output datasets.",
+          "supported": true,
+          "cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Combining multiple datasets can accumulate or amplify uncertainty.",
+          "supported": true,
+          "cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "Output reliability depends on input quality and the analysis methods used.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ019",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "claims": [
+        {
+          "claim": "Euclidean distance measures straight-line distance.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            6
+          ],
+          "supported_cited_sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "claim": "Cost distance measures accumulated travel cost or resistance.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            5
+          ],
+          "supported_cited_sources": [
+            1,
+            3
+          ]
+        },
+        {
+          "claim": "Cost distance incorporates spatial variation in movement difficulty.",
+          "supported": false,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "The least-cost route may differ from the geometrically shortest route.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            5
+          ],
+          "supported_cited_sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ019",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Euclidean distance measures straight-line distance.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            5
+          ],
+          "supported_cited_sources": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "claim": "Cost distance measures accumulated travel cost or resistance.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            5
+          ],
+          "supported_cited_sources": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "claim": "Cost distance incorporates spatial variation in movement difficulty.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            5
+          ],
+          "supported_cited_sources": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "claim": "The least-cost route may differ from the geometrically shortest route.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            1,
+            3,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ019",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "Euclidean distance measures straight-line distance.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "Cost distance measures accumulated travel cost or resistance.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            5
+          ],
+          "supported_cited_sources": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "claim": "Cost distance incorporates spatial variation in movement difficulty.",
+          "supported": false,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "The least-cost route may differ from the geometrically shortest route.",
+          "supported": true,
+          "cited_sources": [
+            1,
+            3,
+            5,
+            6
+          ],
+          "supported_cited_sources": [
+            1,
+            3,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AQ020",
+      "run": 1,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "To calculate the percentage of protected land within each administrative region, GIS can use a polygon overlay operation between the administrative region polygon and the protected land polygon.",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "The resulting polygon will represent the overlap between the two, and the area of this polygon can be used to calculate the percentage of protected land within the administrative region.",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        },
+        {
+          "claim": "This can be done using the areal weighting method, where the population is distributed in proportion to the areas of overlap between source and target zones.",
+          "supported": false,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ020",
+      "run": 2,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "To calculate the percentage of protected land within each administrative region, GIS can use the following steps: 1. Identify the polygons representing protected land and administrative regions in the GIS database. 2. Use a polygon overlay operation to combine the protected land polygons with the administrative region polygons. 3. Calculate the area of overlap between the protected land polygons and the administrative region polygons. 4. Divide the area of overlap by the total area of the administrative region polygon and multiply by 100 to get the percentage of protected land.",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        }
+      ]
+    },
+    {
+      "id": "AQ020",
+      "run": 3,
+      "expected_elements_covered": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "claims": [
+        {
+          "claim": "To calculate the percentage of protected land within each administrative region, GIS can use a polygon overlay operation between the administrative unit polygon and the protected land polygon. The resulting polygons can then be used to calculate the area of protected land and the total area of the administrative unit. The percentage of protected land can be calculated by dividing the area of protected land by the total area of the administrative unit and multiplying by 100.",
+          "supported": true,
+          "cited_sources": [],
+          "supported_cited_sources": []
+        }
+      ]
+    }
+  ]
+}
