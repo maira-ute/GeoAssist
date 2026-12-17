@@ -1,0 +1,296 @@
+{
+  "method": "AI-assisted stratified reassessment; seed 42; not independent or fully blinded",
+  "researcher_verified": false,
+  "sample_size": 36,
+  "agreement_count": 34,
+  "results": [
+    {
+      "audit_id": 1,
+      "id": "EE026",
+      "chunk_id": "arcgis_arcgis_enterprise_chunk_0028",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Explains overwrite compatibility risks"
+    },
+    {
+      "audit_id": 2,
+      "id": "EE016",
+      "chunk_id": "gisbook7_p80_c2",
+      "original_relevant": true,
+      "audit_relevant": false,
+      "reason": "Categorical constraints, not numerical interval"
+    },
+    {
+      "audit_id": 3,
+      "id": "EE006",
+      "chunk_id": "gisbook7_p420_c5",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Overlay boundaries, not exclusion"
+    },
+    {
+      "audit_id": 4,
+      "id": "EE005",
+      "chunk_id": "gisbook7_p161_c2",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Exercise on distance distortion, no answer"
+    },
+    {
+      "audit_id": 5,
+      "id": "EE011",
+      "chunk_id": "arcgis_geoprocessing_chunk_0015",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Identifies tool and inside option"
+    },
+    {
+      "audit_id": 6,
+      "id": "EE008",
+      "chunk_id": "qgis_networkanalysis_chunk_0021",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Identifies point-to-point shortest path settings"
+    },
+    {
+      "audit_id": 7,
+      "id": "EE024",
+      "chunk_id": "gisbook2_p33_c2",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Generic automation"
+    },
+    {
+      "audit_id": 8,
+      "id": "EE019",
+      "chunk_id": "arcgis_geodatabase_chunk_0017",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "One-to-many relationship class"
+    },
+    {
+      "audit_id": 9,
+      "id": "EE005",
+      "chunk_id": "gisbook6_p146_c2",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Generic projection discussion without relevant property tradeoff"
+    },
+    {
+      "audit_id": 10,
+      "id": "EE025",
+      "chunk_id": "arcgis_arcpy_automation_chunk_0034",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Exception and diagnostic message example"
+    },
+    {
+      "audit_id": 11,
+      "id": "EE022",
+      "chunk_id": "gisbook3_p185_c3",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Object search, not workspace enumeration"
+    },
+    {
+      "audit_id": 12,
+      "id": "EE027",
+      "chunk_id": "gisbook7_p360_c1",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Filtering, not service result limits"
+    },
+    {
+      "audit_id": 13,
+      "id": "EE008",
+      "chunk_id": "gisbook1_p417_c1",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Explains distance-based network path cost"
+    },
+    {
+      "audit_id": 14,
+      "id": "EE001",
+      "chunk_id": "gisbook7_p69_c3",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Explicit cell size and count relationship"
+    },
+    {
+      "audit_id": 15,
+      "id": "EE013",
+      "chunk_id": "gisbook1_p364_c1",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Fixed-distance selection, not nearest distance"
+    },
+    {
+      "audit_id": 16,
+      "id": "EE004",
+      "chunk_id": "gisbook6_p174_c4",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Visualization rather than interpolation"
+    },
+    {
+      "audit_id": 17,
+      "id": "EE019",
+      "chunk_id": "gisbook3_p108_c1",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Generic geodatabase rules"
+    },
+    {
+      "audit_id": 18,
+      "id": "EE009",
+      "chunk_id": "gisbook5_p71_c1",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Overlay overview, not geometry repair"
+    },
+    {
+      "audit_id": 19,
+      "id": "EE011",
+      "chunk_id": "arcgis_coordinate_systems_chunk_0016",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Spatial reference, not inside point generation"
+    },
+    {
+      "audit_id": 20,
+      "id": "EE014",
+      "chunk_id": "gisbook3_p131_c2",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Hybrid data model, not selection processing"
+    },
+    {
+      "audit_id": 21,
+      "id": "EE006",
+      "chunk_id": "qgis_vectorgeometry_chunk_0053",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Elimination merges polygons, not exclusion"
+    },
+    {
+      "audit_id": 22,
+      "id": "EE029",
+      "chunk_id": "arcgis_arcgis_enterprise_chunk_0002",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Explains platform capabilities beyond database"
+    },
+    {
+      "audit_id": 23,
+      "id": "EE021",
+      "chunk_id": "arcgis_arcpy_automation_chunk_0011",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Enumeration can support existence check by membership"
+    },
+    {
+      "audit_id": 24,
+      "id": "EE028",
+      "chunk_id": "gisbook_p67_c2",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Generic desktop editing"
+    },
+    {
+      "audit_id": 25,
+      "id": "EE025",
+      "chunk_id": "gisbook1_p434_c2",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Spatial error propagation, not execution diagnostics"
+    },
+    {
+      "audit_id": 26,
+      "id": "EE021",
+      "chunk_id": "arcgis_arcpy_automation_chunk_0009",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Direct Exists example"
+    },
+    {
+      "audit_id": 27,
+      "id": "EE020",
+      "chunk_id": "gisbook7_p63_c1",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Topology definition, not exception handling"
+    },
+    {
+      "audit_id": 28,
+      "id": "EE026",
+      "chunk_id": "arcgis_arcgis_enterprise_chunk_0023",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Explains dependency on referenced services"
+    },
+    {
+      "audit_id": 29,
+      "id": "EE002",
+      "chunk_id": "gisbook_p53_c2",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Resolution and smallest distinguishable object"
+    },
+    {
+      "audit_id": 30,
+      "id": "EE015",
+      "chunk_id": "gisbook7_p59_c2",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Explains multipart records and why separation is needed"
+    },
+    {
+      "audit_id": 31,
+      "id": "EE019",
+      "chunk_id": "arcgis_geodatabase_chunk_0029",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "One-to-many asset inspection design"
+    },
+    {
+      "audit_id": 32,
+      "id": "EE008",
+      "chunk_id": "gisbook3_p255_c1",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Distinguishes shortest and fastest route"
+    },
+    {
+      "audit_id": 33,
+      "id": "EE018",
+      "chunk_id": "gisbook3_p328_c3",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Organizational GIS adoption"
+    },
+    {
+      "audit_id": 34,
+      "id": "EE014",
+      "chunk_id": "gisbook7_p355_c2",
+      "original_relevant": true,
+      "audit_relevant": false,
+      "reason": "Database row filtering, not geoprocessing layer selection behavior"
+    },
+    {
+      "audit_id": 35,
+      "id": "EE004",
+      "chunk_id": "gisbook1_p346_c2",
+      "original_relevant": true,
+      "audit_relevant": true,
+      "reason": "Interpolation from nearby known values"
+    },
+    {
+      "audit_id": 36,
+      "id": "EE030",
+      "chunk_id": "gisbook_p84_c2",
+      "original_relevant": false,
+      "audit_relevant": false,
+      "reason": "Mobile data capture, not offline configuration"
+    }
+  ]
+}

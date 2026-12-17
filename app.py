@@ -1,9 +1,30 @@
 
+import time
+
 import streamlit as st
 import chromadb
 
 from rag_pipeline import RAGPipeline
+from enriched_rag_pipeline import EnrichedRAGPipeline
 from search_knowledge import DATABASE_PATH, COLLECTION_NAME
+
+
+# Knowledge base configuration
+KNOWLEDGE_BASES = {
+    "Baseline": {
+        "label": "Original — GIS textbooks",
+        "database_path": DATABASE_PATH,
+        "description": "Original textbook-based knowledge base."
+    },
+    "Enhanced E": {
+        "label": "Enhanced E — Expanded GIS knowledge",
+        "database_path": "data/chroma_db_enriched",
+        "description": (
+            "GIS textbooks, QGIS documentation, "
+            "and ArcGIS educational notes."
+        )
+    }
+}
 
 
 # Configure the web page
@@ -14,20 +35,22 @@ st.set_page_config(
 )
 
 
-# Initialize the RAG pipeline
+# Initialize the selected RAG pipeline
 @st.cache_resource
-def load_rag():
+def load_rag(mode):
+
+    if mode == "Enhanced E":
+        return EnrichedRAGPipeline()
+
     return RAGPipeline()
 
 
-rag = load_rag()
-
-
-# Get knowledge base statistics from ChromaDB
-def get_knowledge_stats():
+# Get knowledge base statistics
+@st.cache_data(ttl=60)
+def get_knowledge_stats(database_path):
 
     client = chromadb.PersistentClient(
-        path=DATABASE_PATH
+        path=database_path
     )
 
     collection = client.get_collection(
@@ -40,37 +63,108 @@ def get_knowledge_stats():
         include=["metadatas"]
     )
 
-    books = {
-        metadata["title"]
-        for metadata in results["metadatas"]
+    groups = {
+        "gis_textbooks": {
+            "titles": set(),
+            "chunks": 0
+        },
+        "qgis_documentation": {
+            "titles": set(),
+            "chunks": 0
+        },
+        "arcgis_educational_notes": {
+            "titles": set(),
+            "chunks": 0
+        }
     }
 
-    return total_chunks, sorted(books)
+    for metadata in results["metadatas"]:
 
+        group = metadata.get(
+            "source_group",
+            "gis_textbooks"
+        )
 
-total_chunks, books = get_knowledge_stats()
+        title = metadata.get(
+            "title",
+            "Unknown source"
+        )
+
+        if group not in groups:
+            groups[group] = {
+                "titles": set(),
+                "chunks": 0
+            }
+
+        groups[group]["titles"].add(title)
+        groups[group]["chunks"] += 1
+
+    for group in groups.values():
+        group["titles"] = sorted(group["titles"])
+
+    return total_chunks, groups
 
 
 # Display source references
 def display_sources(sources):
 
     if sources:
+
         with st.expander("📚 Retrieved sources"):
+
             for i, source in enumerate(sources, 1):
-                st.write(f"[Source {i}] {source}")
+
+                source_text = str(source)
+
+                if not source_text.startswith("[Source "):
+                    source_text = (
+                        f"[Source {i}] {source_text}"
+                    )
+
+                st.markdown(source_text)
+                st.divider()
+
+
+# Display answer information
+def display_answer_info(message):
+
+    mode = message.get("knowledge_base")
+    response_time = message.get("response_time")
+
+    details = []
+
+    if mode:
+        details.append(
+            f"Knowledge base: {mode}"
+        )
+
+    if response_time is not None:
+        details.append(
+            f"Response time: {response_time:.2f} seconds"
+        )
+
+    if details:
+        st.caption(" | ".join(details))
+
+
+# Initialize conversation history
+if "messages" not in st.session_state:
+    st.session_state.messages = []
 
 
 # Application title and description
 st.title("🌍 GeoAssist")
+
 st.subheader("AI Assistant for GIS Analysts")
 
 st.write(
     "Ask questions about GIS, spatial analysis, "
-    "coordinate systems, cartography, and geographic data."
+    "coordinate systems, cartography, geographic data, "
+    "QGIS, ArcGIS Pro, ArcPy, and ArcGIS Enterprise."
 )
 
 
-# Sidebar with application information
+# Sidebar
 with st.sidebar:
 
     st.header("About GeoAssist")
@@ -80,45 +174,152 @@ with st.sidebar:
         "Retrieval-Augmented Generation (RAG)."
     )
 
-    st.markdown("""
-    **Technology stack**
-    - Python
-    - Streamlit
-    - Ollama
-    - Llama 3.2 3B
-    - ChromaDB
-    - Sentence Transformers
-    """)
-
     st.success("RAG mode enabled")
 
-    st.info("Running locally. No API key required.")
+    st.info(
+        "Local answer generation. "
+        "No API key required."
+    )
 
     st.divider()
 
-    # Display dynamic knowledge base statistics
+    # Knowledge base selector
     st.header("Knowledge base")
 
-    st.metric("Indexed textbooks", len(books))
+    selected_mode = st.radio(
+        "Select knowledge base",
+        options=list(KNOWLEDGE_BASES.keys()),
+        index=1,
+        format_func=lambda mode: (
+            KNOWLEDGE_BASES[mode]["label"]
+        )
+    )
 
-    st.metric("Indexed text chunks", total_chunks)
+    configuration = KNOWLEDGE_BASES[selected_mode]
 
-    with st.expander("View indexed textbooks"):
+    st.caption(configuration["description"])
 
-        for book in books:
-            st.write(f"• {book}")
+    # Load statistics
+    try:
+
+        total_chunks, groups = get_knowledge_stats(
+            configuration["database_path"]
+        )
+
+    except Exception as error:
+
+        st.error(
+            "Unable to load the selected knowledge base."
+        )
+
+        st.caption(str(error))
+
+        st.stop()
+
+    # Overall knowledge base statistics
+    st.metric(
+        "Indexed text chunks",
+        f"{total_chunks:,}"
+    )
+
+    # Textbook statistics
+    textbooks = groups["gis_textbooks"]
+
+    st.metric(
+        "Indexed textbooks",
+        len(textbooks["titles"])
+    )
+
+    with st.expander("📚 GIS textbooks"):
+
+        st.caption(
+            f"{textbooks['chunks']:,} indexed chunks"
+        )
+
+        for title in textbooks["titles"]:
+            st.write(f"• {title}")
+
+    # Enhanced knowledge base statistics
+    if selected_mode == "Enhanced E":
+
+        qgis_docs = groups["qgis_documentation"]
+
+        arcgis_notes = groups[
+            "arcgis_educational_notes"
+        ]
+
+        st.metric(
+            "QGIS documentation files",
+            len(qgis_docs["titles"])
+        )
+
+        with st.expander("📖 QGIS documentation"):
+
+            st.caption(
+                f"{qgis_docs['chunks']:,} indexed chunks"
+            )
+
+            for title in qgis_docs["titles"]:
+                st.write(f"• {title}")
+
+        st.metric(
+            "ArcGIS educational documents",
+            len(arcgis_notes["titles"])
+        )
+
+        with st.expander("📝 ArcGIS educational notes"):
+
+            st.caption(
+                f"{arcgis_notes['chunks']:,} indexed chunks"
+            )
+
+            for title in arcgis_notes["titles"]:
+                st.write(f"• {title}")
+
+        st.warning(
+            "ArcGIS educational notes are AI-assisted "
+            "and have not been technically verified. "
+            "They are not official Esri documentation."
+        )
+
+    st.divider()
+
+    # Technology stack
+    with st.expander("Technology stack"):
+
+        st.markdown("""
+        - Python
+        - Streamlit
+        - Ollama
+        - Llama 3.2 3B
+        - ChromaDB
+        - Sentence Transformers
+        - all-MiniLM-L6-v2 embeddings
+        - Semantic retrieval
+        """)
 
     st.divider()
 
     # Clear conversation history
-    if st.button("Clear conversation"):
+    if st.button(
+        "Clear conversation",
+        use_container_width=True
+    ):
+
         st.session_state.messages = []
+
         st.rerun()
 
 
-# Initialize conversation history
-if "messages" not in st.session_state:
-    st.session_state.messages = []
+# Load selected pipeline
+rag = load_rag(selected_mode)
+
+
+# Display active configuration
+st.caption(
+    f"Active knowledge base: {selected_mode} "
+    f"· {total_chunks:,} indexed chunks"
+)
 
 
 # Display previous messages
@@ -128,17 +329,23 @@ for message in st.session_state.messages:
 
         st.markdown(message["content"])
 
-        if "sources" in message:
-            display_sources(message["sources"])
+        if message["role"] == "assistant":
+
+            display_answer_info(message)
+
+            if "sources" in message:
+                display_sources(message["sources"])
 
 
-# Accept a question from the user
-question = st.chat_input("Ask a GIS-related question...")
+# Accept a question
+question = st.chat_input(
+    "Ask a GIS-related question..."
+)
 
 
 if question:
 
-    # Save and display the user's question
+    # Save the user's question
     st.session_state.messages.append(
         {
             "role": "user",
@@ -152,23 +359,57 @@ if question:
     # Retrieve knowledge and generate an answer
     with st.chat_message("assistant"):
 
-        with st.spinner(
-            "Searching GIS knowledge base and generating answer..."
-        ):
-            result = rag.answer(question)
+        try:
 
-        answer = result["answer"]
-        sources = result["sources"]
+            start = time.perf_counter()
 
-        st.markdown(answer)
+            with st.spinner(
+                f"Searching {selected_mode} knowledge "
+                "base and generating answer..."
+            ):
 
-        display_sources(sources)
+                result = rag.answer(
+                    question,
+                    top_k=3
+                )
 
-    # Save the answer and source references
-    st.session_state.messages.append(
-        {
-            "role": "assistant",
-            "content": answer,
-            "sources": sources
-        }
-    )
+            response_time = (
+                time.perf_counter() - start
+            )
+
+            answer = result["answer"]
+            sources = result["sources"]
+
+            assistant_message = {
+                "role": "assistant",
+                "content": answer,
+                "sources": sources,
+                "knowledge_base": selected_mode,
+                "response_time": response_time
+            }
+
+            st.markdown(answer)
+
+            display_answer_info(assistant_message)
+
+            display_sources(sources)
+
+            # Save the generated answer
+            st.session_state.messages.append(
+                assistant_message
+            )
+
+        except Exception as error:
+
+            st.error(
+                "GeoAssist was unable to generate "
+                "an answer."
+            )
+
+            st.caption(
+                "Check that Ollama is running and "
+                "the selected knowledge base is available."
+            )
+
+            with st.expander("Technical error details"):
+                st.code(str(error))

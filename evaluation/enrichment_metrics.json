@@ -1,0 +1,560 @@
+{
+  "experiment": "knowledge_base_enrichment",
+  "annotation_method": "AI-assisted draft",
+  "researcher_verified": false,
+  "question_count": 30,
+  "runs": 3,
+  "top_k": 3,
+  "unique_annotations": 143,
+  "overall": {
+    "baseline": {
+      "precision_at_3": 0.25555555555555554,
+      "mrr_at_3": 0.3055555555555556,
+      "evidence_availability": 0.36666666666666664,
+      "relevant_passages": 69,
+      "retrieved_passages": 270,
+      "query_count": 90
+    },
+    "enhanced_e": {
+      "precision_at_3": 0.4777777777777778,
+      "mrr_at_3": 0.6666666666666666,
+      "evidence_availability": 0.7,
+      "relevant_passages": 129,
+      "retrieved_passages": 270,
+      "query_count": 90
+    }
+  },
+  "comparison": {
+    "precision_at_3": {
+      "baseline": 0.25555555555555554,
+      "enhanced_e": 0.4777777777777778,
+      "absolute_change_percentage_points": 22.222222222222225,
+      "relative_change_percent": 86.95652173913045,
+      "target_30_percent_reached": true,
+      "maximum_possible_relative_improvement": 291.304347826087
+    },
+    "mrr_at_3": {
+      "baseline": 0.3055555555555556,
+      "enhanced_e": 0.6666666666666666,
+      "absolute_change_percentage_points": 36.11111111111111,
+      "relative_change_percent": 118.18181818181814,
+      "target_30_percent_reached": true,
+      "maximum_possible_relative_improvement": 227.27272727272725
+    },
+    "evidence_availability": {
+      "baseline": 0.36666666666666664,
+      "enhanced_e": 0.7,
+      "absolute_change_percentage_points": 33.33333333333333,
+      "relative_change_percent": 90.9090909090909,
+      "target_30_percent_reached": true,
+      "maximum_possible_relative_improvement": 172.72727272727272
+    }
+  },
+  "per_run": {
+    "baseline": [
+      {
+        "precision_at_3": 0.25555555555555554,
+        "mrr_at_3": 0.3055555555555556,
+        "evidence_availability": 0.36666666666666664,
+        "relevant_passages": 23,
+        "retrieved_passages": 90,
+        "query_count": 30,
+        "run": 1
+      },
+      {
+        "precision_at_3": 0.25555555555555554,
+        "mrr_at_3": 0.3055555555555556,
+        "evidence_availability": 0.36666666666666664,
+        "relevant_passages": 23,
+        "retrieved_passages": 90,
+        "query_count": 30,
+        "run": 2
+      },
+      {
+        "precision_at_3": 0.25555555555555554,
+        "mrr_at_3": 0.3055555555555556,
+        "evidence_availability": 0.36666666666666664,
+        "relevant_passages": 23,
+        "retrieved_passages": 90,
+        "query_count": 30,
+        "run": 3
+      }
+    ],
+    "enhanced_e": [
+      {
+        "precision_at_3": 0.4777777777777778,
+        "mrr_at_3": 0.6666666666666666,
+        "evidence_availability": 0.7,
+        "relevant_passages": 43,
+        "retrieved_passages": 90,
+        "query_count": 30,
+        "run": 1
+      },
+      {
+        "precision_at_3": 0.4777777777777778,
+        "mrr_at_3": 0.6666666666666666,
+        "evidence_availability": 0.7,
+        "relevant_passages": 43,
+        "retrieved_passages": 90,
+        "query_count": 30,
+        "run": 2
+      },
+      {
+        "precision_at_3": 0.4777777777777778,
+        "mrr_at_3": 0.6666666666666666,
+        "evidence_availability": 0.7,
+        "relevant_passages": 43,
+        "retrieved_passages": 90,
+        "query_count": 30,
+        "run": 3
+      }
+    ]
+  },
+  "metric_stability": {
+    "baseline": {
+      "precision_at_3": {
+        "mean": 0.25555555555555554,
+        "standard_deviation": 0.0,
+        "minimum": 0.25555555555555554,
+        "maximum": 0.25555555555555554
+      },
+      "mrr_at_3": {
+        "mean": 0.3055555555555556,
+        "standard_deviation": 0.0,
+        "minimum": 0.3055555555555556,
+        "maximum": 0.3055555555555556
+      },
+      "evidence_availability": {
+        "mean": 0.36666666666666664,
+        "standard_deviation": 0.0,
+        "minimum": 0.36666666666666664,
+        "maximum": 0.36666666666666664
+      }
+    },
+    "enhanced_e": {
+      "precision_at_3": {
+        "mean": 0.4777777777777778,
+        "standard_deviation": 0.0,
+        "minimum": 0.4777777777777778,
+        "maximum": 0.4777777777777778
+      },
+      "mrr_at_3": {
+        "mean": 0.6666666666666666,
+        "standard_deviation": 0.0,
+        "minimum": 0.6666666666666666,
+        "maximum": 0.6666666666666666
+      },
+      "evidence_availability": {
+        "mean": 0.7,
+        "standard_deviation": 0.0,
+        "minimum": 0.7,
+        "maximum": 0.7
+      }
+    }
+  },
+  "category_results": {
+    "arcgis_enterprise": {
+      "baseline": {
+        "precision_at_3": 0.06666666666666667,
+        "mrr_at_3": 0.2,
+        "evidence_availability": 0.2,
+        "relevant_passages": 3,
+        "retrieved_passages": 45,
+        "query_count": 15
+      },
+      "enhanced_e": {
+        "precision_at_3": 0.5333333333333333,
+        "mrr_at_3": 0.8,
+        "evidence_availability": 0.8,
+        "relevant_passages": 24,
+        "retrieved_passages": 45,
+        "query_count": 15
+      }
+    },
+    "arcgis_geoprocessing": {
+      "baseline": {
+        "precision_at_3": 0.26666666666666666,
+        "mrr_at_3": 0.26666666666666666,
+        "evidence_availability": 0.4,
+        "relevant_passages": 12,
+        "retrieved_passages": 45,
+        "query_count": 15
+      },
+      "enhanced_e": {
+        "precision_at_3": 0.2,
+        "mrr_at_3": 0.4,
+        "evidence_availability": 0.4,
+        "relevant_passages": 9,
+        "retrieved_passages": 45,
+        "query_count": 15
+      }
+    },
+    "arcpy_automation": {
+      "baseline": {
+        "precision_at_3": 0.0,
+        "mrr_at_3": 0.0,
+        "evidence_availability": 0,
+        "relevant_passages": 0,
+        "retrieved_passages": 45,
+        "query_count": 15
+      },
+      "enhanced_e": {
+        "precision_at_3": 0.4666666666666667,
+        "mrr_at_3": 0.7,
+        "evidence_availability": 0.8,
+        "relevant_passages": 21,
+        "retrieved_passages": 45,
+        "query_count": 15
+      }
+    },
+    "geodatabase_data_quality": {
+      "baseline": {
+        "precision_at_3": 0.06666666666666667,
+        "mrr_at_3": 0.06666666666666667,
+        "evidence_availability": 0.2,
+        "relevant_passages": 3,
+        "retrieved_passages": 45,
+        "query_count": 15
+      },
+      "enhanced_e": {
+        "precision_at_3": 0.26666666666666666,
+        "mrr_at_3": 0.4,
+        "evidence_availability": 0.4,
+        "relevant_passages": 12,
+        "retrieved_passages": 45,
+        "query_count": 15
+      }
+    },
+    "gis_fundamentals": {
+      "baseline": {
+        "precision_at_3": 0.8,
+        "mrr_at_3": 0.9,
+        "evidence_availability": 1,
+        "relevant_passages": 36,
+        "retrieved_passages": 45,
+        "query_count": 15
+      },
+      "enhanced_e": {
+        "precision_at_3": 0.8,
+        "mrr_at_3": 0.9,
+        "evidence_availability": 1,
+        "relevant_passages": 36,
+        "retrieved_passages": 45,
+        "query_count": 15
+      }
+    },
+    "qgis": {
+      "baseline": {
+        "precision_at_3": 0.3333333333333333,
+        "mrr_at_3": 0.4,
+        "evidence_availability": 0.4,
+        "relevant_passages": 15,
+        "retrieved_passages": 45,
+        "query_count": 15
+      },
+      "enhanced_e": {
+        "precision_at_3": 0.6,
+        "mrr_at_3": 0.8,
+        "evidence_availability": 0.8,
+        "relevant_passages": 27,
+        "retrieved_passages": 45,
+        "query_count": 15
+      }
+    }
+  },
+  "question_outcomes": {
+    "improved": 13,
+    "unchanged": 14,
+    "degraded": 3
+  },
+  "question_results": [
+    {
+      "id": "EE001",
+      "category": "gis_fundamentals",
+      "question": "Why can two raster datasets covering the same geographic area contain different numbers of cells?",
+      "baseline_precision_at_3": 1.0,
+      "enhanced_e_precision_at_3": 1.0,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE002",
+      "category": "gis_fundamentals",
+      "question": "How does spatial resolution influence the ability to identify small geographic features?",
+      "baseline_precision_at_3": 1.0,
+      "enhanced_e_precision_at_3": 1.0,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE003",
+      "category": "gis_fundamentals",
+      "question": "Why should a GIS analyst consider positional uncertainty when combining independently collected datasets?",
+      "baseline_precision_at_3": 1.0,
+      "enhanced_e_precision_at_3": 1.0,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE004",
+      "category": "gis_fundamentals",
+      "question": "How can a continuous elevation surface be represented using irregularly distributed measurement points?",
+      "baseline_precision_at_3": 0.6666666666666666,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE005",
+      "category": "gis_fundamentals",
+      "question": "Why might a map projection suitable for navigation be unsuitable for comparing the areas of countries?",
+      "baseline_precision_at_3": 0.3333333333333333,
+      "enhanced_e_precision_at_3": 0.3333333333333333,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE006",
+      "category": "qgis",
+      "question": "Which QGIS processing operation can identify portions of an input polygon layer that are not covered by an exclusion polygon layer?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.0,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE007",
+      "category": "qgis",
+      "question": "How can QGIS create evenly spaced points along existing line features?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE008",
+      "category": "qgis",
+      "question": "How can a QGIS user calculate the shortest route between two locations using a road network?",
+      "baseline_precision_at_3": 0.6666666666666666,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE009",
+      "category": "qgis",
+      "question": "How can invalid polygon geometries be detected and corrected before running an overlay operation in QGIS?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE010",
+      "category": "qgis",
+      "question": "Which QGIS terrain analysis operation calculates the direction that a terrain surface faces?",
+      "baseline_precision_at_3": 1.0,
+      "enhanced_e_precision_at_3": 1.0,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE011",
+      "category": "arcgis_geoprocessing",
+      "question": "A building dataset must be represented by points that remain inside their original polygons. Which ArcGIS Pro operation and setting are appropriate?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.3333333333333333,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE012",
+      "category": "arcgis_geoprocessing",
+      "question": "How can an analyst load new inspection records into an existing feature class without creating a separate output dataset?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.0,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE013",
+      "category": "arcgis_geoprocessing",
+      "question": "How can the distance from each school to its nearest emergency facility be calculated in ArcGIS Pro?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.0,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE014",
+      "category": "arcgis_geoprocessing",
+      "question": "Why might a geoprocessing operation produce results for only a subset of the features displayed in an ArcGIS Pro layer?",
+      "baseline_precision_at_3": 0.3333333333333333,
+      "enhanced_e_precision_at_3": 0.0,
+      "outcome": "degraded"
+    },
+    {
+      "id": "EE015",
+      "category": "arcgis_geoprocessing",
+      "question": "How can an analyst separate disconnected parts of multipart geographic features into individual records?",
+      "baseline_precision_at_3": 1.0,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "degraded"
+    },
+    {
+      "id": "EE016",
+      "category": "geodatabase_data_quality",
+      "question": "How can a geodatabase restrict a pipe diameter attribute to an acceptable numerical interval?",
+      "baseline_precision_at_3": 0.3333333333333333,
+      "enhanced_e_precision_at_3": 0.0,
+      "outcome": "degraded"
+    },
+    {
+      "id": "EE017",
+      "category": "geodatabase_data_quality",
+      "question": "How can different categories of geographic assets have different default attribute values within the same feature class?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.0,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE018",
+      "category": "geodatabase_data_quality",
+      "question": "Why might a GIS application be unable to add a field to a feature class while another application is using it?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.0,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE019",
+      "category": "geodatabase_data_quality",
+      "question": "How can a geodatabase maintain an association between individual buildings and multiple inspection records?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE020",
+      "category": "geodatabase_data_quality",
+      "question": "How should an analyst handle a detected topology violation that represents an intentional real-world spatial arrangement?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE021",
+      "category": "arcpy_automation",
+      "question": "How can a Python script determine whether an ArcGIS feature class exists before attempting to process it?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE022",
+      "category": "arcpy_automation",
+      "question": "How can an ArcPy script automatically discover all feature classes in a specified workspace?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE023",
+      "category": "arcpy_automation",
+      "question": "How can a Python script retrieve selected attribute values from a feature class without modifying its records?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.0,
+      "outcome": "unchanged"
+    },
+    {
+      "id": "EE024",
+      "category": "arcpy_automation",
+      "question": "How can an ArcPy workflow temporarily change geoprocessing environment settings and restore them after processing?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.3333333333333333,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE025",
+      "category": "arcpy_automation",
+      "question": "How can an ArcPy script capture diagnostic messages when a geoprocessing tool fails?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE026",
+      "category": "arcgis_enterprise",
+      "question": "Why might a web map stop working after its underlying GIS service has been overwritten even when the service URL remains unchanged?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE027",
+      "category": "arcgis_enterprise",
+      "question": "Why might a feature service query return fewer records than the number of features satisfying its filter?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.6666666666666666,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE028",
+      "category": "arcgis_enterprise",
+      "question": "How can two GIS editors work on separate sets of changes before integrating their edits into an authoritative dataset?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.3333333333333333,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE029",
+      "category": "arcgis_enterprise",
+      "question": "Why is backing up an enterprise geodatabase alone insufficient for recovering an entire ArcGIS Enterprise deployment?",
+      "baseline_precision_at_3": 0.3333333333333333,
+      "enhanced_e_precision_at_3": 1.0,
+      "outcome": "improved"
+    },
+    {
+      "id": "EE030",
+      "category": "arcgis_enterprise",
+      "question": "What configuration considerations allow field personnel to collect geographic data without continuous network connectivity?",
+      "baseline_precision_at_3": 0.0,
+      "enhanced_e_precision_at_3": 0.0,
+      "outcome": "unchanged"
+    }
+  ],
+  "source_results": {
+    "baseline": {
+      "gis_textbooks": {
+        "retrieved": 270,
+        "relevant": 69,
+        "relevance_rate": 0.25555555555555554
+      }
+    },
+    "enhanced_e": {
+      "gis_textbooks": {
+        "retrieved": 111,
+        "relevant": 51,
+        "relevance_rate": 0.4594594594594595
+      },
+      "qgis_documentation": {
+        "retrieved": 36,
+        "relevant": 15,
+        "relevance_rate": 0.4166666666666667
+      },
+      "arcgis_educational_notes": {
+        "retrieved": 123,
+        "relevant": 63,
+        "relevance_rate": 0.5121951219512195
+      }
+    }
+  },
+  "retrieval_performance": {
+    "baseline": {
+      "mean_query_latency_ms": 2.6201,
+      "median_query_latency_ms": 2.0537,
+      "source_distribution": {
+        "gis_textbooks": 270
+      },
+      "exact_ranking_stability_percent": 100.0,
+      "selection_stability_percent": 100.0
+    },
+    "enhanced_e": {
+      "mean_query_latency_ms": 2.7272,
+      "median_query_latency_ms": 2.5066,
+      "source_distribution": {
+        "gis_textbooks": 111,
+        "qgis_documentation": 36,
+        "arcgis_educational_notes": 123
+      },
+      "exact_ranking_stability_percent": 100.0,
+      "selection_stability_percent": 100.0
+    }
+  }
+}

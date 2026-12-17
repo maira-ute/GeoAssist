@@ -1,4 +1,4 @@
-# Python virtual environment
+# Python virtual environments
 .venv/
 venv/
 
@@ -13,11 +13,26 @@ data/processed/
 # Local vector databases
 data/chroma_db/
 data/chroma_db_expanded/
+data/chroma_db_enriched/
+
+# Local documentation sources
+data/source_docs/qgis/
+data/source_docs/postgis/
+
+# Local evaluation data
+evaluation/*.local.json
 
 # Environment variables and secrets
 .env
 .env.*
 .streamlit/secrets.toml
+
+# Confidential course materials
+RAG_for_SA-2026_v4e.pdf
+
+# Local demonstration recordings
+GeoAssist_recording.mp4
+GeoAssist_recording.zip
 
 # IDE settings
 .vscode/
@@ -30,6 +45,3 @@ Thumbs.db
 # Temporary files and logs
 *.log
 *.tmp
-
-# Local evaluation files containing textbook passages
-evaluation/*.local.json

@@ -1,0 +1,153 @@
+
+[
+  {
+    "id": "EE001",
+    "category": "gis_fundamentals",
+    "question": "Why can two raster datasets covering the same geographic area contain different numbers of cells?"
+  },
+  {
+    "id": "EE002",
+    "category": "gis_fundamentals",
+    "question": "How does spatial resolution influence the ability to identify small geographic features?"
+  },
+  {
+    "id": "EE003",
+    "category": "gis_fundamentals",
+    "question": "Why should a GIS analyst consider positional uncertainty when combining independently collected datasets?"
+  },
+  {
+    "id": "EE004",
+    "category": "gis_fundamentals",
+    "question": "How can a continuous elevation surface be represented using irregularly distributed measurement points?"
+  },
+  {
+    "id": "EE005",
+    "category": "gis_fundamentals",
+    "question": "Why might a map projection suitable for navigation be unsuitable for comparing the areas of countries?"
+  },
+  {
+    "id": "EE006",
+    "category": "qgis",
+    "question": "Which QGIS processing operation can identify portions of an input polygon layer that are not covered by an exclusion polygon layer?"
+  },
+  {
+    "id": "EE007",
+    "category": "qgis",
+    "question": "How can QGIS create evenly spaced points along existing line features?"
+  },
+  {
+    "id": "EE008",
+    "category": "qgis",
+    "question": "How can a QGIS user calculate the shortest route between two locations using a road network?"
+  },
+  {
+    "id": "EE009",
+    "category": "qgis",
+    "question": "How can invalid polygon geometries be detected and corrected before running an overlay operation in QGIS?"
+  },
+  {
+    "id": "EE010",
+    "category": "qgis",
+    "question": "Which QGIS terrain analysis operation calculates the direction that a terrain surface faces?"
+  },
+  {
+    "id": "EE011",
+    "category": "arcgis_geoprocessing",
+    "question": "A building dataset must be represented by points that remain inside their original polygons. Which ArcGIS Pro operation and setting are appropriate?"
+  },
+  {
+    "id": "EE012",
+    "category": "arcgis_geoprocessing",
+    "question": "How can an analyst load new inspection records into an existing feature class without creating a separate output dataset?"
+  },
+  {
+    "id": "EE013",
+    "category": "arcgis_geoprocessing",
+    "question": "How can the distance from each school to its nearest emergency facility be calculated in ArcGIS Pro?"
+  },
+  {
+    "id": "EE014",
+    "category": "arcgis_geoprocessing",
+    "question": "Why might a geoprocessing operation produce results for only a subset of the features displayed in an ArcGIS Pro layer?"
+  },
+  {
+    "id": "EE015",
+    "category": "arcgis_geoprocessing",
+    "question": "How can an analyst separate disconnected parts of multipart geographic features into individual records?"
+  },
+  {
+    "id": "EE016",
+    "category": "geodatabase_data_quality",
+    "question": "How can a geodatabase restrict a pipe diameter attribute to an acceptable numerical interval?"
+  },
+  {
+    "id": "EE017",
+    "category": "geodatabase_data_quality",
+    "question": "How can different categories of geographic assets have different default attribute values within the same feature class?"
+  },
+  {
+    "id": "EE018",
+    "category": "geodatabase_data_quality",
+    "question": "Why might a GIS application be unable to add a field to a feature class while another application is using it?"
+  },
+  {
+    "id": "EE019",
+    "category": "geodatabase_data_quality",
+    "question": "How can a geodatabase maintain an association between individual buildings and multiple inspection records?"
+  },
+  {
+    "id": "EE020",
+    "category": "geodatabase_data_quality",
+    "question": "How should an analyst handle a detected topology violation that represents an intentional real-world spatial arrangement?"
+  },
+  {
+    "id": "EE021",
+    "category": "arcpy_automation",
+    "question": "How can a Python script determine whether an ArcGIS feature class exists before attempting to process it?"
+  },
+  {
+    "id": "EE022",
+    "category": "arcpy_automation",
+    "question": "How can an ArcPy script automatically discover all feature classes in a specified workspace?"
+  },
+  {
+    "id": "EE023",
+    "category": "arcpy_automation",
+    "question": "How can a Python script retrieve selected attribute values from a feature class without modifying its records?"
+  },
+  {
+    "id": "EE024",
+    "category": "arcpy_automation",
+    "question": "How can an ArcPy workflow temporarily change geoprocessing environment settings and restore them after processing?"
+  },
+  {
+    "id": "EE025",
+    "category": "arcpy_automation",
+    "question": "How can an ArcPy script capture diagnostic messages when a geoprocessing tool fails?"
+  },
+  {
+    "id": "EE026",
+    "category": "arcgis_enterprise",
+    "question": "Why might a web map stop working after its underlying GIS service has been overwritten even when the service URL remains unchanged?"
+  },
+  {
+    "id": "EE027",
+    "category": "arcgis_enterprise",
+    "question": "Why might a feature service query return fewer records than the number of features satisfying its filter?"
+  },
+  {
+    "id": "EE028",
+    "category": "arcgis_enterprise",
+    "question": "How can two GIS editors work on separate sets of changes before integrating their edits into an authoritative dataset?"
+  },
+  {
+    "id": "EE029",
+    "category": "arcgis_enterprise",
+    "question": "Why is backing up an enterprise geodatabase alone insufficient for recovering an entire ArcGIS Enterprise deployment?"
+  },
+  {
+    "id": "EE030",
+    "category": "arcgis_enterprise",
+    "question": "What configuration considerations allow field personnel to collect geographic data without continuous network connectivity?"
+  }
+]

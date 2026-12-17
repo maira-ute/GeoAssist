@@ -1,0 +1,784 @@
+[
+  {
+    "id": "EE001",
+    "category": "gis_fundamentals",
+    "question": "Why can two raster datasets covering the same geographic area contain different numbers of cells?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook7_p69_c3",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook1_p309_c2",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook7_p71_c2",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE002",
+    "category": "gis_fundamentals",
+    "question": "How does spatial resolution influence the ability to identify small geographic features?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook_p53_c3",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook_p53_c2",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook5_p33_c3",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE003",
+    "category": "gis_fundamentals",
+    "question": "Why should a GIS analyst consider positional uncertainty when combining independently collected datasets?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook7_p225_c1",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook7_p637_c1",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook1_p47_c1",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE004",
+    "category": "gis_fundamentals",
+    "question": "How can a continuous elevation surface be represented using irregularly distributed measurement points?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook1_p346_c2",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook6_p174_c4",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook1_p325_c1",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE005",
+    "category": "gis_fundamentals",
+    "question": "Why might a map projection suitable for navigation be unsuitable for comparing the areas of countries?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook6_p146_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook6_p146_c1",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook7_p161_c2",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE006",
+    "category": "qgis",
+    "question": "Which QGIS processing operation can identify portions of an input polygon layer that are not covered by an exclusion polygon layer?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook5_p71_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p420_c5",
+        "relevant": false
+      },
+      {
+        "chunk_id": "qgis_vectorgeometry_chunk_0054",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook1_p378_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "qgis_checkgeometry_chunk_0054",
+        "relevant": false
+      },
+      {
+        "chunk_id": "qgis_vectorgeometry_chunk_0053",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE007",
+    "category": "qgis",
+    "question": "How can QGIS create evenly spaced points along existing line features?",
+    "candidates": [
+      {
+        "chunk_id": "qgis_vectorgeometry_chunk_0103",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook2_p53_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p182_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "qgis_vectorgeometry_chunk_0104",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook7_p179_c5",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE008",
+    "category": "qgis",
+    "question": "How can a QGIS user calculate the shortest route between two locations using a road network?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook1_p417_c1",
+        "relevant": true
+      },
+      {
+        "chunk_id": "qgis_networkanalysis_chunk_0010",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook3_p255_c1",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook3_p204_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "qgis_networkanalysis_chunk_0021",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE009",
+    "category": "qgis",
+    "question": "How can invalid polygon geometries be detected and corrected before running an overlay operation in QGIS?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook1_p378_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "qgis_vectorgeometry_chunk_0024",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook5_p71_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "qgis_vectorgeometry_chunk_0020",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook1_p379_c1",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE010",
+    "category": "qgis",
+    "question": "Which QGIS terrain analysis operation calculates the direction that a terrain surface faces?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook7_p503_c3",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook7_p503_c4",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook7_p500_c2",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE011",
+    "category": "arcgis_geoprocessing",
+    "question": "A building dataset must be represented by points that remain inside their original polygons. Which ArcGIS Pro operation and setting are appropriate?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook7_p58_c3",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_coordinate_systems_chunk_0016",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_geoprocessing_chunk_0015",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook3_p213_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p421_c3",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE012",
+    "category": "arcgis_geoprocessing",
+    "question": "How can an analyst load new inspection records into an existing feature class without creating a separate output dataset?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook7_p400_c3",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p80_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook1_p368_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0051",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_geodatabase_chunk_0029",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_geodatabase_chunk_0006",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE013",
+    "category": "arcgis_geoprocessing",
+    "question": "How can the distance from each school to its nearest emergency facility be calculated in ArcGIS Pro?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook1_p421_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook1_p364_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_spatial_analysis_chunk_0061",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook1_p364_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_coordinate_systems_chunk_0039",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE014",
+    "category": "arcgis_geoprocessing",
+    "question": "Why might a geoprocessing operation produce results for only a subset of the features displayed in an ArcGIS Pro layer?",
+    "candidates": [
+      {
+        "chunk_id": "arcgis_geoprocessing_chunk_0001",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p355_c2",
+        "relevant": true
+      },
+      {
+        "chunk_id": "arcgis_coordinate_systems_chunk_0022",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p423_c3",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook3_p131_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0038",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE015",
+    "category": "arcgis_geoprocessing",
+    "question": "How can an analyst separate disconnected parts of multipart geographic features into individual records?",
+    "candidates": [
+      {
+        "chunk_id": "arcgis_geoprocessing_chunk_0007",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_geoprocessing_chunk_0014",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook7_p60_c1",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook7_p59_c2",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook7_p61_c1",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE016",
+    "category": "geodatabase_data_quality",
+    "question": "How can a geodatabase restrict a pipe diameter attribute to an acceptable numerical interval?",
+    "candidates": [
+      {
+        "chunk_id": "qgis_vectorgeometry_chunk_0014",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p417_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p80_c2",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook7_p417_c3",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE017",
+    "category": "geodatabase_data_quality",
+    "question": "How can different categories of geographic assets have different default attribute values within the same feature class?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook5_p24_c4",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook5_p59_c3",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook3_p108_c3",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE018",
+    "category": "geodatabase_data_quality",
+    "question": "Why might a GIS application be unable to add a field to a feature class while another application is using it?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook1_p44_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook3_p328_c3",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0019",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook3_p125_c3",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE019",
+    "category": "geodatabase_data_quality",
+    "question": "How can a geodatabase maintain an association between individual buildings and multiple inspection records?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook6_p133_c3",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook3_p119_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_geodatabase_chunk_0028",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_geodatabase_chunk_0029",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook3_p108_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_geodatabase_chunk_0017",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE020",
+    "category": "geodatabase_data_quality",
+    "question": "How should an analyst handle a detected topology violation that represents an intentional real-world spatial arrangement?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook1_p526_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_topology_and_data_quality_chunk_0018",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook7_p63_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook1_p109_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_topology_and_data_quality_chunk_0020",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE021",
+    "category": "arcpy_automation",
+    "question": "How can a Python script determine whether an ArcGIS feature class exists before attempting to process it?",
+    "candidates": [
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0011",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook3_p175_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook5_p37_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0009",
+        "relevant": true
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0041",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p405_c2",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE022",
+    "category": "arcpy_automation",
+    "question": "How can an ArcPy script automatically discover all feature classes in a specified workspace?",
+    "candidates": [
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0005",
+        "relevant": true
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0011",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook2_p12_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p405_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0009",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook3_p185_c3",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE023",
+    "category": "arcpy_automation",
+    "question": "How can a Python script retrieve selected attribute values from a feature class without modifying its records?",
+    "candidates": [
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0029",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p401_c3",
+        "relevant": false
+      },
+      {
+        "chunk_id": "qgis_vectorselection_chunk_0023",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook5_p52_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "qgis_vectorselection_chunk_0018",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p401_c2",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE024",
+    "category": "arcpy_automation",
+    "question": "How can an ArcPy workflow temporarily change geoprocessing environment settings and restore them after processing?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook1_p424_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_geoprocessing_chunk_0001",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook2_p33_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook3_p334_c4",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0042",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0008",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE025",
+    "category": "arcpy_automation",
+    "question": "How can an ArcPy script capture diagnostic messages when a geoprocessing tool fails?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook1_p434_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook1_p427_c3",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook2_p33_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0035",
+        "relevant": true
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0034",
+        "relevant": true
+      },
+      {
+        "chunk_id": "arcgis_arcpy_automation_chunk_0041",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE026",
+    "category": "arcgis_enterprise",
+    "question": "Why might a web map stop working after its underlying GIS service has been overwritten even when the service URL remains unchanged?",
+    "candidates": [
+      {
+        "chunk_id": "arcgis_arcgis_enterprise_chunk_0023",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook1_p491_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p313_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook6_p111_c4",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcgis_enterprise_chunk_0028",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE027",
+    "category": "arcgis_enterprise",
+    "question": "Why might a feature service query return fewer records than the number of features satisfying its filter?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook7_p360_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook1_p171_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcgis_enterprise_chunk_0045",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook7_p382_c1",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcgis_enterprise_chunk_0052",
+        "relevant": true
+      },
+      {
+        "chunk_id": "arcgis_arcgis_enterprise_chunk_0046",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE028",
+    "category": "arcgis_enterprise",
+    "question": "How can two GIS editors work on separate sets of changes before integrating their edits into an authoritative dataset?",
+    "candidates": [
+      {
+        "chunk_id": "arcgis_arcgis_enterprise_chunk_0031",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcgis_enterprise_chunk_0035",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook_p67_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook_p70_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook_p70_c3",
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "id": "EE029",
+    "category": "arcgis_enterprise",
+    "question": "Why is backing up an enterprise geodatabase alone insufficient for recovering an entire ArcGIS Enterprise deployment?",
+    "candidates": [
+      {
+        "chunk_id": "arcgis_arcgis_enterprise_chunk_0002",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook1_p182_c3",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook6_p31_c5",
+        "relevant": true
+      },
+      {
+        "chunk_id": "gisbook3_p152_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "arcgis_arcgis_enterprise_chunk_0011",
+        "relevant": true
+      },
+      {
+        "chunk_id": "arcgis_arcgis_enterprise_chunk_0055",
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "id": "EE030",
+    "category": "arcgis_enterprise",
+    "question": "What configuration considerations allow field personnel to collect geographic data without continuous network connectivity?",
+    "candidates": [
+      {
+        "chunk_id": "gisbook6_p62_c4",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook_p84_c2",
+        "relevant": false
+      },
+      {
+        "chunk_id": "gisbook6_p15_c4",
+        "relevant": false
+      }
+    ]
+  }
+]

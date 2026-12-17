@@ -1,0 +1,2841 @@
+{
+  "experiment": "knowledge_base_enrichment",
+  "question_count": 30,
+  "runs": 3,
+  "top_k": 3,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "distance_metric": "l2",
+  "retrieval_operations": 180,
+  "total_passage_occurrences": 540,
+  "unique_question_passage_pairs": 143,
+  "annotation_reduction_percent": 73.52,
+  "summary": {
+    "baseline": {
+      "mean_query_latency_ms": 2.6201,
+      "median_query_latency_ms": 2.0537,
+      "source_distribution": {
+        "gis_textbooks": 270
+      },
+      "exact_ranking_stability_percent": 100.0,
+      "selection_stability_percent": 100.0
+    },
+    "enhanced_e": {
+      "mean_query_latency_ms": 2.7272,
+      "median_query_latency_ms": 2.5066,
+      "source_distribution": {
+        "gis_textbooks": 111,
+        "qgis_documentation": 36,
+        "arcgis_educational_notes": 123
+      },
+      "exact_ranking_stability_percent": 100.0,
+      "selection_stability_percent": 100.0
+    }
+  },
+  "run_results": [
+    {
+      "run": 1,
+      "results": [
+        {
+          "id": "EE001",
+          "category": "gis_fundamentals",
+          "question": "Why can two raster datasets covering the same geographic area contain different numbers of cells?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p71_c2",
+              "gisbook1_p309_c2",
+              "gisbook7_p69_c3"
+            ],
+            "distances": [
+              0.7552098035812378,
+              0.7934471368789673,
+              0.7952199578285217
+            ],
+            "query_latency_seconds": 0.003839
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p71_c2",
+              "gisbook1_p309_c2",
+              "gisbook7_p69_c3"
+            ],
+            "distances": [
+              0.7552098035812378,
+              0.7934471368789673,
+              0.7952199578285217
+            ],
+            "query_latency_seconds": 0.004384
+          }
+        },
+        {
+          "id": "EE002",
+          "category": "gis_fundamentals",
+          "question": "How does spatial resolution influence the ability to identify small geographic features?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook_p53_c2",
+              "gisbook_p53_c3",
+              "gisbook5_p33_c3"
+            ],
+            "distances": [
+              0.6607969999313354,
+              0.7065576910972595,
+              0.7173042893409729
+            ],
+            "query_latency_seconds": 0.003861
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook_p53_c2",
+              "gisbook_p53_c3",
+              "gisbook5_p33_c3"
+            ],
+            "distances": [
+              0.6607969999313354,
+              0.7065576910972595,
+              0.7173042893409729
+            ],
+            "query_latency_seconds": 0.004161
+          }
+        },
+        {
+          "id": "EE003",
+          "category": "gis_fundamentals",
+          "question": "Why should a GIS analyst consider positional uncertainty when combining independently collected datasets?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p637_c1",
+              "gisbook7_p225_c1",
+              "gisbook1_p47_c1"
+            ],
+            "distances": [
+              0.9453224539756775,
+              0.9833043217658997,
+              1.0030454397201538
+            ],
+            "query_latency_seconds": 0.003385
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p637_c1",
+              "gisbook7_p225_c1",
+              "gisbook1_p47_c1"
+            ],
+            "distances": [
+              0.9453224539756775,
+              0.9833043217658997,
+              1.0030454397201538
+            ],
+            "query_latency_seconds": 0.004899
+          }
+        },
+        {
+          "id": "EE004",
+          "category": "gis_fundamentals",
+          "question": "How can a continuous elevation surface be represented using irregularly distributed measurement points?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p325_c1",
+              "gisbook1_p346_c2",
+              "gisbook6_p174_c4"
+            ],
+            "distances": [
+              0.873879075050354,
+              0.8740518093109131,
+              0.8928531408309937
+            ],
+            "query_latency_seconds": 0.004253
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook1_p325_c1",
+              "gisbook1_p346_c2",
+              "gisbook6_p174_c4"
+            ],
+            "distances": [
+              0.873879075050354,
+              0.8740518093109131,
+              0.8928531408309937
+            ],
+            "query_latency_seconds": 0.004385
+          }
+        },
+        {
+          "id": "EE005",
+          "category": "gis_fundamentals",
+          "question": "Why might a map projection suitable for navigation be unsuitable for comparing the areas of countries?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p161_c2",
+              "gisbook6_p146_c1",
+              "gisbook6_p146_c2"
+            ],
+            "distances": [
+              0.6063359975814819,
+              0.6398398876190186,
+              0.6520894765853882
+            ],
+            "query_latency_seconds": 0.003438
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p161_c2",
+              "gisbook6_p146_c1",
+              "gisbook6_p146_c2"
+            ],
+            "distances": [
+              0.6063359975814819,
+              0.6398398876190186,
+              0.6520894765853882
+            ],
+            "query_latency_seconds": 0.003914
+          }
+        },
+        {
+          "id": "EE006",
+          "category": "qgis",
+          "question": "Which QGIS processing operation can identify portions of an input polygon layer that are not covered by an exclusion polygon layer?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook5_p71_c2",
+              "gisbook7_p420_c5",
+              "gisbook1_p378_c2"
+            ],
+            "distances": [
+              1.0183205604553223,
+              1.047877550125122,
+              1.0600671768188477
+            ],
+            "query_latency_seconds": 0.003831
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "qgis_vectorgeometry_chunk_0054",
+              "qgis_vectorgeometry_chunk_0053",
+              "qgis_checkgeometry_chunk_0054"
+            ],
+            "distances": [
+              0.86285400390625,
+              0.9172391891479492,
+              0.9636742472648621
+            ],
+            "query_latency_seconds": 0.003437
+          }
+        },
+        {
+          "id": "EE007",
+          "category": "qgis",
+          "question": "How can QGIS create evenly spaced points along existing line features?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "qgis_vectorgeometry_chunk_0103",
+              "gisbook7_p179_c5",
+              "qgis_vectorgeometry_chunk_0104"
+            ],
+            "distances": [
+              0.8493105173110962,
+              0.9715867042541504,
+              0.987795889377594
+            ],
+            "query_latency_seconds": 0.00465
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p179_c5",
+              "gisbook2_p53_c2",
+              "gisbook7_p182_c2"
+            ],
+            "distances": [
+              0.9715867042541504,
+              1.0008857250213623,
+              1.1023590564727783
+            ],
+            "query_latency_seconds": 0.003811
+          }
+        },
+        {
+          "id": "EE008",
+          "category": "qgis",
+          "question": "How can a QGIS user calculate the shortest route between two locations using a road network?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook3_p255_c1",
+              "gisbook1_p417_c1",
+              "gisbook3_p204_c2"
+            ],
+            "distances": [
+              0.7511035799980164,
+              0.856418251991272,
+              0.8701830506324768
+            ],
+            "query_latency_seconds": 0.003832
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook3_p255_c1",
+              "qgis_networkanalysis_chunk_0010",
+              "qgis_networkanalysis_chunk_0021"
+            ],
+            "distances": [
+              0.7511035799980164,
+              0.8288331031799316,
+              0.8364802598953247
+            ],
+            "query_latency_seconds": 0.003248
+          }
+        },
+        {
+          "id": "EE009",
+          "category": "qgis",
+          "question": "How can invalid polygon geometries be detected and corrected before running an overlay operation in QGIS?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "qgis_vectorgeometry_chunk_0020",
+              "gisbook1_p379_c1",
+              "qgis_vectorgeometry_chunk_0024"
+            ],
+            "distances": [
+              0.7899192571640015,
+              0.927614152431488,
+              0.9332122802734375
+            ],
+            "query_latency_seconds": 0.004326
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p379_c1",
+              "gisbook1_p378_c2",
+              "gisbook5_p71_c1"
+            ],
+            "distances": [
+              0.927614152431488,
+              1.0547633171081543,
+              1.0870258808135986
+            ],
+            "query_latency_seconds": 0.00343
+          }
+        },
+        {
+          "id": "EE010",
+          "category": "qgis",
+          "question": "Which QGIS terrain analysis operation calculates the direction that a terrain surface faces?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p503_c3",
+              "gisbook7_p500_c2",
+              "gisbook7_p503_c4"
+            ],
+            "distances": [
+              0.7696468830108643,
+              0.780022144317627,
+              0.8018590211868286
+            ],
+            "query_latency_seconds": 0.003674
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p503_c3",
+              "gisbook7_p500_c2",
+              "gisbook7_p503_c4"
+            ],
+            "distances": [
+              0.7696468830108643,
+              0.780022144317627,
+              0.8018590211868286
+            ],
+            "query_latency_seconds": 0.003028
+          }
+        },
+        {
+          "id": "EE011",
+          "category": "arcgis_geoprocessing",
+          "question": "A building dataset must be represented by points that remain inside their original polygons. Which ArcGIS Pro operation and setting are appropriate?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geoprocessing_chunk_0015",
+              "arcgis_coordinate_systems_chunk_0016",
+              "gisbook7_p421_c3"
+            ],
+            "distances": [
+              0.965438187122345,
+              1.038869023323059,
+              1.0475635528564453
+            ],
+            "query_latency_seconds": 0.004899
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p421_c3",
+              "gisbook3_p213_c2",
+              "gisbook7_p58_c3"
+            ],
+            "distances": [
+              1.0475635528564453,
+              1.0636022090911865,
+              1.0673396587371826
+            ],
+            "query_latency_seconds": 0.004339
+          }
+        },
+        {
+          "id": "EE012",
+          "category": "arcgis_geoprocessing",
+          "question": "How can an analyst load new inspection records into an existing feature class without creating a separate output dataset?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p400_c3",
+              "gisbook1_p368_c1",
+              "gisbook7_p80_c2"
+            ],
+            "distances": [
+              1.2991105318069458,
+              1.3394478559494019,
+              1.3560189008712769
+            ],
+            "query_latency_seconds": 0.003848
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geodatabase_chunk_0029",
+              "arcgis_arcpy_automation_chunk_0051",
+              "arcgis_geodatabase_chunk_0006"
+            ],
+            "distances": [
+              1.1825357675552368,
+              1.231173038482666,
+              1.2492880821228027
+            ],
+            "query_latency_seconds": 0.003509
+          }
+        },
+        {
+          "id": "EE013",
+          "category": "arcgis_geoprocessing",
+          "question": "How can the distance from each school to its nearest emergency facility be calculated in ArcGIS Pro?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_spatial_analysis_chunk_0061",
+              "gisbook1_p364_c2",
+              "arcgis_coordinate_systems_chunk_0039"
+            ],
+            "distances": [
+              1.079986810684204,
+              1.0922428369522095,
+              1.1113801002502441
+            ],
+            "query_latency_seconds": 0.004702
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p364_c2",
+              "gisbook1_p364_c1",
+              "gisbook1_p421_c1"
+            ],
+            "distances": [
+              1.0922428369522095,
+              1.1426653861999512,
+              1.1471145153045654
+            ],
+            "query_latency_seconds": 0.003469
+          }
+        },
+        {
+          "id": "EE014",
+          "category": "arcgis_geoprocessing",
+          "question": "Why might a geoprocessing operation produce results for only a subset of the features displayed in an ArcGIS Pro layer?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p423_c3",
+              "gisbook3_p131_c2",
+              "gisbook7_p355_c2"
+            ],
+            "distances": [
+              1.2864890098571777,
+              1.3013942241668701,
+              1.3116073608398438
+            ],
+            "query_latency_seconds": 0.00388
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geoprocessing_chunk_0001",
+              "arcgis_arcpy_automation_chunk_0038",
+              "arcgis_coordinate_systems_chunk_0022"
+            ],
+            "distances": [
+              0.9397343397140503,
+              0.9811646342277527,
+              1.0052380561828613
+            ],
+            "query_latency_seconds": 0.00307
+          }
+        },
+        {
+          "id": "EE015",
+          "category": "arcgis_geoprocessing",
+          "question": "How can an analyst separate disconnected parts of multipart geographic features into individual records?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geoprocessing_chunk_0014",
+              "gisbook7_p60_c1",
+              "arcgis_geoprocessing_chunk_0007"
+            ],
+            "distances": [
+              0.8415626287460327,
+              0.9034291505813599,
+              0.9078569412231445
+            ],
+            "query_latency_seconds": 0.004698
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p60_c1",
+              "gisbook7_p59_c2",
+              "gisbook7_p61_c1"
+            ],
+            "distances": [
+              0.9034291505813599,
+              0.9271042943000793,
+              0.9470937252044678
+            ],
+            "query_latency_seconds": 0.003954
+          }
+        },
+        {
+          "id": "EE016",
+          "category": "geodatabase_data_quality",
+          "question": "How can a geodatabase restrict a pipe diameter attribute to an acceptable numerical interval?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p417_c2",
+              "gisbook7_p417_c3",
+              "gisbook7_p80_c2"
+            ],
+            "distances": [
+              1.0514352321624756,
+              1.1721971035003662,
+              1.22200345993042
+            ],
+            "query_latency_seconds": 0.002824
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p417_c2",
+              "qgis_vectorgeometry_chunk_0014",
+              "gisbook7_p417_c3"
+            ],
+            "distances": [
+              1.0514352321624756,
+              1.1465462446212769,
+              1.1721971035003662
+            ],
+            "query_latency_seconds": 0.003132
+          }
+        },
+        {
+          "id": "EE017",
+          "category": "geodatabase_data_quality",
+          "question": "How can different categories of geographic assets have different default attribute values within the same feature class?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook5_p24_c4",
+              "gisbook3_p108_c3",
+              "gisbook5_p59_c3"
+            ],
+            "distances": [
+              0.9877617359161377,
+              1.0136688947677612,
+              1.0752222537994385
+            ],
+            "query_latency_seconds": 0.003912
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook5_p24_c4",
+              "gisbook3_p108_c3",
+              "gisbook5_p59_c3"
+            ],
+            "distances": [
+              0.9877617359161377,
+              1.0136688947677612,
+              1.0752222537994385
+            ],
+            "query_latency_seconds": 0.00535
+          }
+        },
+        {
+          "id": "EE018",
+          "category": "geodatabase_data_quality",
+          "question": "Why might a GIS application be unable to add a field to a feature class while another application is using it?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p44_c1",
+              "gisbook3_p125_c3",
+              "gisbook3_p328_c3"
+            ],
+            "distances": [
+              1.1665284633636475,
+              1.1730155944824219,
+              1.2039949893951416
+            ],
+            "query_latency_seconds": 0.004091
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0019",
+              "gisbook1_p44_c1",
+              "gisbook3_p125_c3"
+            ],
+            "distances": [
+              1.124546766281128,
+              1.1665284633636475,
+              1.1730155944824219
+            ],
+            "query_latency_seconds": 0.00326
+          }
+        },
+        {
+          "id": "EE019",
+          "category": "geodatabase_data_quality",
+          "question": "How can a geodatabase maintain an association between individual buildings and multiple inspection records?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geodatabase_chunk_0029",
+              "arcgis_geodatabase_chunk_0028",
+              "arcgis_geodatabase_chunk_0017"
+            ],
+            "distances": [
+              0.8494436740875244,
+              0.8814895749092102,
+              1.040420651435852
+            ],
+            "query_latency_seconds": 0.003729
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook6_p133_c3",
+              "gisbook3_p108_c1",
+              "gisbook3_p119_c2"
+            ],
+            "distances": [
+              1.1007928848266602,
+              1.1378352642059326,
+              1.1523219347000122
+            ],
+            "query_latency_seconds": 0.00428
+          }
+        },
+        {
+          "id": "EE020",
+          "category": "geodatabase_data_quality",
+          "question": "How should an analyst handle a detected topology violation that represents an intentional real-world spatial arrangement?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p526_c2",
+              "gisbook7_p63_c1",
+              "gisbook1_p109_c1"
+            ],
+            "distances": [
+              0.9394933581352234,
+              0.9737251996994019,
+              1.031274437904358
+            ],
+            "query_latency_seconds": 0.003347
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_topology_and_data_quality_chunk_0018",
+              "arcgis_topology_and_data_quality_chunk_0020",
+              "gisbook1_p526_c2"
+            ],
+            "distances": [
+              0.7152929902076721,
+              0.801906943321228,
+              0.9394933581352234
+            ],
+            "query_latency_seconds": 0.003257
+          }
+        },
+        {
+          "id": "EE021",
+          "category": "arcpy_automation",
+          "question": "How can a Python script determine whether an ArcGIS feature class exists before attempting to process it?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0009",
+              "arcgis_arcpy_automation_chunk_0011",
+              "arcgis_arcpy_automation_chunk_0041"
+            ],
+            "distances": [
+              0.7144497632980347,
+              1.092674970626831,
+              1.1248605251312256
+            ],
+            "query_latency_seconds": 0.002932
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook5_p37_c2",
+              "gisbook7_p405_c2",
+              "gisbook3_p175_c1"
+            ],
+            "distances": [
+              1.4930603504180908,
+              1.529674768447876,
+              1.5506396293640137
+            ],
+            "query_latency_seconds": 0.005405
+          }
+        },
+        {
+          "id": "EE022",
+          "category": "arcpy_automation",
+          "question": "How can an ArcPy script automatically discover all feature classes in a specified workspace?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook2_p12_c1",
+              "gisbook7_p405_c2",
+              "gisbook3_p185_c3"
+            ],
+            "distances": [
+              1.5537489652633667,
+              1.5611952543258667,
+              1.5887737274169922
+            ],
+            "query_latency_seconds": 0.004849
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0011",
+              "arcgis_arcpy_automation_chunk_0009",
+              "arcgis_arcpy_automation_chunk_0005"
+            ],
+            "distances": [
+              0.7216155529022217,
+              1.0741764307022095,
+              1.0940356254577637
+            ],
+            "query_latency_seconds": 0.00295
+          }
+        },
+        {
+          "id": "EE023",
+          "category": "arcpy_automation",
+          "question": "How can a Python script retrieve selected attribute values from a feature class without modifying its records?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0029",
+              "qgis_vectorselection_chunk_0023",
+              "qgis_vectorselection_chunk_0018"
+            ],
+            "distances": [
+              1.011540412902832,
+              1.1156755685806274,
+              1.129950761795044
+            ],
+            "query_latency_seconds": 0.003042
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p401_c2",
+              "gisbook5_p52_c1",
+              "gisbook7_p401_c3"
+            ],
+            "distances": [
+              1.3115214109420776,
+              1.3378121852874756,
+              1.3701939582824707
+            ],
+            "query_latency_seconds": 0.004898
+          }
+        },
+        {
+          "id": "EE024",
+          "category": "arcpy_automation",
+          "question": "How can an ArcPy workflow temporarily change geoprocessing environment settings and restore them after processing?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook2_p33_c2",
+              "gisbook3_p334_c4",
+              "gisbook1_p424_c1"
+            ],
+            "distances": [
+              1.215520977973938,
+              1.4433281421661377,
+              1.4894992113113403
+            ],
+            "query_latency_seconds": 0.004182
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0008",
+              "arcgis_geoprocessing_chunk_0001",
+              "arcgis_arcpy_automation_chunk_0042"
+            ],
+            "distances": [
+              0.620344340801239,
+              1.045931100845337,
+              1.0653040409088135
+            ],
+            "query_latency_seconds": 0.001854
+          }
+        },
+        {
+          "id": "EE025",
+          "category": "arcpy_automation",
+          "question": "How can an ArcPy script capture diagnostic messages when a geoprocessing tool fails?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0041",
+              "arcgis_arcpy_automation_chunk_0034",
+              "arcgis_arcpy_automation_chunk_0035"
+            ],
+            "distances": [
+              0.37442177534103394,
+              0.5833972692489624,
+              0.6402414441108704
+            ],
+            "query_latency_seconds": 0.002448
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook2_p33_c2",
+              "gisbook1_p427_c3",
+              "gisbook1_p434_c2"
+            ],
+            "distances": [
+              1.2526254653930664,
+              1.423671841621399,
+              1.4766523838043213
+            ],
+            "query_latency_seconds": 0.002264
+          }
+        },
+        {
+          "id": "EE026",
+          "category": "arcgis_enterprise",
+          "question": "Why might a web map stop working after its underlying GIS service has been overwritten even when the service URL remains unchanged?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p313_c2",
+              "gisbook6_p111_c4",
+              "gisbook1_p491_c2"
+            ],
+            "distances": [
+              1.029771089553833,
+              1.0869629383087158,
+              1.1138637065887451
+            ],
+            "query_latency_seconds": 0.005063
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0023",
+              "arcgis_arcgis_enterprise_chunk_0028",
+              "gisbook7_p313_c2"
+            ],
+            "distances": [
+              0.8735964298248291,
+              1.0108195543289185,
+              1.029771089553833
+            ],
+            "query_latency_seconds": 0.002283
+          }
+        },
+        {
+          "id": "EE027",
+          "category": "arcgis_enterprise",
+          "question": "Why might a feature service query return fewer records than the number of features satisfying its filter?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0046",
+              "arcgis_arcgis_enterprise_chunk_0045",
+              "arcgis_arcgis_enterprise_chunk_0052"
+            ],
+            "distances": [
+              0.618094801902771,
+              0.8990253210067749,
+              0.9728577733039856
+            ],
+            "query_latency_seconds": 0.002909
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p360_c1",
+              "gisbook7_p382_c1",
+              "gisbook1_p171_c1"
+            ],
+            "distances": [
+              1.2055926322937012,
+              1.2451714277267456,
+              1.249737024307251
+            ],
+            "query_latency_seconds": 0.002612
+          }
+        },
+        {
+          "id": "EE028",
+          "category": "arcgis_enterprise",
+          "question": "How can two GIS editors work on separate sets of changes before integrating their edits into an authoritative dataset?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook_p70_c3",
+              "gisbook_p67_c2",
+              "gisbook_p70_c2"
+            ],
+            "distances": [
+              0.9504160284996033,
+              1.1074461936950684,
+              1.1263427734375
+            ],
+            "query_latency_seconds": 0.003277
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0035",
+              "gisbook_p70_c3",
+              "arcgis_arcgis_enterprise_chunk_0031"
+            ],
+            "distances": [
+              0.9428660273551941,
+              0.9504160284996033,
+              0.9833502769470215
+            ],
+            "query_latency_seconds": 0.005322
+          }
+        },
+        {
+          "id": "EE029",
+          "category": "arcgis_enterprise",
+          "question": "Why is backing up an enterprise geodatabase alone insufficient for recovering an entire ArcGIS Enterprise deployment?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0055",
+              "arcgis_arcgis_enterprise_chunk_0011",
+              "arcgis_arcgis_enterprise_chunk_0002"
+            ],
+            "distances": [
+              0.8211562633514404,
+              0.9903722405433655,
+              1.034377098083496
+            ],
+            "query_latency_seconds": 0.001996
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook6_p31_c5",
+              "gisbook1_p182_c3",
+              "gisbook3_p152_c2"
+            ],
+            "distances": [
+              1.1365900039672852,
+              1.2695205211639404,
+              1.3445664644241333
+            ],
+            "query_latency_seconds": 0.002722
+          }
+        },
+        {
+          "id": "EE030",
+          "category": "arcgis_enterprise",
+          "question": "What configuration considerations allow field personnel to collect geographic data without continuous network connectivity?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook6_p62_c4",
+              "gisbook_p84_c2",
+              "gisbook6_p15_c4"
+            ],
+            "distances": [
+              0.785402238368988,
+              0.8311724662780762,
+              0.8436455726623535
+            ],
+            "query_latency_seconds": 0.002482
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook6_p62_c4",
+              "gisbook_p84_c2",
+              "gisbook6_p15_c4"
+            ],
+            "distances": [
+              0.785402238368988,
+              0.8311724662780762,
+              0.8436455726623535
+            ],
+            "query_latency_seconds": 0.001477
+          }
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "results": [
+        {
+          "id": "EE001",
+          "category": "gis_fundamentals",
+          "question": "Why can two raster datasets covering the same geographic area contain different numbers of cells?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p71_c2",
+              "gisbook1_p309_c2",
+              "gisbook7_p69_c3"
+            ],
+            "distances": [
+              0.7552098035812378,
+              0.7934471368789673,
+              0.7952199578285217
+            ],
+            "query_latency_seconds": 0.001775
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p71_c2",
+              "gisbook1_p309_c2",
+              "gisbook7_p69_c3"
+            ],
+            "distances": [
+              0.7552098035812378,
+              0.7934471368789673,
+              0.7952199578285217
+            ],
+            "query_latency_seconds": 0.002982
+          }
+        },
+        {
+          "id": "EE002",
+          "category": "gis_fundamentals",
+          "question": "How does spatial resolution influence the ability to identify small geographic features?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook_p53_c2",
+              "gisbook_p53_c3",
+              "gisbook5_p33_c3"
+            ],
+            "distances": [
+              0.6607969999313354,
+              0.7065576910972595,
+              0.7173042893409729
+            ],
+            "query_latency_seconds": 0.003116
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook_p53_c2",
+              "gisbook_p53_c3",
+              "gisbook5_p33_c3"
+            ],
+            "distances": [
+              0.6607969999313354,
+              0.7065576910972595,
+              0.7173042893409729
+            ],
+            "query_latency_seconds": 0.001556
+          }
+        },
+        {
+          "id": "EE003",
+          "category": "gis_fundamentals",
+          "question": "Why should a GIS analyst consider positional uncertainty when combining independently collected datasets?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p637_c1",
+              "gisbook7_p225_c1",
+              "gisbook1_p47_c1"
+            ],
+            "distances": [
+              0.9453224539756775,
+              0.9833043217658997,
+              1.0030454397201538
+            ],
+            "query_latency_seconds": 0.001537
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p637_c1",
+              "gisbook7_p225_c1",
+              "gisbook1_p47_c1"
+            ],
+            "distances": [
+              0.9453224539756775,
+              0.9833043217658997,
+              1.0030454397201538
+            ],
+            "query_latency_seconds": 0.001689
+          }
+        },
+        {
+          "id": "EE004",
+          "category": "gis_fundamentals",
+          "question": "How can a continuous elevation surface be represented using irregularly distributed measurement points?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook1_p325_c1",
+              "gisbook1_p346_c2",
+              "gisbook6_p174_c4"
+            ],
+            "distances": [
+              0.873879075050354,
+              0.8740518093109131,
+              0.8928531408309937
+            ],
+            "query_latency_seconds": 0.001758
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p325_c1",
+              "gisbook1_p346_c2",
+              "gisbook6_p174_c4"
+            ],
+            "distances": [
+              0.873879075050354,
+              0.8740518093109131,
+              0.8928531408309937
+            ],
+            "query_latency_seconds": 0.00149
+          }
+        },
+        {
+          "id": "EE005",
+          "category": "gis_fundamentals",
+          "question": "Why might a map projection suitable for navigation be unsuitable for comparing the areas of countries?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p161_c2",
+              "gisbook6_p146_c1",
+              "gisbook6_p146_c2"
+            ],
+            "distances": [
+              0.6063359975814819,
+              0.6398398876190186,
+              0.6520894765853882
+            ],
+            "query_latency_seconds": 0.001681
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p161_c2",
+              "gisbook6_p146_c1",
+              "gisbook6_p146_c2"
+            ],
+            "distances": [
+              0.6063359975814819,
+              0.6398398876190186,
+              0.6520894765853882
+            ],
+            "query_latency_seconds": 0.003159
+          }
+        },
+        {
+          "id": "EE006",
+          "category": "qgis",
+          "question": "Which QGIS processing operation can identify portions of an input polygon layer that are not covered by an exclusion polygon layer?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "qgis_vectorgeometry_chunk_0054",
+              "qgis_vectorgeometry_chunk_0053",
+              "qgis_checkgeometry_chunk_0054"
+            ],
+            "distances": [
+              0.86285400390625,
+              0.9172391891479492,
+              0.9636742472648621
+            ],
+            "query_latency_seconds": 0.002487
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook5_p71_c2",
+              "gisbook7_p420_c5",
+              "gisbook1_p378_c2"
+            ],
+            "distances": [
+              1.0183205604553223,
+              1.047877550125122,
+              1.0600671768188477
+            ],
+            "query_latency_seconds": 0.001672
+          }
+        },
+        {
+          "id": "EE007",
+          "category": "qgis",
+          "question": "How can QGIS create evenly spaced points along existing line features?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p179_c5",
+              "gisbook2_p53_c2",
+              "gisbook7_p182_c2"
+            ],
+            "distances": [
+              0.9715867042541504,
+              1.0008857250213623,
+              1.1023590564727783
+            ],
+            "query_latency_seconds": 0.002083
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "qgis_vectorgeometry_chunk_0103",
+              "gisbook7_p179_c5",
+              "qgis_vectorgeometry_chunk_0104"
+            ],
+            "distances": [
+              0.8493105173110962,
+              0.9715867042541504,
+              0.987795889377594
+            ],
+            "query_latency_seconds": 0.001437
+          }
+        },
+        {
+          "id": "EE008",
+          "category": "qgis",
+          "question": "How can a QGIS user calculate the shortest route between two locations using a road network?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook3_p255_c1",
+              "qgis_networkanalysis_chunk_0010",
+              "qgis_networkanalysis_chunk_0021"
+            ],
+            "distances": [
+              0.7511035799980164,
+              0.8288331031799316,
+              0.8364802598953247
+            ],
+            "query_latency_seconds": 0.001633
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook3_p255_c1",
+              "gisbook1_p417_c1",
+              "gisbook3_p204_c2"
+            ],
+            "distances": [
+              0.7511035799980164,
+              0.856418251991272,
+              0.8701830506324768
+            ],
+            "query_latency_seconds": 0.001322
+          }
+        },
+        {
+          "id": "EE009",
+          "category": "qgis",
+          "question": "How can invalid polygon geometries be detected and corrected before running an overlay operation in QGIS?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p379_c1",
+              "gisbook1_p378_c2",
+              "gisbook5_p71_c1"
+            ],
+            "distances": [
+              0.927614152431488,
+              1.0547633171081543,
+              1.0870258808135986
+            ],
+            "query_latency_seconds": 0.001942
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "qgis_vectorgeometry_chunk_0020",
+              "gisbook1_p379_c1",
+              "qgis_vectorgeometry_chunk_0024"
+            ],
+            "distances": [
+              0.7899192571640015,
+              0.927614152431488,
+              0.9332122802734375
+            ],
+            "query_latency_seconds": 0.001682
+          }
+        },
+        {
+          "id": "EE010",
+          "category": "qgis",
+          "question": "Which QGIS terrain analysis operation calculates the direction that a terrain surface faces?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p503_c3",
+              "gisbook7_p500_c2",
+              "gisbook7_p503_c4"
+            ],
+            "distances": [
+              0.7696468830108643,
+              0.780022144317627,
+              0.8018590211868286
+            ],
+            "query_latency_seconds": 0.004068
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p503_c3",
+              "gisbook7_p500_c2",
+              "gisbook7_p503_c4"
+            ],
+            "distances": [
+              0.7696468830108643,
+              0.780022144317627,
+              0.8018590211868286
+            ],
+            "query_latency_seconds": 0.001379
+          }
+        },
+        {
+          "id": "EE011",
+          "category": "arcgis_geoprocessing",
+          "question": "A building dataset must be represented by points that remain inside their original polygons. Which ArcGIS Pro operation and setting are appropriate?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p421_c3",
+              "gisbook3_p213_c2",
+              "gisbook7_p58_c3"
+            ],
+            "distances": [
+              1.0475635528564453,
+              1.0636022090911865,
+              1.0673396587371826
+            ],
+            "query_latency_seconds": 0.001463
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geoprocessing_chunk_0015",
+              "arcgis_coordinate_systems_chunk_0016",
+              "gisbook7_p421_c3"
+            ],
+            "distances": [
+              0.965438187122345,
+              1.038869023323059,
+              1.0475635528564453
+            ],
+            "query_latency_seconds": 0.001912
+          }
+        },
+        {
+          "id": "EE012",
+          "category": "arcgis_geoprocessing",
+          "question": "How can an analyst load new inspection records into an existing feature class without creating a separate output dataset?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geodatabase_chunk_0029",
+              "arcgis_arcpy_automation_chunk_0051",
+              "arcgis_geodatabase_chunk_0006"
+            ],
+            "distances": [
+              1.1825357675552368,
+              1.231173038482666,
+              1.2492880821228027
+            ],
+            "query_latency_seconds": 0.001682
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p400_c3",
+              "gisbook1_p368_c1",
+              "gisbook7_p80_c2"
+            ],
+            "distances": [
+              1.2991105318069458,
+              1.3394478559494019,
+              1.3560189008712769
+            ],
+            "query_latency_seconds": 0.001512
+          }
+        },
+        {
+          "id": "EE013",
+          "category": "arcgis_geoprocessing",
+          "question": "How can the distance from each school to its nearest emergency facility be calculated in ArcGIS Pro?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p364_c2",
+              "gisbook1_p364_c1",
+              "gisbook1_p421_c1"
+            ],
+            "distances": [
+              1.0922428369522095,
+              1.1426653861999512,
+              1.1471145153045654
+            ],
+            "query_latency_seconds": 0.001769
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_spatial_analysis_chunk_0061",
+              "gisbook1_p364_c2",
+              "arcgis_coordinate_systems_chunk_0039"
+            ],
+            "distances": [
+              1.079986810684204,
+              1.0922428369522095,
+              1.1113801002502441
+            ],
+            "query_latency_seconds": 0.001757
+          }
+        },
+        {
+          "id": "EE014",
+          "category": "arcgis_geoprocessing",
+          "question": "Why might a geoprocessing operation produce results for only a subset of the features displayed in an ArcGIS Pro layer?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geoprocessing_chunk_0001",
+              "arcgis_arcpy_automation_chunk_0038",
+              "arcgis_coordinate_systems_chunk_0022"
+            ],
+            "distances": [
+              0.9397343397140503,
+              0.9811646342277527,
+              1.0052380561828613
+            ],
+            "query_latency_seconds": 0.00379
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p423_c3",
+              "gisbook3_p131_c2",
+              "gisbook7_p355_c2"
+            ],
+            "distances": [
+              1.2864890098571777,
+              1.3013942241668701,
+              1.3116073608398438
+            ],
+            "query_latency_seconds": 0.00204
+          }
+        },
+        {
+          "id": "EE015",
+          "category": "arcgis_geoprocessing",
+          "question": "How can an analyst separate disconnected parts of multipart geographic features into individual records?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p60_c1",
+              "gisbook7_p59_c2",
+              "gisbook7_p61_c1"
+            ],
+            "distances": [
+              0.9034291505813599,
+              0.9271042943000793,
+              0.9470937252044678
+            ],
+            "query_latency_seconds": 0.001786
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geoprocessing_chunk_0014",
+              "gisbook7_p60_c1",
+              "arcgis_geoprocessing_chunk_0007"
+            ],
+            "distances": [
+              0.8415626287460327,
+              0.9034291505813599,
+              0.9078569412231445
+            ],
+            "query_latency_seconds": 0.001734
+          }
+        },
+        {
+          "id": "EE016",
+          "category": "geodatabase_data_quality",
+          "question": "How can a geodatabase restrict a pipe diameter attribute to an acceptable numerical interval?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p417_c2",
+              "qgis_vectorgeometry_chunk_0014",
+              "gisbook7_p417_c3"
+            ],
+            "distances": [
+              1.0514352321624756,
+              1.1465462446212769,
+              1.1721971035003662
+            ],
+            "query_latency_seconds": 0.001585
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p417_c2",
+              "gisbook7_p417_c3",
+              "gisbook7_p80_c2"
+            ],
+            "distances": [
+              1.0514352321624756,
+              1.1721971035003662,
+              1.22200345993042
+            ],
+            "query_latency_seconds": 0.001706
+          }
+        },
+        {
+          "id": "EE017",
+          "category": "geodatabase_data_quality",
+          "question": "How can different categories of geographic assets have different default attribute values within the same feature class?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook5_p24_c4",
+              "gisbook3_p108_c3",
+              "gisbook5_p59_c3"
+            ],
+            "distances": [
+              0.9877617359161377,
+              1.0136688947677612,
+              1.0752222537994385
+            ],
+            "query_latency_seconds": 0.001833
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook5_p24_c4",
+              "gisbook3_p108_c3",
+              "gisbook5_p59_c3"
+            ],
+            "distances": [
+              0.9877617359161377,
+              1.0136688947677612,
+              1.0752222537994385
+            ],
+            "query_latency_seconds": 0.002526
+          }
+        },
+        {
+          "id": "EE018",
+          "category": "geodatabase_data_quality",
+          "question": "Why might a GIS application be unable to add a field to a feature class while another application is using it?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0019",
+              "gisbook1_p44_c1",
+              "gisbook3_p125_c3"
+            ],
+            "distances": [
+              1.124546766281128,
+              1.1665284633636475,
+              1.1730155944824219
+            ],
+            "query_latency_seconds": 0.003153
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p44_c1",
+              "gisbook3_p125_c3",
+              "gisbook3_p328_c3"
+            ],
+            "distances": [
+              1.1665284633636475,
+              1.1730155944824219,
+              1.2039949893951416
+            ],
+            "query_latency_seconds": 0.001575
+          }
+        },
+        {
+          "id": "EE019",
+          "category": "geodatabase_data_quality",
+          "question": "How can a geodatabase maintain an association between individual buildings and multiple inspection records?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook6_p133_c3",
+              "gisbook3_p108_c1",
+              "gisbook3_p119_c2"
+            ],
+            "distances": [
+              1.1007928848266602,
+              1.1378352642059326,
+              1.1523219347000122
+            ],
+            "query_latency_seconds": 0.00155
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geodatabase_chunk_0029",
+              "arcgis_geodatabase_chunk_0028",
+              "arcgis_geodatabase_chunk_0017"
+            ],
+            "distances": [
+              0.8494436740875244,
+              0.8814895749092102,
+              1.040420651435852
+            ],
+            "query_latency_seconds": 0.001839
+          }
+        },
+        {
+          "id": "EE020",
+          "category": "geodatabase_data_quality",
+          "question": "How should an analyst handle a detected topology violation that represents an intentional real-world spatial arrangement?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_topology_and_data_quality_chunk_0018",
+              "arcgis_topology_and_data_quality_chunk_0020",
+              "gisbook1_p526_c2"
+            ],
+            "distances": [
+              0.7152929902076721,
+              0.801906943321228,
+              0.9394933581352234
+            ],
+            "query_latency_seconds": 0.00197
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p526_c2",
+              "gisbook7_p63_c1",
+              "gisbook1_p109_c1"
+            ],
+            "distances": [
+              0.9394933581352234,
+              0.9737251996994019,
+              1.031274437904358
+            ],
+            "query_latency_seconds": 0.00154
+          }
+        },
+        {
+          "id": "EE021",
+          "category": "arcpy_automation",
+          "question": "How can a Python script determine whether an ArcGIS feature class exists before attempting to process it?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook5_p37_c2",
+              "gisbook7_p405_c2",
+              "gisbook3_p175_c1"
+            ],
+            "distances": [
+              1.4930603504180908,
+              1.529674768447876,
+              1.5506396293640137
+            ],
+            "query_latency_seconds": 0.001579
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0009",
+              "arcgis_arcpy_automation_chunk_0011",
+              "arcgis_arcpy_automation_chunk_0041"
+            ],
+            "distances": [
+              0.7144497632980347,
+              1.092674970626831,
+              1.1248605251312256
+            ],
+            "query_latency_seconds": 0.002362
+          }
+        },
+        {
+          "id": "EE022",
+          "category": "arcpy_automation",
+          "question": "How can an ArcPy script automatically discover all feature classes in a specified workspace?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0011",
+              "arcgis_arcpy_automation_chunk_0009",
+              "arcgis_arcpy_automation_chunk_0005"
+            ],
+            "distances": [
+              0.7216155529022217,
+              1.0741764307022095,
+              1.0940356254577637
+            ],
+            "query_latency_seconds": 0.0036
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook2_p12_c1",
+              "gisbook7_p405_c2",
+              "gisbook3_p185_c3"
+            ],
+            "distances": [
+              1.5537489652633667,
+              1.5611952543258667,
+              1.5887737274169922
+            ],
+            "query_latency_seconds": 0.001791
+          }
+        },
+        {
+          "id": "EE023",
+          "category": "arcpy_automation",
+          "question": "How can a Python script retrieve selected attribute values from a feature class without modifying its records?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p401_c2",
+              "gisbook5_p52_c1",
+              "gisbook7_p401_c3"
+            ],
+            "distances": [
+              1.3115214109420776,
+              1.3378121852874756,
+              1.3701939582824707
+            ],
+            "query_latency_seconds": 0.001756
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0029",
+              "qgis_vectorselection_chunk_0023",
+              "qgis_vectorselection_chunk_0018"
+            ],
+            "distances": [
+              1.011540412902832,
+              1.1156755685806274,
+              1.129950761795044
+            ],
+            "query_latency_seconds": 0.001816
+          }
+        },
+        {
+          "id": "EE024",
+          "category": "arcpy_automation",
+          "question": "How can an ArcPy workflow temporarily change geoprocessing environment settings and restore them after processing?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0008",
+              "arcgis_geoprocessing_chunk_0001",
+              "arcgis_arcpy_automation_chunk_0042"
+            ],
+            "distances": [
+              0.620344340801239,
+              1.045931100845337,
+              1.0653040409088135
+            ],
+            "query_latency_seconds": 0.001473
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook2_p33_c2",
+              "gisbook3_p334_c4",
+              "gisbook1_p424_c1"
+            ],
+            "distances": [
+              1.215520977973938,
+              1.4433281421661377,
+              1.4894992113113403
+            ],
+            "query_latency_seconds": 0.001522
+          }
+        },
+        {
+          "id": "EE025",
+          "category": "arcpy_automation",
+          "question": "How can an ArcPy script capture diagnostic messages when a geoprocessing tool fails?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook2_p33_c2",
+              "gisbook1_p427_c3",
+              "gisbook1_p434_c2"
+            ],
+            "distances": [
+              1.2526254653930664,
+              1.423671841621399,
+              1.4766523838043213
+            ],
+            "query_latency_seconds": 0.002647
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0041",
+              "arcgis_arcpy_automation_chunk_0034",
+              "arcgis_arcpy_automation_chunk_0035"
+            ],
+            "distances": [
+              0.37442177534103394,
+              0.5833972692489624,
+              0.6402414441108704
+            ],
+            "query_latency_seconds": 0.003446
+          }
+        },
+        {
+          "id": "EE026",
+          "category": "arcgis_enterprise",
+          "question": "Why might a web map stop working after its underlying GIS service has been overwritten even when the service URL remains unchanged?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0023",
+              "arcgis_arcgis_enterprise_chunk_0028",
+              "gisbook7_p313_c2"
+            ],
+            "distances": [
+              0.8735964298248291,
+              1.0108195543289185,
+              1.029771089553833
+            ],
+            "query_latency_seconds": 0.00239
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p313_c2",
+              "gisbook6_p111_c4",
+              "gisbook1_p491_c2"
+            ],
+            "distances": [
+              1.029771089553833,
+              1.0869629383087158,
+              1.1138637065887451
+            ],
+            "query_latency_seconds": 0.001724
+          }
+        },
+        {
+          "id": "EE027",
+          "category": "arcgis_enterprise",
+          "question": "Why might a feature service query return fewer records than the number of features satisfying its filter?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p360_c1",
+              "gisbook7_p382_c1",
+              "gisbook1_p171_c1"
+            ],
+            "distances": [
+              1.2055926322937012,
+              1.2451714277267456,
+              1.249737024307251
+            ],
+            "query_latency_seconds": 0.001818
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0046",
+              "arcgis_arcgis_enterprise_chunk_0045",
+              "arcgis_arcgis_enterprise_chunk_0052"
+            ],
+            "distances": [
+              0.618094801902771,
+              0.8990253210067749,
+              0.9728577733039856
+            ],
+            "query_latency_seconds": 0.00205
+          }
+        },
+        {
+          "id": "EE028",
+          "category": "arcgis_enterprise",
+          "question": "How can two GIS editors work on separate sets of changes before integrating their edits into an authoritative dataset?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0035",
+              "gisbook_p70_c3",
+              "arcgis_arcgis_enterprise_chunk_0031"
+            ],
+            "distances": [
+              0.9428660273551941,
+              0.9504160284996033,
+              0.9833502769470215
+            ],
+            "query_latency_seconds": 0.001824
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook_p70_c3",
+              "gisbook_p67_c2",
+              "gisbook_p70_c2"
+            ],
+            "distances": [
+              0.9504160284996033,
+              1.1074461936950684,
+              1.1263427734375
+            ],
+            "query_latency_seconds": 0.001882
+          }
+        },
+        {
+          "id": "EE029",
+          "category": "arcgis_enterprise",
+          "question": "Why is backing up an enterprise geodatabase alone insufficient for recovering an entire ArcGIS Enterprise deployment?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook6_p31_c5",
+              "gisbook1_p182_c3",
+              "gisbook3_p152_c2"
+            ],
+            "distances": [
+              1.1365900039672852,
+              1.2695205211639404,
+              1.3445664644241333
+            ],
+            "query_latency_seconds": 0.003129
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0055",
+              "arcgis_arcgis_enterprise_chunk_0011",
+              "arcgis_arcgis_enterprise_chunk_0002"
+            ],
+            "distances": [
+              0.8211562633514404,
+              0.9903722405433655,
+              1.034377098083496
+            ],
+            "query_latency_seconds": 0.003361
+          }
+        },
+        {
+          "id": "EE030",
+          "category": "arcgis_enterprise",
+          "question": "What configuration considerations allow field personnel to collect geographic data without continuous network connectivity?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook6_p62_c4",
+              "gisbook_p84_c2",
+              "gisbook6_p15_c4"
+            ],
+            "distances": [
+              0.785402238368988,
+              0.8311724662780762,
+              0.8436455726623535
+            ],
+            "query_latency_seconds": 0.002217
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook6_p62_c4",
+              "gisbook_p84_c2",
+              "gisbook6_p15_c4"
+            ],
+            "distances": [
+              0.785402238368988,
+              0.8311724662780762,
+              0.8436455726623535
+            ],
+            "query_latency_seconds": 0.001897
+          }
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "results": [
+        {
+          "id": "EE001",
+          "category": "gis_fundamentals",
+          "question": "Why can two raster datasets covering the same geographic area contain different numbers of cells?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p71_c2",
+              "gisbook1_p309_c2",
+              "gisbook7_p69_c3"
+            ],
+            "distances": [
+              0.7552098035812378,
+              0.7934471368789673,
+              0.7952199578285217
+            ],
+            "query_latency_seconds": 0.001631
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p71_c2",
+              "gisbook1_p309_c2",
+              "gisbook7_p69_c3"
+            ],
+            "distances": [
+              0.7552098035812378,
+              0.7934471368789673,
+              0.7952199578285217
+            ],
+            "query_latency_seconds": 0.001982
+          }
+        },
+        {
+          "id": "EE002",
+          "category": "gis_fundamentals",
+          "question": "How does spatial resolution influence the ability to identify small geographic features?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook_p53_c2",
+              "gisbook_p53_c3",
+              "gisbook5_p33_c3"
+            ],
+            "distances": [
+              0.6607969999313354,
+              0.7065576910972595,
+              0.7173042893409729
+            ],
+            "query_latency_seconds": 0.001504
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook_p53_c2",
+              "gisbook_p53_c3",
+              "gisbook5_p33_c3"
+            ],
+            "distances": [
+              0.6607969999313354,
+              0.7065576910972595,
+              0.7173042893409729
+            ],
+            "query_latency_seconds": 0.002141
+          }
+        },
+        {
+          "id": "EE003",
+          "category": "gis_fundamentals",
+          "question": "Why should a GIS analyst consider positional uncertainty when combining independently collected datasets?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p637_c1",
+              "gisbook7_p225_c1",
+              "gisbook1_p47_c1"
+            ],
+            "distances": [
+              0.9453224539756775,
+              0.9833043217658997,
+              1.0030454397201538
+            ],
+            "query_latency_seconds": 0.00354
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p637_c1",
+              "gisbook7_p225_c1",
+              "gisbook1_p47_c1"
+            ],
+            "distances": [
+              0.9453224539756775,
+              0.9833043217658997,
+              1.0030454397201538
+            ],
+            "query_latency_seconds": 0.001792
+          }
+        },
+        {
+          "id": "EE004",
+          "category": "gis_fundamentals",
+          "question": "How can a continuous elevation surface be represented using irregularly distributed measurement points?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p325_c1",
+              "gisbook1_p346_c2",
+              "gisbook6_p174_c4"
+            ],
+            "distances": [
+              0.873879075050354,
+              0.8740518093109131,
+              0.8928531408309937
+            ],
+            "query_latency_seconds": 0.001674
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook1_p325_c1",
+              "gisbook1_p346_c2",
+              "gisbook6_p174_c4"
+            ],
+            "distances": [
+              0.873879075050354,
+              0.8740518093109131,
+              0.8928531408309937
+            ],
+            "query_latency_seconds": 0.001666
+          }
+        },
+        {
+          "id": "EE005",
+          "category": "gis_fundamentals",
+          "question": "Why might a map projection suitable for navigation be unsuitable for comparing the areas of countries?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p161_c2",
+              "gisbook6_p146_c1",
+              "gisbook6_p146_c2"
+            ],
+            "distances": [
+              0.6063359975814819,
+              0.6398398876190186,
+              0.6520894765853882
+            ],
+            "query_latency_seconds": 0.001693
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p161_c2",
+              "gisbook6_p146_c1",
+              "gisbook6_p146_c2"
+            ],
+            "distances": [
+              0.6063359975814819,
+              0.6398398876190186,
+              0.6520894765853882
+            ],
+            "query_latency_seconds": 0.002067
+          }
+        },
+        {
+          "id": "EE006",
+          "category": "qgis",
+          "question": "Which QGIS processing operation can identify portions of an input polygon layer that are not covered by an exclusion polygon layer?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook5_p71_c2",
+              "gisbook7_p420_c5",
+              "gisbook1_p378_c2"
+            ],
+            "distances": [
+              1.0183205604553223,
+              1.047877550125122,
+              1.0600671768188477
+            ],
+            "query_latency_seconds": 0.001371
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "qgis_vectorgeometry_chunk_0054",
+              "qgis_vectorgeometry_chunk_0053",
+              "qgis_checkgeometry_chunk_0054"
+            ],
+            "distances": [
+              0.86285400390625,
+              0.9172391891479492,
+              0.9636742472648621
+            ],
+            "query_latency_seconds": 0.001493
+          }
+        },
+        {
+          "id": "EE007",
+          "category": "qgis",
+          "question": "How can QGIS create evenly spaced points along existing line features?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "qgis_vectorgeometry_chunk_0103",
+              "gisbook7_p179_c5",
+              "qgis_vectorgeometry_chunk_0104"
+            ],
+            "distances": [
+              0.8493105173110962,
+              0.9715867042541504,
+              0.987795889377594
+            ],
+            "query_latency_seconds": 0.003148
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p179_c5",
+              "gisbook2_p53_c2",
+              "gisbook7_p182_c2"
+            ],
+            "distances": [
+              0.9715867042541504,
+              1.0008857250213623,
+              1.1023590564727783
+            ],
+            "query_latency_seconds": 0.0025
+          }
+        },
+        {
+          "id": "EE008",
+          "category": "qgis",
+          "question": "How can a QGIS user calculate the shortest route between two locations using a road network?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook3_p255_c1",
+              "gisbook1_p417_c1",
+              "gisbook3_p204_c2"
+            ],
+            "distances": [
+              0.7511035799980164,
+              0.856418251991272,
+              0.8701830506324768
+            ],
+            "query_latency_seconds": 0.001724
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook3_p255_c1",
+              "qgis_networkanalysis_chunk_0010",
+              "qgis_networkanalysis_chunk_0021"
+            ],
+            "distances": [
+              0.7511035799980164,
+              0.8288331031799316,
+              0.8364802598953247
+            ],
+            "query_latency_seconds": 0.001763
+          }
+        },
+        {
+          "id": "EE009",
+          "category": "qgis",
+          "question": "How can invalid polygon geometries be detected and corrected before running an overlay operation in QGIS?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "qgis_vectorgeometry_chunk_0020",
+              "gisbook1_p379_c1",
+              "qgis_vectorgeometry_chunk_0024"
+            ],
+            "distances": [
+              0.7899192571640015,
+              0.927614152431488,
+              0.9332122802734375
+            ],
+            "query_latency_seconds": 0.001754
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p379_c1",
+              "gisbook1_p378_c2",
+              "gisbook5_p71_c1"
+            ],
+            "distances": [
+              0.927614152431488,
+              1.0547633171081543,
+              1.0870258808135986
+            ],
+            "query_latency_seconds": 0.001331
+          }
+        },
+        {
+          "id": "EE010",
+          "category": "qgis",
+          "question": "Which QGIS terrain analysis operation calculates the direction that a terrain surface faces?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p503_c3",
+              "gisbook7_p500_c2",
+              "gisbook7_p503_c4"
+            ],
+            "distances": [
+              0.7696468830108643,
+              0.780022144317627,
+              0.8018590211868286
+            ],
+            "query_latency_seconds": 0.001309
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p503_c3",
+              "gisbook7_p500_c2",
+              "gisbook7_p503_c4"
+            ],
+            "distances": [
+              0.7696468830108643,
+              0.780022144317627,
+              0.8018590211868286
+            ],
+            "query_latency_seconds": 0.001872
+          }
+        },
+        {
+          "id": "EE011",
+          "category": "arcgis_geoprocessing",
+          "question": "A building dataset must be represented by points that remain inside their original polygons. Which ArcGIS Pro operation and setting are appropriate?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geoprocessing_chunk_0015",
+              "arcgis_coordinate_systems_chunk_0016",
+              "gisbook7_p421_c3"
+            ],
+            "distances": [
+              0.965438187122345,
+              1.038869023323059,
+              1.0475635528564453
+            ],
+            "query_latency_seconds": 0.003374
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p421_c3",
+              "gisbook3_p213_c2",
+              "gisbook7_p58_c3"
+            ],
+            "distances": [
+              1.0475635528564453,
+              1.0636022090911865,
+              1.0673396587371826
+            ],
+            "query_latency_seconds": 0.002031
+          }
+        },
+        {
+          "id": "EE012",
+          "category": "arcgis_geoprocessing",
+          "question": "How can an analyst load new inspection records into an existing feature class without creating a separate output dataset?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p400_c3",
+              "gisbook1_p368_c1",
+              "gisbook7_p80_c2"
+            ],
+            "distances": [
+              1.2991105318069458,
+              1.3394478559494019,
+              1.3560189008712769
+            ],
+            "query_latency_seconds": 0.001595
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geodatabase_chunk_0029",
+              "arcgis_arcpy_automation_chunk_0051",
+              "arcgis_geodatabase_chunk_0006"
+            ],
+            "distances": [
+              1.1825357675552368,
+              1.231173038482666,
+              1.2492880821228027
+            ],
+            "query_latency_seconds": 0.002095
+          }
+        },
+        {
+          "id": "EE013",
+          "category": "arcgis_geoprocessing",
+          "question": "How can the distance from each school to its nearest emergency facility be calculated in ArcGIS Pro?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_spatial_analysis_chunk_0061",
+              "gisbook1_p364_c2",
+              "arcgis_coordinate_systems_chunk_0039"
+            ],
+            "distances": [
+              1.079986810684204,
+              1.0922428369522095,
+              1.1113801002502441
+            ],
+            "query_latency_seconds": 0.001841
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p364_c2",
+              "gisbook1_p364_c1",
+              "gisbook1_p421_c1"
+            ],
+            "distances": [
+              1.0922428369522095,
+              1.1426653861999512,
+              1.1471145153045654
+            ],
+            "query_latency_seconds": 0.001336
+          }
+        },
+        {
+          "id": "EE014",
+          "category": "arcgis_geoprocessing",
+          "question": "Why might a geoprocessing operation produce results for only a subset of the features displayed in an ArcGIS Pro layer?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p423_c3",
+              "gisbook3_p131_c2",
+              "gisbook7_p355_c2"
+            ],
+            "distances": [
+              1.2864890098571777,
+              1.3013942241668701,
+              1.3116073608398438
+            ],
+            "query_latency_seconds": 0.001991
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geoprocessing_chunk_0001",
+              "arcgis_arcpy_automation_chunk_0038",
+              "arcgis_coordinate_systems_chunk_0022"
+            ],
+            "distances": [
+              0.9397343397140503,
+              0.9811646342277527,
+              1.0052380561828613
+            ],
+            "query_latency_seconds": 0.001251
+          }
+        },
+        {
+          "id": "EE015",
+          "category": "arcgis_geoprocessing",
+          "question": "How can an analyst separate disconnected parts of multipart geographic features into individual records?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geoprocessing_chunk_0014",
+              "gisbook7_p60_c1",
+              "arcgis_geoprocessing_chunk_0007"
+            ],
+            "distances": [
+              0.8415626287460327,
+              0.9034291505813599,
+              0.9078569412231445
+            ],
+            "query_latency_seconds": 0.00286
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p60_c1",
+              "gisbook7_p59_c2",
+              "gisbook7_p61_c1"
+            ],
+            "distances": [
+              0.9034291505813599,
+              0.9271042943000793,
+              0.9470937252044678
+            ],
+            "query_latency_seconds": 0.002801
+          }
+        },
+        {
+          "id": "EE016",
+          "category": "geodatabase_data_quality",
+          "question": "How can a geodatabase restrict a pipe diameter attribute to an acceptable numerical interval?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p417_c2",
+              "gisbook7_p417_c3",
+              "gisbook7_p80_c2"
+            ],
+            "distances": [
+              1.0514352321624756,
+              1.1721971035003662,
+              1.22200345993042
+            ],
+            "query_latency_seconds": 0.001882
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook7_p417_c2",
+              "qgis_vectorgeometry_chunk_0014",
+              "gisbook7_p417_c3"
+            ],
+            "distances": [
+              1.0514352321624756,
+              1.1465462446212769,
+              1.1721971035003662
+            ],
+            "query_latency_seconds": 0.001604
+          }
+        },
+        {
+          "id": "EE017",
+          "category": "geodatabase_data_quality",
+          "question": "How can different categories of geographic assets have different default attribute values within the same feature class?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook5_p24_c4",
+              "gisbook3_p108_c3",
+              "gisbook5_p59_c3"
+            ],
+            "distances": [
+              0.9877617359161377,
+              1.0136688947677612,
+              1.0752222537994385
+            ],
+            "query_latency_seconds": 0.0014
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook5_p24_c4",
+              "gisbook3_p108_c3",
+              "gisbook5_p59_c3"
+            ],
+            "distances": [
+              0.9877617359161377,
+              1.0136688947677612,
+              1.0752222537994385
+            ],
+            "query_latency_seconds": 0.001325
+          }
+        },
+        {
+          "id": "EE018",
+          "category": "geodatabase_data_quality",
+          "question": "Why might a GIS application be unable to add a field to a feature class while another application is using it?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p44_c1",
+              "gisbook3_p125_c3",
+              "gisbook3_p328_c3"
+            ],
+            "distances": [
+              1.1665284633636475,
+              1.1730155944824219,
+              1.2039949893951416
+            ],
+            "query_latency_seconds": 0.001608
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0019",
+              "gisbook1_p44_c1",
+              "gisbook3_p125_c3"
+            ],
+            "distances": [
+              1.124546766281128,
+              1.1665284633636475,
+              1.1730155944824219
+            ],
+            "query_latency_seconds": 0.001246
+          }
+        },
+        {
+          "id": "EE019",
+          "category": "geodatabase_data_quality",
+          "question": "How can a geodatabase maintain an association between individual buildings and multiple inspection records?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_geodatabase_chunk_0029",
+              "arcgis_geodatabase_chunk_0028",
+              "arcgis_geodatabase_chunk_0017"
+            ],
+            "distances": [
+              0.8494436740875244,
+              0.8814895749092102,
+              1.040420651435852
+            ],
+            "query_latency_seconds": 0.002028
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook6_p133_c3",
+              "gisbook3_p108_c1",
+              "gisbook3_p119_c2"
+            ],
+            "distances": [
+              1.1007928848266602,
+              1.1378352642059326,
+              1.1523219347000122
+            ],
+            "query_latency_seconds": 0.003455
+          }
+        },
+        {
+          "id": "EE020",
+          "category": "geodatabase_data_quality",
+          "question": "How should an analyst handle a detected topology violation that represents an intentional real-world spatial arrangement?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook1_p526_c2",
+              "gisbook7_p63_c1",
+              "gisbook1_p109_c1"
+            ],
+            "distances": [
+              0.9394933581352234,
+              0.9737251996994019,
+              1.031274437904358
+            ],
+            "query_latency_seconds": 0.001293
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_topology_and_data_quality_chunk_0018",
+              "arcgis_topology_and_data_quality_chunk_0020",
+              "gisbook1_p526_c2"
+            ],
+            "distances": [
+              0.7152929902076721,
+              0.801906943321228,
+              0.9394933581352234
+            ],
+            "query_latency_seconds": 0.00187
+          }
+        },
+        {
+          "id": "EE021",
+          "category": "arcpy_automation",
+          "question": "How can a Python script determine whether an ArcGIS feature class exists before attempting to process it?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0009",
+              "arcgis_arcpy_automation_chunk_0011",
+              "arcgis_arcpy_automation_chunk_0041"
+            ],
+            "distances": [
+              0.7144497632980347,
+              1.092674970626831,
+              1.1248605251312256
+            ],
+            "query_latency_seconds": 0.001462
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook5_p37_c2",
+              "gisbook7_p405_c2",
+              "gisbook3_p175_c1"
+            ],
+            "distances": [
+              1.4930603504180908,
+              1.529674768447876,
+              1.5506396293640137
+            ],
+            "query_latency_seconds": 0.001348
+          }
+        },
+        {
+          "id": "EE022",
+          "category": "arcpy_automation",
+          "question": "How can an ArcPy script automatically discover all feature classes in a specified workspace?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook2_p12_c1",
+              "gisbook7_p405_c2",
+              "gisbook3_p185_c3"
+            ],
+            "distances": [
+              1.5537489652633667,
+              1.5611952543258667,
+              1.5887737274169922
+            ],
+            "query_latency_seconds": 0.002141
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0011",
+              "arcgis_arcpy_automation_chunk_0009",
+              "arcgis_arcpy_automation_chunk_0005"
+            ],
+            "distances": [
+              0.7216155529022217,
+              1.0741764307022095,
+              1.0940356254577637
+            ],
+            "query_latency_seconds": 0.001233
+          }
+        },
+        {
+          "id": "EE023",
+          "category": "arcpy_automation",
+          "question": "How can a Python script retrieve selected attribute values from a feature class without modifying its records?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0029",
+              "qgis_vectorselection_chunk_0023",
+              "qgis_vectorselection_chunk_0018"
+            ],
+            "distances": [
+              1.011540412902832,
+              1.1156755685806274,
+              1.129950761795044
+            ],
+            "query_latency_seconds": 0.001192
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p401_c2",
+              "gisbook5_p52_c1",
+              "gisbook7_p401_c3"
+            ],
+            "distances": [
+              1.3115214109420776,
+              1.3378121852874756,
+              1.3701939582824707
+            ],
+            "query_latency_seconds": 0.00118
+          }
+        },
+        {
+          "id": "EE024",
+          "category": "arcpy_automation",
+          "question": "How can an ArcPy workflow temporarily change geoprocessing environment settings and restore them after processing?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook2_p33_c2",
+              "gisbook3_p334_c4",
+              "gisbook1_p424_c1"
+            ],
+            "distances": [
+              1.215520977973938,
+              1.4433281421661377,
+              1.4894992113113403
+            ],
+            "query_latency_seconds": 0.00322
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0008",
+              "arcgis_geoprocessing_chunk_0001",
+              "arcgis_arcpy_automation_chunk_0042"
+            ],
+            "distances": [
+              0.620344340801239,
+              1.045931100845337,
+              1.0653040409088135
+            ],
+            "query_latency_seconds": 0.002116
+          }
+        },
+        {
+          "id": "EE025",
+          "category": "arcpy_automation",
+          "question": "How can an ArcPy script capture diagnostic messages when a geoprocessing tool fails?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcpy_automation_chunk_0041",
+              "arcgis_arcpy_automation_chunk_0034",
+              "arcgis_arcpy_automation_chunk_0035"
+            ],
+            "distances": [
+              0.37442177534103394,
+              0.5833972692489624,
+              0.6402414441108704
+            ],
+            "query_latency_seconds": 0.003029
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook2_p33_c2",
+              "gisbook1_p427_c3",
+              "gisbook1_p434_c2"
+            ],
+            "distances": [
+              1.2526254653930664,
+              1.423671841621399,
+              1.4766523838043213
+            ],
+            "query_latency_seconds": 0.003375
+          }
+        },
+        {
+          "id": "EE026",
+          "category": "arcgis_enterprise",
+          "question": "Why might a web map stop working after its underlying GIS service has been overwritten even when the service URL remains unchanged?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p313_c2",
+              "gisbook6_p111_c4",
+              "gisbook1_p491_c2"
+            ],
+            "distances": [
+              1.029771089553833,
+              1.0869629383087158,
+              1.1138637065887451
+            ],
+            "query_latency_seconds": 0.003427
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0023",
+              "arcgis_arcgis_enterprise_chunk_0028",
+              "gisbook7_p313_c2"
+            ],
+            "distances": [
+              0.8735964298248291,
+              1.0108195543289185,
+              1.029771089553833
+            ],
+            "query_latency_seconds": 0.005745
+          }
+        },
+        {
+          "id": "EE027",
+          "category": "arcgis_enterprise",
+          "question": "Why might a feature service query return fewer records than the number of features satisfying its filter?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0046",
+              "arcgis_arcgis_enterprise_chunk_0045",
+              "arcgis_arcgis_enterprise_chunk_0052"
+            ],
+            "distances": [
+              0.618094801902771,
+              0.8990253210067749,
+              0.9728577733039856
+            ],
+            "query_latency_seconds": 0.004691
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook7_p360_c1",
+              "gisbook7_p382_c1",
+              "gisbook1_p171_c1"
+            ],
+            "distances": [
+              1.2055926322937012,
+              1.2451714277267456,
+              1.249737024307251
+            ],
+            "query_latency_seconds": 0.004003
+          }
+        },
+        {
+          "id": "EE028",
+          "category": "arcgis_enterprise",
+          "question": "How can two GIS editors work on separate sets of changes before integrating their edits into an authoritative dataset?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook_p70_c3",
+              "gisbook_p67_c2",
+              "gisbook_p70_c2"
+            ],
+            "distances": [
+              0.9504160284996033,
+              1.1074461936950684,
+              1.1263427734375
+            ],
+            "query_latency_seconds": 0.006137
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0035",
+              "gisbook_p70_c3",
+              "arcgis_arcgis_enterprise_chunk_0031"
+            ],
+            "distances": [
+              0.9428660273551941,
+              0.9504160284996033,
+              0.9833502769470215
+            ],
+            "query_latency_seconds": 0.004837
+          }
+        },
+        {
+          "id": "EE029",
+          "category": "arcgis_enterprise",
+          "question": "Why is backing up an enterprise geodatabase alone insufficient for recovering an entire ArcGIS Enterprise deployment?",
+          "enhanced_e": {
+            "chunk_ids": [
+              "arcgis_arcgis_enterprise_chunk_0055",
+              "arcgis_arcgis_enterprise_chunk_0011",
+              "arcgis_arcgis_enterprise_chunk_0002"
+            ],
+            "distances": [
+              0.8211562633514404,
+              0.9903722405433655,
+              1.034377098083496
+            ],
+            "query_latency_seconds": 0.002601
+          },
+          "baseline": {
+            "chunk_ids": [
+              "gisbook6_p31_c5",
+              "gisbook1_p182_c3",
+              "gisbook3_p152_c2"
+            ],
+            "distances": [
+              1.1365900039672852,
+              1.2695205211639404,
+              1.3445664644241333
+            ],
+            "query_latency_seconds": 0.002107
+          }
+        },
+        {
+          "id": "EE030",
+          "category": "arcgis_enterprise",
+          "question": "What configuration considerations allow field personnel to collect geographic data without continuous network connectivity?",
+          "baseline": {
+            "chunk_ids": [
+              "gisbook6_p62_c4",
+              "gisbook_p84_c2",
+              "gisbook6_p15_c4"
+            ],
+            "distances": [
+              0.785402238368988,
+              0.8311724662780762,
+              0.8436455726623535
+            ],
+            "query_latency_seconds": 0.002317
+          },
+          "enhanced_e": {
+            "chunk_ids": [
+              "gisbook6_p62_c4",
+              "gisbook_p84_c2",
+              "gisbook6_p15_c4"
+            ],
+            "distances": [
+              0.785402238368988,
+              0.8311724662780762,
+              0.8436455726623535
+            ],
+            "query_latency_seconds": 0.004491
+          }
+        }
+      ]
+    }
+  ]
+}
